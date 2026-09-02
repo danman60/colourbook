@@ -1,0 +1,178 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "DuckDuckGo home" [ref=e7] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e9]: DuckDuckGo
+          - generic [ref=e15]:
+            - combobox "Search privately" [ref=e17]: KDP API programmatic book creation print on demand
+            - button "search" [ref=e19] [cursor=pointer]:
+              - img [ref=e20]
+        - generic [ref=e22]:
+          - link "Protection. Privacy. Peace of mind." [ref=e24] [cursor=pointer]:
+            - /url: /compare-privacy
+          - button "Open menu" [ref=e25] [cursor=pointer]:
+            - generic [ref=e26]: Open menu
+            - img [ref=e27]
+      - navigation [ref=e33]:
+        - list [ref=e34]:
+          - listitem [ref=e35]:
+            - link "All" [ref=e36] [cursor=pointer]:
+              - /url: /?q=KDP+API+programmatic+book+creation+print+on+demand&ia=web
+              - img [ref=e37]
+              - text: All
+          - listitem [ref=e39]:
+            - link "Images" [ref=e40] [cursor=pointer]:
+              - /url: /?q=KDP+API+programmatic+book+creation+print+on+demand&ia=images&iax=images
+          - listitem [ref=e41]:
+            - link "Videos" [ref=e42] [cursor=pointer]:
+              - /url: /?q=KDP+API+programmatic+book+creation+print+on+demand&ia=videos&iax=videos
+          - listitem [ref=e43]:
+            - link "News" [ref=e44] [cursor=pointer]:
+              - /url: /?q=KDP+API+programmatic+book+creation+print+on+demand&ia=news&iar=news
+          - listitem [ref=e45]:
+            - link "Maps" [ref=e46] [cursor=pointer]:
+              - /url: /?q=KDP+API+programmatic+book+creation+print+on+demand&iaxm=maps
+          - listitem [ref=e47]:
+            - link "Shopping" [ref=e48] [cursor=pointer]:
+              - /url: /?q=KDP+API+programmatic+book+creation+print+on+demand&ia=shopping&iax=shopping
+        - list [ref=e49]:
+          - listitem [ref=e50]:
+            - link "Duck.ai" [ref=e52] [cursor=pointer]:
+              - /url: /?q=KDP+API+programmatic+book+creation+print+on+demand&ia=chat
+              - img [ref=e53]
+              - text: Duck.ai
+          - listitem [ref=e56]:
+            - button "Search Settings ✀" [ref=e58] [cursor=pointer]:
+              - img [ref=e59]
+              - generic [ref=e61]: Search Settings
+              - generic [ref=e64]: ✀
+    - navigation [ref=e71]:
+      - generic [ref=e74] [cursor=pointer]:
+        - generic [ref=e82]: Protected
+        - img [ref=e83]: ▼
+      - generic [ref=e87] [cursor=pointer]:
+        - generic [ref=e90]:
+          - switch "✓" [ref=e91]: ✓
+          - generic [ref=e93]: Canada (en)
+        - img [ref=e94]: ▼
+      - generic [ref=e98] [cursor=pointer]:
+        - generic [ref=e99]: "Safe search: moderate"
+        - img [ref=e100]: ▼
+      - generic [ref=e104] [cursor=pointer]:
+        - generic [ref=e105]: Any time
+        - img [ref=e106]: ▼
+    - list [ref=e109]:
+      - button "Close menu" [ref=e110] [cursor=pointer]:
+        - generic [ref=e111]: Close menu
+        - img [ref=e112]
+      - list [ref=e114]:
+        - listitem [ref=e115]: Search
+        - listitem [ref=e116]:
+          - link "Homepage" [ref=e117] [cursor=pointer]:
+            - /url: https://start.duckduckgo.com/
+        - listitem [ref=e118]:
+          - link "Themes" [ref=e119] [cursor=pointer]:
+            - /url: /settings#appearance
+        - listitem [ref=e120]:
+          - link "Settings" [ref=e121] [cursor=pointer]:
+            - /url: /settings
+      - list [ref=e122]:
+        - listitem [ref=e123]: Share Feedback
+        - listitem [ref=e124]:
+          - generic [ref=e127]:
+            - button "Positive feedback" [ref=e128] [cursor=pointer]:
+              - img [ref=e129]
+            - button "Negative feedback" [ref=e132] [cursor=pointer]:
+              - img [ref=e133]
+      - list [ref=e136]:
+        - listitem [ref=e137]: Downloads
+        - listitem [ref=e138]:
+          - link "iOS Browser" [ref=e139] [cursor=pointer]:
+            - /url: https://apps.apple.com/app/duckduckgo-private-browser/id663592361?platform=iphone&pt=866401&mt=8&ct=serp-atb-serp
+        - listitem [ref=e140]:
+          - link "Android Browser" [ref=e141] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.duckduckgo.mobile.android&referrer=utm_campaign%3Dserp-atb-serp%26origin%3Dfunnel_playstore_searchresults
+        - listitem [ref=e142]:
+          - link "Mac Browser" [ref=e143] [cursor=pointer]:
+            - /url: /mac?origin=funnel_browser_searchresults
+        - listitem [ref=e144]:
+          - link "Windows Browser" [ref=e145] [cursor=pointer]:
+            - /url: /windows?origin=funnel_browser_searchresults
+        - listitem [ref=e146]:
+          - link "Browser Extensions" [ref=e147] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages/desktop/adding-duckduckgo-to-your-browser/
+      - list [ref=e148]:
+        - listitem [ref=e149]: More From DuckDuckGo
+        - listitem [ref=e150]:
+          - link "DuckDuckGo Subscription" [ref=e151] [cursor=pointer]:
+            - /url: /pro?origin=funnel_pro_searchresults
+        - listitem [ref=e152]:
+          - link "Duck.ai" [ref=e153] [cursor=pointer]:
+            - /url: https://duck.ai
+        - listitem [ref=e154]:
+          - link "Email Protection" [ref=e155] [cursor=pointer]:
+            - /url: /email
+        - listitem [ref=e156]:
+          - link "Newsletter" [ref=e157] [cursor=pointer]:
+            - /url: /newsletter
+        - listitem [ref=e158]:
+          - link "Blog" [ref=e159] [cursor=pointer]:
+            - /url: /blog
+        - listitem [ref=e160]:
+          - link "Podcast NEW" [ref=e161] [cursor=pointer]:
+            - /url: https://insideduckduckgo.substack.com/?showWelcome=true
+            - text: Podcast
+            - generic [ref=e164]: NEW
+      - list [ref=e165]:
+        - listitem [ref=e166]: Learn More
+        - listitem [ref=e167]:
+          - link "What’s New" [ref=e168] [cursor=pointer]:
+            - /url: /updates
+        - listitem [ref=e169]:
+          - link "Compare Privacy" [ref=e170] [cursor=pointer]:
+            - /url: /compare-privacy
+        - listitem [ref=e171]:
+          - link "About Our Browser" [ref=e172] [cursor=pointer]:
+            - /url: /app
+        - listitem [ref=e173]:
+          - link "About DuckDuckGo" [ref=e174] [cursor=pointer]:
+            - /url: /about
+      - list [ref=e175]:
+        - listitem [ref=e176]: Other Resources
+        - listitem [ref=e177]:
+          - link "Help" [ref=e178] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages
+        - listitem [ref=e179]:
+          - link "Community" [ref=e180] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/duckduckgo/
+        - listitem [ref=e181]:
+          - link "Careers" [ref=e182] [cursor=pointer]:
+            - /url: /careers
+        - listitem [ref=e183]:
+          - link "Privacy Policy" [ref=e184] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=e185]:
+          - link "Terms of Service" [ref=e186] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=e187]:
+          - link "Press Kit" [ref=e188] [cursor=pointer]:
+            - /url: /press
+        - listitem [ref=e189]:
+          - link "Advertise on Search" [ref=e190] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages/company/advertise-on-duckduckgo-search
+  - generic [ref=e196]:
+    - img [ref=e197]
+    - generic [ref=e207]:
+      - heading "See What’s DuckDuckNew" [level=3] [ref=e208]
+      - paragraph [ref=e209]: Explore DuckDuckGo’s latest product updates.
+    - link "Learn More" [ref=e210] [cursor=pointer]:
+      - /url: https://duckduckgo.com/updates
+  - generic [ref=e213]:
+    - generic [ref=e214]: Unfortunately, bots use DuckDuckGo too.
+    - generic [ref=e215]: Please complete the following challenge to confirm this search was made by a human.
+    - generic [ref=e216]: "Select all squares containing a duck:"
+    - button "Submit" [ref=e238] [cursor=pointer]
+  - button "Share Feedback" [ref=e242] [cursor=pointer]

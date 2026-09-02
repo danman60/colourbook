@@ -1,0 +1,241 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#page-body"
+  - generic [ref=e3]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img [ref=e9]
+        - paragraph [ref=e10]:
+          - generic [ref=e11]: Print locally & ship globally from our labs in
+          - text: Canada.
+      - button "Dismiss" [ref=e13] [cursor=pointer]:
+        - generic [ref=e14]: Dismiss
+        - img [ref=e15]
+    - banner [ref=e17]:
+      - link "Prodigi logo" [ref=e18] [cursor=pointer]:
+        - /url: /
+        - img "Prodigi logo" [ref=e19]
+      - generic [ref=e24]:
+        - img "Search icon" [ref=e25]
+        - searchbox "I want to print on..." [ref=e27]
+      - navigation [ref=e28]:
+        - list [ref=e29]:
+          - listitem [ref=e30]:
+            - link "Products" [ref=e31] [cursor=pointer]:
+              - /url: /products/
+          - listitem [ref=e32]:
+            - link "Solutions" [ref=e33] [cursor=pointer]:
+              - /url: /solutions/
+          - listitem [ref=e34]:
+            - link "About" [ref=e35] [cursor=pointer]:
+              - /url: /about/
+          - listitem [ref=e36]:
+            - link "Log in" [ref=e37] [cursor=pointer]:
+              - /url: https://dashboard.prodigi.com/login
+          - listitem [ref=e38]:
+            - link "Sign up" [ref=e39] [cursor=pointer]:
+              - /url: https://dashboard.prodigi.com/register
+  - main [ref=e40]:
+    - generic [ref=e41]:
+      - img "Prodigi peeling logo" [ref=e43]
+      - generic [ref=e44]:
+        - heading "Oops! We have a problem." [level=1] [ref=e45]:
+          - text: Oops!
+          - text: We have a problem.
+        - paragraph [ref=e46]: We can’t find the page you were looking for.
+        - link "Back to homepage" [ref=e47] [cursor=pointer]:
+          - /url: /
+  - contentinfo [ref=e48]:
+    - generic [ref=e49]:
+      - generic [ref=e51]:
+        - list [ref=e53]:
+          - listitem [ref=e54]:
+            - link "English" [ref=e55] [cursor=pointer]:
+              - /url: /404/
+              - img "English" [ref=e56]
+          - listitem [ref=e57]:
+            - link "Deutsche" [ref=e58] [cursor=pointer]:
+              - /url: /de/
+              - img "Deutsche" [ref=e59]
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - heading "Prodigi Group" [level=3] [ref=e62]
+            - link "hi@prodigi.com" [ref=e63] [cursor=pointer]:
+              - /url: mailto:hi@prodigi.com
+          - list [ref=e64]:
+            - listitem [ref=e65]:
+              - link "Facebook" [ref=e66] [cursor=pointer]:
+                - /url: https://www.facebook.com/prodigiprintondemand/
+                - img "Facebook" [ref=e68]
+            - listitem [ref=e70]:
+              - link "LinkedIn logo" [ref=e71] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/prodigi-group
+                - img "LinkedIn logo" [ref=e73]
+            - listitem [ref=e79]:
+              - link "Instagram" [ref=e80] [cursor=pointer]:
+                - /url: https://www.instagram.com/prodigi_group/
+                - img "Instagram" [ref=e82]
+            - listitem [ref=e88]:
+              - link "YouTube" [ref=e89] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC21WpMRuC66lp9tfHoEjx4Q
+                - img "YouTube" [ref=e91]
+      - navigation [ref=e93]:
+        - generic [ref=e94]:
+          - heading "Try Prodigi" [level=3] [ref=e95]:
+            - link "Try Prodigi" [ref=e96] [cursor=pointer]:
+              - /url: /solutions/
+              - generic [ref=e97]: Try Prodigi
+          - list [ref=e98]:
+            - listitem [ref=e99]:
+              - link "Packaging inserts" [ref=e100] [cursor=pointer]:
+                - /url: /branded-packaging-inserts/
+            - listitem [ref=e101]:
+              - link "Prodigi Pro" [ref=e102] [cursor=pointer]:
+                - /url: /prodigi-pro/
+            - listitem [ref=e103]:
+              - link "Print API" [ref=e104] [cursor=pointer]:
+                - /url: /print-api/
+            - listitem [ref=e105]:
+              - link "Ecommerce integrations" [ref=e106] [cursor=pointer]:
+                - /url: /ecommerce-integrations/
+            - listitem [ref=e107]:
+              - link "Manual order form" [ref=e108] [cursor=pointer]:
+                - /url: /manual-order-form/
+            - listitem [ref=e109]:
+              - link "CSV importer" [ref=e110] [cursor=pointer]:
+                - /url: /csv-importer/
+        - generic [ref=e111]:
+          - heading "Products" [level=3] [ref=e112]:
+            - link "Products" [ref=e113] [cursor=pointer]:
+              - /url: /products/
+              - generic [ref=e114]: Products
+          - list [ref=e115]:
+            - listitem [ref=e116]:
+              - link "Get a sample pack" [ref=e117] [cursor=pointer]:
+                - /url: /sample-pack/
+            - listitem [ref=e118]:
+              - link "Prints & posters" [ref=e119] [cursor=pointer]:
+                - /url: /products/prints-and-posters/
+            - listitem [ref=e120]:
+              - link "Wall art" [ref=e121] [cursor=pointer]:
+                - /url: /products/wall-art/
+            - listitem [ref=e122]:
+              - link "Stickers" [ref=e123] [cursor=pointer]:
+                - /url: /products/stickers/
+            - listitem [ref=e124]:
+              - link "Technology" [ref=e125] [cursor=pointer]:
+                - /url: /products/technology/
+            - listitem [ref=e126]:
+              - link "Books & magazines" [ref=e127] [cursor=pointer]:
+                - /url: /products/books-and-magazines/
+            - listitem [ref=e128]:
+              - link "Home & living" [ref=e129] [cursor=pointer]:
+                - /url: /products/home-and-living/
+            - listitem [ref=e130]:
+              - link "Cards & stationery" [ref=e131] [cursor=pointer]:
+                - /url: /products/cards-and-stationery/
+            - listitem [ref=e132]:
+              - link "Sport & games" [ref=e133] [cursor=pointer]:
+                - /url: /products/sport-and-games/
+            - listitem [ref=e134]:
+              - link "Men's clothing" [ref=e135] [cursor=pointer]:
+                - /url: /products/mens-clothing/
+            - listitem [ref=e136]:
+              - link "Women's clothing" [ref=e137] [cursor=pointer]:
+                - /url: /products/womens-clothing/
+            - listitem [ref=e138]:
+              - link "Kids' clothing" [ref=e139] [cursor=pointer]:
+                - /url: /products/kids-clothing/
+            - listitem [ref=e140]:
+              - link "Accessories" [ref=e141] [cursor=pointer]:
+                - /url: /products/accessories/
+            - listitem [ref=e142]:
+              - link "Business & commercial" [ref=e143] [cursor=pointer]:
+                - /url: /products/business-and-commercial/
+        - generic [ref=e144]:
+          - heading "Company" [level=3] [ref=e145]:
+            - link "Company" [ref=e146] [cursor=pointer]:
+              - /url: /about/
+              - generic [ref=e147]: Company
+          - list [ref=e148]:
+            - listitem [ref=e149]:
+              - link "About" [ref=e150] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e151]:
+              - link "Contact" [ref=e152] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e153]:
+              - link "Blog" [ref=e154] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e155]:
+              - link "Clients" [ref=e156] [cursor=pointer]:
+                - /url: /clients/
+            - listitem [ref=e157]:
+              - link "Sustainability" [ref=e158] [cursor=pointer]:
+                - /url: /sustainability/
+            - listitem [ref=e159]:
+              - link "Global print network" [ref=e160] [cursor=pointer]:
+                - /url: /global-print-network/
+            - listitem [ref=e161]:
+              - link "Press" [ref=e162] [cursor=pointer]:
+                - /url: /blog/tags/news/
+            - listitem [ref=e163]:
+              - link "Jobs" [ref=e164] [cursor=pointer]:
+                - /url: https://prodigigroup.recruitee.com/
+        - generic [ref=e165]:
+          - heading "Help" [level=3] [ref=e166]:
+            - link "Help" [ref=e167] [cursor=pointer]:
+              - /url: /about/#contact
+              - generic [ref=e168]: Help
+          - list [ref=e169]:
+            - listitem [ref=e170]:
+              - link "Contact" [ref=e171] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e172]:
+              - link "Getting started" [ref=e173] [cursor=pointer]:
+                - /url: /getting-started/
+            - listitem [ref=e174]:
+              - link "Network status" [ref=e175] [cursor=pointer]:
+                - /url: /network-status/
+            - listitem [ref=e176]:
+              - link "FAQ" [ref=e177] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=e178]:
+              - link "API docs" [ref=e179] [cursor=pointer]:
+                - /url: /print-api/docs/
+            - listitem [ref=e180]:
+              - link "Downloads" [ref=e181] [cursor=pointer]:
+                - /url: /downloads/
+            - listitem [ref=e182]:
+              - link "Join our print network" [ref=e183] [cursor=pointer]:
+                - /url: /join-our-print-network/
+            - listitem [ref=e184]:
+              - link "Modern slavery policy" [ref=e185] [cursor=pointer]:
+                - /url: /download/private/prodigi-modern-slavery-policy.pdf
+            - listitem [ref=e186]:
+              - link "Legal" [ref=e187] [cursor=pointer]:
+                - /url: /terms-of-use/
+            - listitem [ref=e188]:
+              - link "Sitemap" [ref=e189] [cursor=pointer]:
+                - /url: /sitemap/
+  - alert:
+    - alert [ref=e191]:
+      - generic [ref=e192]:
+        - generic [ref=e194] [cursor=pointer]:
+          - img [ref=e197]
+          - generic:
+            - generic [ref=e201]:
+              - img "English" [ref=e203]
+              - generic [ref=e204]: English
+            - generic [ref=e205]:
+              - img "German" [ref=e207]
+              - generic [ref=e208]: German
+        - button "Close" [ref=e209] [cursor=pointer]: ×
+      - generic [ref=e210]: This website uses cookies
+      - generic [ref=e211]:
+        - text: This website uses cookies to improve user experience. By using our website you consent to all cookies in accordance with our Cookie Policy.
+        - link "Read more" [ref=e212] [cursor=pointer]:
+          - /url: /privacy-and-cookie-policy/
+      - generic [ref=e213]:
+        - button "Accept all" [ref=e214] [cursor=pointer]
+        - button "Decline all" [ref=e215] [cursor=pointer]

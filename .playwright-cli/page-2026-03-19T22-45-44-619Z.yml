@@ -1,0 +1,55 @@
+- generic [ref=e4]:
+  - main [ref=e6]:
+    - generic [ref=e7]:
+      - link "logo Let GoDaddy experts handle your WordPress tasks and save time. Learn More" [ref=e16] [cursor=pointer]:
+        - /url: https://ms.godaddy.com/r?e=eyJ2IjoiMS4xNCIsImF2Ijo1ODgwNjU5LCJhdCI6MjQ0NywiYnQiOjAsImNtIjo1OTI0OTE2MjgsImNoIjo1NDQ0NSwiY2siOnt9LCJjciI6NjU3MDU1MTE4LCJkaSI6ImZiM2YwZDVmMGM5YjRjMThhMmExZDY2NzljZjA5Y2EwIiwiZGoiOjAsImlpIjoiYWNmNzQ5ZTE1YTZiNGNhYzlhODYzN2ZhODczYmRjYjAiLCJsZSI6WzJdLCJkbSI6MywiZmMiOjgzMTMwMzUzMCwiZmwiOjc5NTE4OTMyOSwiaXAiOiI2NC4yMDIuMTYwLjAiLCJudyI6MTA2NjMsInBjIjoxLCJvcCI6MSwibXAiOjEsImRwIjoxLCJkbiI6MSwiZGciOjEsImVjIjoxLCJnbSI6MCwiZXAiOm51bGwsInByIjoyNTA4MDQsInJ0IjoyLCJycyI6NTAwLCJzYSI6Ijg2Iiwic2IiOiJpLTA4Y2FmODk0OTg4ZWM4MGQ5Iiwic3AiOjEwNDIyOTMsInN0IjoxMjc2MjY0LCJ1ayI6InVlMS1mMzM1MDExZGIyYjI0NzgyOTQ0OWJiMWJlZTY0NTQzNyIsInpuIjozMDc0OTUsInptIjpbMzA3NDk1XSwidHMiOjE3NzM5NjAzNDM1ODAsInBuIjoiZ2Qtd2FtLXBvczEiLCJnYyI6dHJ1ZSwiZ0MiOnRydWUsImdzIjoibm9uZSIsImRjIjoxLCJ0eiI6IkFtZXJpY2EvVG9yb250byIsInVyIjoiaHR0cHM6Ly93d3cuZ29kYWRkeS5jb20vd29yZHByZXNzL3ByZW1pdW0tc3VwcG9ydCJ9&s=aa3LfyjT78Qnuhk_m17b2wgGrMk&omsId=baseline&psName=WAM_BANNER_V1&uawVersion=2.2.1&property:publisher_website_key=wam.md5.ee78b3bb7c93eb59b9355f75e951dcc4&impressionId=acf749e15a6b4cac9a8637fa873bdcb0
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - img "logo" [ref=e20]
+            - generic [ref=e21]: Let GoDaddy experts handle your WordPress tasks and save time.
+          - button "Learn More" [ref=e22]
+      - generic [ref=e29]:
+        - navigation [ref=e32]:
+          - link "48hourbooks.ca" [ref=e38] [cursor=pointer]:
+            - /url: /
+            - heading "48hourbooks.ca" [level=3] [ref=e40]
+        - heading "Launching Soon" [level=1] [ref=e46]
+  - region [ref=e48]:
+    - generic [ref=e51]:
+      - heading "Contact Us" [level=2] [ref=e52]:
+        - text: Contact Us
+        - separator [ref=e54]
+      - generic [ref=e61]:
+        - heading "Drop us a line!" [level=4] [ref=e62]
+        - generic [ref=e65]:
+          - textbox "Name" [ref=e66]
+          - generic: Name
+        - generic [ref=e69]:
+          - textbox "Email*" [ref=e70]
+          - generic: Email*
+        - textbox "Message" [ref=e73]
+        - generic [ref=e75]:
+          - textbox "Sign up for our email list for updates, promotions, and more." [ref=e76]
+          - paragraph [ref=e78] [cursor=pointer]: Sign up for our email list for updates, promotions, and more.
+        - button "Send" [ref=e82] [cursor=pointer]
+        - paragraph [ref=e84]:
+          - text: This site is protected by reCAPTCHA and the Google
+          - link "Privacy Policy" [ref=e85] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy
+          - text: and
+          - link "Terms of Service" [ref=e86] [cursor=pointer]:
+            - /url: https://policies.google.com/terms
+          - text: apply.
+  - contentinfo [ref=e88]:
+    - generic [ref=e93]:
+      - paragraph [ref=e96]: Copyright © 2025 48hourbooks.ca - All Rights Reserved.
+      - generic [ref=e98]:
+        - paragraph [ref=e99]: Powered by
+        - link [ref=e100] [cursor=pointer]:
+          - /url: https://www.godaddy.com/websites/website-builder?isc=pwugc&utm_source=wsb&utm_medium=applications&utm_campaign=en-ca_corp_applications_base
+          - img [ref=e101]
+  - generic [ref=e107]:
+    - heading "This website uses cookies." [level=4] [ref=e108]
+    - paragraph [ref=e110]: We use cookies to analyze website traffic and optimize your website experience. By accepting our use of cookies, your data will be aggregated with all other user data.
+    - link "Accept" [ref=e112] [cursor=pointer]:
+      - /url: ""

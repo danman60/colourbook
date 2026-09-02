@@ -1,0 +1,241 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#content"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - paragraph [ref=e7]:
+          - link "Ecommerce-Platforms.com" [ref=e8] [cursor=pointer]:
+            - /url: https://ecommerce-platforms.com/
+            - generic [ref=e9]: Ecommerce-Platforms.com
+            - generic [ref=e10]:
+              - img [ref=e12]
+              - img [ref=e19]
+        - navigation [ref=e23]:
+          - search [ref=e26]:
+            - generic [ref=e27]:
+              - generic [ref=e28]: "Search for:"
+              - searchbox "Search for:" [ref=e29] [cursor=pointer]
+              - img
+              - button "Cancel search" [ref=e30]:
+                - generic [ref=e31]: ✕
+                - generic [ref=e32]: Cancel search
+          - list [ref=e34]:
+            - listitem [ref=e35]:
+              - link "Products " [ref=e36] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/products
+              - list [ref=e37]:
+                - listitem [ref=e38]:
+                  - link "Pre-built Shopify Stores" [ref=e39] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/premade-stores
+                - listitem [ref=e40]:
+                  - link "Ecommerce Business Course" [ref=e41] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/ecommerce-business-course
+                - listitem [ref=e42]:
+                  - link "Tools" [ref=e43] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/tools
+                - listitem [ref=e44]:
+                  - link "Plugins" [ref=e45] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/plugins
+                - listitem [ref=e46]:
+                  - link "Shop" [ref=e47] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/shop
+            - listitem [ref=e48]:
+              - link "Services " [ref=e49] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/services
+              - list [ref=e50]:
+                - listitem [ref=e51]:
+                  - link "Custom Store Setup" [ref=e52] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/custom-store
+                - listitem [ref=e53]:
+                  - link "Print on Demand Store Setup" [ref=e54] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/print-on-demand-store-setup
+                - listitem [ref=e55]:
+                  - link "Shopify Migration Services" [ref=e56] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/shopify-migration
+                - listitem [ref=e57]:
+                  - link "Ecommerce Growth Consultancy" [ref=e58] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/ecommerce-growth-consultancy
+                - listitem [ref=e59]:
+                  - link "Ask Us A Question" [ref=e60] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/ask-the-experts
+            - listitem [ref=e61]:
+              - link "Resources " [ref=e62] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/resources
+              - list [ref=e63]:
+                - listitem [ref=e64]:
+                  - link "Blog" [ref=e65] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/blog
+                - listitem [ref=e66]:
+                  - link "Definitions" [ref=e67] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/glossary
+                - listitem [ref=e68]:
+                  - link "Hub" [ref=e69] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/hub
+                - listitem [ref=e70]:
+                  - link "Statistics" [ref=e71] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/statistics
+                - listitem [ref=e72]:
+                  - link "Videos" [ref=e73] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/videos
+                - listitem [ref=e74]:
+                  - link "Interviews" [ref=e75] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/interviews
+                - listitem [ref=e76]:
+                  - link "Deals" [ref=e77] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/deals
+            - listitem [ref=e78]:
+              - link "More " [ref=e79] [cursor=pointer]:
+                - /url: "#"
+              - list [ref=e80]:
+                - listitem [ref=e81]:
+                  - link "Start Shopify Trial" [ref=e82] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/go/StartShopifyTrialNow
+                - listitem [ref=e83]:
+                  - link "About Us" [ref=e84] [cursor=pointer]:
+                    - /url: https://ecommerce-platforms.com/about-us
+          - text: 
+    - main [ref=e87]:
+      - generic [ref=e88]:
+        - heading "Sorry... Something went wrong" [level=1] [ref=e90]:
+          - generic [ref=e91]: Sorry...
+          - text: Something went wrong
+        - paragraph [ref=e93]:
+          - text: Error 404. Go back to the
+          - link "home page" [ref=e94] [cursor=pointer]:
+            - /url: https://ecommerce-platforms.com
+          - text: "?"
+    - contentinfo [ref=e95]:
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - heading "They trust us!" [level=2] [ref=e99]
+          - generic [ref=e100]:
+            - button "Previous testimonial" [disabled] [ref=e101] [cursor=pointer]:
+              - img [ref=e102]
+            - button "Next testimonial" [ref=e104] [cursor=pointer]:
+              - img [ref=e105]
+        - generic [ref=e107]:
+          - generic [ref=e110]:
+            - paragraph [ref=e111]: The resources from ecommerce-platforms.com helped me find the right tools and to kickstart our marketing strategy.
+            - generic [ref=e112]:
+              - generic [ref=e113]: Lindy Ross |
+              - generic [ref=e114]: Fashion designer
+          - generic [ref=e115]:
+            - img "alex muntean" [ref=e117]
+            - generic [ref=e118]:
+              - paragraph [ref=e119]: After weeks of chaotic research for tools, I finally found a place that I can fully trust for reviews and recommendations. Great work team EP!
+              - generic [ref=e120]:
+                - generic [ref=e121]: Alex Muntean |
+                - generic [ref=e122]: Architect
+          - generic [ref=e125]:
+            - paragraph [ref=e126]: Cata and his colleagues managed to help me find the best tools to manage my website, even though I am far from technical.
+            - generic [ref=e127]:
+              - generic [ref=e128]: Wendy Pettifer |
+              - generic [ref=e129]: Poet
+        - link "More reviews on Trustpilot logo" [ref=e130] [cursor=pointer]:
+          - /url: https://uk.trustpilot.com/review/ecommerce-platforms.com
+          - text: More reviews on
+          - img "Trustpilot logo" [ref=e131]
+      - generic [ref=e133]:
+        - heading "About us" [level=3] [ref=e134]
+        - paragraph [ref=e136]: Ecommerce Platforms is a review site that shows the good, great, bad, and ugly of online store building software. We strive to provide easy to read reviews that will help you choose which ecommerce platform is right for you. We maintain an affiliate relationship with some of the products reviewed as well, which means we get a percentage of a sale if you click over from our site (at no cost to our readers). Feel free to follow us on Twitter, comment, question, contact us at hello@ecommerce-platforms.com and ENJOY.
+        - generic [ref=e137]:
+          - paragraph [ref=e138]: Feel free to follow us on Twitter, comment, question, contact and ENJOY
+          - generic [ref=e139]:
+            - link "Twitter " [ref=e140] [cursor=pointer]:
+              - /url: https://twitter.com/ecomplatforms
+              - generic [ref=e141]: Twitter
+              - generic [ref=e142]: 
+            - link "" [ref=e143] [cursor=pointer]:
+              - /url: mailto:hello@ecommerce-platforms.com
+              - generic [ref=e144]: 
+      - generic [ref=e146]:
+        - link "Ecommerce-Platforms.com" [ref=e148] [cursor=pointer]:
+          - /url: https://ecommerce-platforms.com/
+          - generic [ref=e149]: Ecommerce-Platforms.com
+          - generic [ref=e150]:
+            - img [ref=e152]
+            - img [ref=e159]
+        - navigation [ref=e161]:
+          - list [ref=e163]:
+            - listitem [ref=e164]:
+              - link "About Us" [ref=e165] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/about-us
+            - listitem [ref=e166]:
+              - link "Facebook" [ref=e167] [cursor=pointer]:
+                - /url: https://www.facebook.com/ecomplatforms
+            - listitem [ref=e168]:
+              - link "Blog" [ref=e169] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/blog
+            - listitem [ref=e170]:
+              - link "Contact Us" [ref=e171] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/contact
+            - listitem [ref=e172]:
+              - link "Twitter" [ref=e173] [cursor=pointer]:
+                - /url: https://twitter.com/ecomplatforms
+            - listitem [ref=e174]:
+              - link "Hub" [ref=e175] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/hub
+            - listitem [ref=e176]:
+              - link "Our Team" [ref=e177] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/our-team
+            - listitem [ref=e178]:
+              - link "LinkedIn" [ref=e179] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/ecommerce-platforms/
+            - listitem [ref=e180]:
+              - link "Advertising" [ref=e181] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/advertising
+            - listitem [ref=e182]:
+              - link "RSS feed" [ref=e183] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/feed
+            - listitem [ref=e184]:
+              - link "YouTube" [ref=e185] [cursor=pointer]:
+                - /url: https://www.youtube.com/EcommercePlatforms
+            - listitem [ref=e186]:
+              - link "Disclosures" [ref=e187] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/disclosures
+            - listitem [ref=e188]:
+              - link "Terms of Use" [ref=e189] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/terms-use
+            - listitem [ref=e190]:
+              - link "Instagram" [ref=e191] [cursor=pointer]:
+                - /url: https://www.instagram.com/ecomplatforms/
+            - listitem [ref=e192]:
+              - link "Sitemap" [ref=e193] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/sitemap
+            - listitem [ref=e194]:
+              - link "Our methodology" [ref=e195] [cursor=pointer]:
+                - /url: https://ecommerce-platforms.com/how-we-conduct-our-research
+            - listitem [ref=e196]:
+              - link "Privacy Policy" [ref=e197] [cursor=pointer]:
+                - /url: https://www.iubenda.com/privacy-policy/18203739
+            - listitem [ref=e198]:
+              - link "Cookie Policy" [ref=e199] [cursor=pointer]:
+                - /url: https://www.iubenda.com/privacy-policy/18203739/cookie-policy
+        - generic [ref=e200]:
+          - heading "Top posts" [level=3] [ref=e201]
+          - navigation [ref=e202]:
+            - list [ref=e203]:
+              - listitem [ref=e204]:
+                - text: ·
+                - link "16 Best Dropshipping Suppliers in 2024 (Dropshipping Companies & Free Suppliers List)" [ref=e205] [cursor=pointer]:
+                  - /url: https://ecommerce-platforms.com/articles/best-dropshipping-suppliers
+              - listitem [ref=e206]:
+                - text: ·
+                - 'link "Best Ecommerce Platforms of 2026: Our Top Recommendations" [ref=e207] [cursor=pointer]':
+                  - /url: https://ecommerce-platforms.com/articles/best-ecommerce-platforms
+              - listitem [ref=e208]:
+                - text: ·
+                - 'link "How to Create a Facebook Shop Page (2024): 5 Step Guide – Learn How to Sell on Facebook" [ref=e209] [cursor=pointer]':
+                  - /url: https://ecommerce-platforms.com/ecommerce-selling-advice/how-to-create-a-facebook-shop-page
+      - generic [ref=e211]:
+        - generic [ref=e212]: "86-90 Paul Street, London, EC2A 4NE, UK | Phone: +442035762743"
+        - generic [ref=e213]: © 2026 ecommerce-platforms.com | operated by Reeves and Sons Limited
+  - generic [ref=e215]:
+    - link "Enjoy Shopify for $1/month for the first 3 months. » Start Free Trial" [ref=e216] [cursor=pointer]:
+      - /url: https://ecommerce-platforms.com/go/ShopifyFreeTrialDeal
+      - text: Enjoy Shopify for $1/month for the first 3 months.
+      - strong [ref=e217]: » Start Free Trial
+    - button "Close" [ref=e218] [cursor=pointer]:
+      - generic [ref=e219]: Close
+      - generic [ref=e220]: ×

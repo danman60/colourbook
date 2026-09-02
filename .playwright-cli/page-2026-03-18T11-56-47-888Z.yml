@@ -1,0 +1,30 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - img [ref=e7]
+      - generic [ref=e13]: Welcome back
+      - generic [ref=e14]: Sign in to your Colourbook account
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e36]: Invalid login credentials
+        - generic [ref=e17]:
+          - generic [ref=e18]: Email
+          - textbox "Email" [ref=e19]:
+            - /placeholder: you@example.com
+            - text: test@colourbook.com
+        - generic [ref=e20]:
+          - generic [ref=e21]: Password
+          - textbox "Password" [ref=e22]:
+            - /placeholder: Your password
+            - text: TestPassword123\!
+        - button "Sign In" [ref=e23] [cursor=pointer]
+      - generic [ref=e28]: or
+      - button "Continue with Google" [ref=e29] [cursor=pointer]
+      - paragraph [ref=e30]:
+        - text: Don't have an account?
+        - link "Sign up" [ref=e31] [cursor=pointer]:
+          - /url: /signup
+  - region "Notifications alt+T"
+  - button "Share an idea or report a bug" [ref=e32] [cursor=pointer]:
+    - img [ref=e33]
+  - alert [ref=e35]

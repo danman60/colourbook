@@ -1,0 +1,236 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - generic [ref=e6]: Proudly Canadian
+    - generic [ref=e8]:
+      - generic [ref=e10]:
+        - link "Printcloud Inc Canada’s Top Printshop" [ref=e11] [cursor=pointer]:
+          - /url: /
+          - img "Printcloud Inc" [ref=e12]
+          - generic [ref=e13]: Canada’s Top Printshop
+        - generic [ref=e14]:
+          - generic [ref=e17]:
+            - generic [ref=e18]: Call Us Today
+            - generic [ref=e19]:
+              - generic [ref=e20]: 416-464-4999
+              - generic [ref=e21]: 1 (855) 590-1540
+          - generic [ref=e22]:
+            - generic [ref=e23]: Email Us
+            - link "support@printcloud.ca" [ref=e24] [cursor=pointer]:
+              - /url: mailto:support@printcloud.ca
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: Search
+            - generic [ref=e28]:
+              - searchbox "Search" [ref=e29]
+              - button "Search" [ref=e30] [cursor=pointer]
+          - link "Account" [ref=e31] [cursor=pointer]:
+            - /url: /account
+          - generic [ref=e32]:
+            - link "Cart" [ref=e33] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=e34]
+              - generic [ref=e37]: Cart
+            - generic [ref=e38]:
+              - generic [ref=e39]: CAD
+              - checkbox "Toggle currency" [ref=e41]
+              - generic [ref=e43]: USD
+      - generic [ref=e44]:
+        - navigation [ref=e45]:
+          - link "Home" [ref=e46] [cursor=pointer]:
+            - /url: /
+          - button "Products" [ref=e47] [cursor=pointer]:
+            - text: Products
+            - img [ref=e48]
+          - link "Services" [ref=e50] [cursor=pointer]:
+            - /url: /pages/our-services
+          - link "Express printing Printing" [ref=e51] [cursor=pointer]:
+            - /url: /collections/express-printing
+            - img "Express printing" [ref=e52]
+            - generic [ref=e53]: Printing
+          - link "Document Printing" [ref=e54] [cursor=pointer]:
+            - /url: /pages/document-printing-services-project-builder
+          - link "10+ Employees" [ref=e55] [cursor=pointer]:
+            - /url: /pages/corporate-web-to-print-solutions-printcloud-portal
+          - link "Print Fulfillment" [ref=e56] [cursor=pointer]:
+            - /url: /pages/print-cloud-fulfillment-and-distribution
+          - link "Custom Quote" [ref=e57] [cursor=pointer]:
+            - /url: /pages/quote-request
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - img [ref=e61]
+            - generic [ref=e66]: Free Shipping
+          - generic [ref=e67]: for orders over $149
+  - main [ref=e68]:
+    - generic [ref=e71]:
+      - heading "Booklet Printing Experts" [level=1] [ref=e72]
+      - heading "Toronto Booklet Printing and Publishing Services" [level=2] [ref=e73]
+      - paragraph [ref=e74]:
+        - text: Printcloud specializes in both digital short run booklets and large offset booklet printing. We work with some of
+        - text: the world’s largest brand and offer print and distribution services to get your content to your team
+        - text: and customers.
+    - generic [ref=e76]:
+      - generic [ref=e77]:
+        - heading "We print all types of books! We print all types of books and publications:" [level=2] [ref=e78]:
+          - text: We print all types of books!
+          - text: "We print all types of books and publications:"
+        - list [ref=e79]:
+          - listitem [ref=e80]: University Course Manuals
+          - listitem [ref=e81]: Conference Material
+        - heading "(We also do kitting and sales kit distribution)" [level=3] [ref=e82]
+        - list [ref=e83]:
+          - listitem [ref=e84]: Seminar Booklets
+          - listitem [ref=e85]: Catalogues and Reference Material
+          - listitem [ref=e86]: High-End Magazines and Development Schedules + Elevations
+          - listitem [ref=e87]: Newsletter Printing
+          - listitem [ref=e88]: Sales Reports Printing
+          - listitem [ref=e89]: Annual Reports for Financial Services Printing
+      - generic [ref=e90]:
+        - heading "Unlimited Options" [level=2] [ref=e91]
+        - paragraph [ref=e92]:
+          - text: From simple booklets to sophistcated binding, cover varnish, spot gloss , foil and more.
+          - text: We love bringing a designers vision to life... give that book a suede soft touch cover,
+          - text: foil or raised lettering for a new development we can do it all.
+        - heading "We print 3 types of booklets" [level=3] [ref=e93]
+        - list [ref=e94]:
+          - listitem [ref=e95]
+          - listitem [ref=e96]
+          - listitem [ref=e97]
+      - generic [ref=e98]:
+        - heading "Trust your Brand with the right printer." [level=2] [ref=e99]
+        - list [ref=e100]:
+          - listitem [ref=e101]
+        - paragraph [ref=e102]:
+          - text: Using state of the art technology printcloud is
+          - strong [ref=e103]: focused on quality.
+          - text: We deliver
+          - strong [ref=e104]: high-quality prints
+          - text: that match your
+          - strong [ref=e105]: brand and colour.
+      - generic [ref=e108]:
+        - link [ref=e111] [cursor=pointer]:
+          - /url: https://cdn.shopify.com/s/files/1/0069/4000/0340/files/KANTAR_BOOKLET_PRINT.png?v=1630277863
+          - img [ref=e112]
+        - link [ref=e115] [cursor=pointer]:
+          - /url: https://cdn.shopify.com/s/files/1/0069/4000/0340/files/UofT_Printing.png?v=1630277863
+          - img [ref=e116]
+        - link [ref=e119] [cursor=pointer]:
+          - /url: https://cdn.shopify.com/s/files/1/0069/4000/0340/files/RBC_Booklet.png?v=1630277863
+          - img [ref=e120]
+        - link [ref=e123] [cursor=pointer]:
+          - /url: https://cdn.shopify.com/s/files/1/0069/4000/0340/files/byusbox-booklet-printing.jpg?v=1630277863
+          - img [ref=e124]
+      - generic [ref=e125]:
+        - heading "Some of our Happy Booklet Printing Customers" [level=2] [ref=e126]
+        - list [ref=e127]:
+          - listitem [ref=e128]
+          - listitem [ref=e129]
+          - listitem [ref=e130]
+          - listitem [ref=e131]
+          - listitem [ref=e132]
+          - listitem [ref=e133]
+        - link "Request a Quote Now" [ref=e135] [cursor=pointer]:
+          - /url: https://printcloud.ca/pages/quote-request
+  - contentinfo [ref=e137]:
+    - generic [ref=e138]:
+      - generic [ref=e139]:
+        - generic [ref=e140]:
+          - generic [ref=e141]: Quicklinks
+          - navigation [ref=e142]:
+            - link "Contact Us" [ref=e143] [cursor=pointer]:
+              - /url: /pages/contact-us
+            - link "About Printcloud" [ref=e144] [cursor=pointer]:
+              - /url: /pages/about-us
+            - link "Corporate Web to Print Solutions - Printcloud Portal" [ref=e145] [cursor=pointer]:
+              - /url: /pages/corporate-web-to-print-solutions-printcloud-portal
+            - link "Printcloud Fulfilment & Distribution" [ref=e146] [cursor=pointer]:
+              - /url: /pages/print-cloud-fulfillment-and-distribution
+            - link "Blog" [ref=e147] [cursor=pointer]:
+              - /url: /blogs/news/
+            - link "Frequently Asked Questions" [ref=e148] [cursor=pointer]:
+              - /url: /pages/faqs
+            - link "Shipping Info" [ref=e149] [cursor=pointer]:
+              - /url: /pages/shipping-info
+            - link "Turnaround Info" [ref=e150] [cursor=pointer]:
+              - /url: /pages/turnaround-info
+            - link "Template Guides" [ref=e151] [cursor=pointer]:
+              - /url: /pages/template-guides
+            - link "Printcloud Affiliate Program" [ref=e152] [cursor=pointer]:
+              - /url: /pages/printcloud-affiliate-program
+            - link "Terms & Conditions" [ref=e153] [cursor=pointer]:
+              - /url: /pages/terms-and-conditions-1
+            - link "Privacy Policy" [ref=e154] [cursor=pointer]:
+              - /url: /pages/privacy-policy
+        - generic [ref=e155]:
+          - generic [ref=e156]: Follow us
+          - generic [ref=e157]: Subscribe
+          - paragraph [ref=e158]: Join our email list for printing discounts & promotions.
+          - generic [ref=e159]:
+            - generic [ref=e160]: Email
+            - textbox "Email" [ref=e161]:
+              - /placeholder: Email address
+            - button "Sign Up" [ref=e162] [cursor=pointer]
+        - generic [ref=e163]:
+          - generic [ref=e164]: Check out our
+          - paragraph [ref=e165]: Instagram
+        - generic [ref=e176]:
+          - generic [ref=e177]: Printcloud Inc
+          - generic [ref=e178]:
+            - generic [ref=e179]:
+              - generic [ref=e180]: Canadian Corporate Office
+              - generic [ref=e181]: 1200 Bay Street Suite 1201 Toronto, Ontario M5R 2A5
+            - generic [ref=e182]:
+              - generic [ref=e183]: Printcloud Retail
+              - generic [ref=e184]: "1971 Avenue Road Toronto, Ontario M5M 4A1 Phone: 416 464 4999 Email: support@printcloud.ca Hours: Mon–Fri 9AM–5PM, Sat 10AM–4PM"
+      - generic [ref=e185]:
+        - generic [ref=e186]: © 2026 Printcloud Inc. All rights reserved.
+        - generic [ref=e187]:
+          - navigation [ref=e188]:
+            - link "Contact Us" [ref=e189] [cursor=pointer]:
+              - /url: /pages/contact-us
+            - link "About Printcloud" [ref=e190] [cursor=pointer]:
+              - /url: /pages/about-us
+            - link "Corporate Web to Print Solutions - Printcloud Portal" [ref=e191] [cursor=pointer]:
+              - /url: /pages/corporate-web-to-print-solutions-printcloud-portal
+            - link "Printcloud Fulfilment & Distribution" [ref=e192] [cursor=pointer]:
+              - /url: /pages/print-cloud-fulfillment-and-distribution
+            - link "Blog" [ref=e193] [cursor=pointer]:
+              - /url: /blogs/news/
+            - link "Frequently Asked Questions" [ref=e194] [cursor=pointer]:
+              - /url: /pages/faqs
+            - link "Shipping Info" [ref=e195] [cursor=pointer]:
+              - /url: /pages/shipping-info
+            - link "Turnaround Info" [ref=e196] [cursor=pointer]:
+              - /url: /pages/turnaround-info
+            - link "Template Guides" [ref=e197] [cursor=pointer]:
+              - /url: /pages/template-guides
+            - link "Printcloud Affiliate Program" [ref=e198] [cursor=pointer]:
+              - /url: /pages/printcloud-affiliate-program
+            - link "Terms & Conditions" [ref=e199] [cursor=pointer]:
+              - /url: /pages/terms-and-conditions-1
+            - link "Privacy Policy" [ref=e200] [cursor=pointer]:
+              - /url: /pages/privacy-policy
+          - list "Payment methods" [ref=e201]:
+            - listitem "American express" [ref=e202]:
+              - img "American Express" [ref=e203]
+            - listitem "Apple pay" [ref=e212]:
+              - img "Apple Pay" [ref=e213]
+            - listitem "Bancontact" [ref=e224]:
+              - img "Bancontact" [ref=e225]
+            - listitem "Diners club" [ref=e232]:
+              - img "Diners Club" [ref=e233]
+            - listitem "Discover" [ref=e237]:
+              - img "Discover" [ref=e238]
+            - listitem "Google pay" [ref=e247]:
+              - img "Google Pay" [ref=e248]
+            - listitem "Ideal" [ref=e256]:
+              - img "iDEAL Wero" [ref=e257]
+            - listitem "Master" [ref=e272]:
+              - img "Mastercard" [ref=e273]
+            - listitem "Paypal" [ref=e279]:
+              - img "PayPal" [ref=e280]
+            - listitem "Shopify pay" [ref=e286]:
+              - img "Shop Pay" [ref=e287]
+            - listitem "Visa" [ref=e291]:
+              - img "Visa" [ref=e292]
+  - button "Chat" [ref=e296] [cursor=pointer]:
+    - img "Chat" [ref=e297]

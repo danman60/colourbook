@@ -1,0 +1,50 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - button "Skip to content" [ref=e3] [cursor=pointer]:
+      - generic [ref=e5]: Skip to content
+    - generic [ref=e6]:
+      - link "Back to Bing search" [ref=e7] [cursor=pointer]:
+        - /url: /?FORM=Z9FD1
+        - heading "Back to Bing search" [level=1] [ref=e8]
+      - search [ref=e9]:
+        - button "Search" [ref=e12] [cursor=pointer]
+        - searchbox "Enter your search here - Search suggestions will show as you type" [ref=e13]: print fulfillment canada single booklet shipping "print on demand"
+        - button "Search using an image" [ref=e16] [cursor=pointer]
+    - complementary "Account Rewards and Preferences" [ref=e18]:
+      - button "Microsoft Rewards"
+      - link "Sign in" [ref=e19] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - generic "Sign in" [ref=e20]
+    - navigation "Search Filter" [ref=e21]:
+      - list [ref=e22]:
+        - listitem [ref=e23]:
+          - link "All" [ref=e24] [cursor=pointer]:
+            - /url: /?scope=web&FORM=HDRSC1
+        - listitem [ref=e25]:
+          - link "Search" [ref=e26] [cursor=pointer]:
+            - /url: /copilotsearch?q=print+fulfillment+canada+single+booklet+shipping+%22print+on+demand%22&FORM=CSSCOP
+        - listitem [ref=e27]:
+          - link "Images" [ref=e28] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=49fc229ae07789f5b7097e55a415e187d387026566b16a14d9396b9849b1bccaJmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=1538b807-0d09-6058-0c7d-af260ccc616f&u=a1L2ltYWdlcy9zZWFyY2g_cT1wcmludCtmdWxmaWxsbWVudCtjYW5hZGErc2luZ2xlK2Jvb2tsZXQrc2hpcHBpbmcrJTIycHJpbnQrb24rZGVtYW5kJTIyJkZPUk09SERSU0My&ntb=1
+        - listitem [ref=e29]:
+          - link "Videos" [ref=e30] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=51bdc996cc10b10847d09fdbc5c552df15e5fe3010624aa2b78f03261d3af148JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=1538b807-0d09-6058-0c7d-af260ccc616f&u=a1L3ZpZGVvcy9zZWFyY2g_cT1wcmludCtmdWxmaWxsbWVudCtjYW5hZGErc2luZ2xlK2Jvb2tsZXQrc2hpcHBpbmcrJTIycHJpbnQrb24rZGVtYW5kJTIyJkZPUk09SERSU0Mz&ntb=1
+        - listitem [ref=e31]:
+          - link "Maps" [ref=e32] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=e2b053431a439013be13ebd8a642a1f51b82e13935889b282b40a0f726b96a64JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=1538b807-0d09-6058-0c7d-af260ccc616f&u=a1L21hcHM_cT1wcmludCtmdWxmaWxsbWVudCtjYW5hZGErc2luZ2xlK2Jvb2tsZXQrc2hpcHBpbmcrJTIycHJpbnQrb24rZGVtYW5kJTIyJkZPUk09SERSU0M0&ntb=1
+        - listitem [ref=e33]:
+          - link "News" [ref=e34] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=6816a3f89ba3532798c2a830326f5ce4cb88582840fcf66feef71a2483ded7e8JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=1538b807-0d09-6058-0c7d-af260ccc616f&u=a1L25ld3Mvc2VhcmNoP3E9cHJpbnQrZnVsZmlsbG1lbnQrY2FuYWRhK3NpbmdsZStib29rbGV0K3NoaXBwaW5nKyUyMnByaW50K29uK2RlbWFuZCUyMiZGT1JNPUhEUlNDNg&ntb=1
+        - listitem [ref=e35]:
+          - button "More" [ref=e36] [cursor=pointer]:
+            - img [ref=e38]
+            - text: More
+  - contentinfo "Footer" [ref=e40]:
+    - generic [ref=e41]:
+      - list:
+        - listitem [ref=e42]:
+          - link "Privacy" [ref=e43] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=f8ad082ad3e16798bfcf8ce4640fb280b0951cc3c7e6bc4a3a5cbfb65cdaaf6eJmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=1538b807-0d09-6058-0c7d-af260ccc616f&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1
+        - listitem [ref=e44]:
+          - link "Terms" [ref=e45] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=e190b60d98a8886d4a6f3211848a5157eb645cc08d6ab5f9867906295956ddafJmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=1538b807-0d09-6058-0c7d-af260ccc616f&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1

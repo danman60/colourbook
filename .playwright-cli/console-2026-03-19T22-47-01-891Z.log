@@ -1,0 +1,14 @@
+[     331ms] [WARNING] A preload for 'https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js' is found, but is not used due to an integrity mismatch. @ https://www.ingramspark.com/pricing:0
+[     341ms] [WARNING] A preload for 'https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css' is found, but is not used due to an integrity mismatch. @ https://www.ingramspark.com/pricing:683
+[     344ms] [WARNING] A preload for 'https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js' is found, but is not used due to an integrity mismatch. @ https://www.ingramspark.com/pricing:0
+[     466ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cdn.sajari.com/js/sj.js:0
+[     469ms] TypeError: Cannot set properties of null (setting 'onclick')
+    at https://www.ingramspark.com/pricing:2452:50
+[     469ms] TypeError: Cannot set properties of null (setting 'onclick')
+    at https://www.ingramspark.com/pricing:2463:47
+[    5116ms] [WARNING] The resource https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ingramspark.com/pricing:0
+[    5116ms] [WARNING] The resource https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ingramspark.com/pricing:0
+[    5116ms] [WARNING] The resource https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ingramspark.com/pricing:0
+[   13540ms] [WARNING] The resource https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ingramspark.com/pricing:0
+[   13540ms] [WARNING] The resource https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ingramspark.com/pricing:0
+[   13540ms] [WARNING] The resource https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ingramspark.com/pricing:0

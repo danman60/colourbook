@@ -1,0 +1,456 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e9]:
+      - button "English" [ref=e11] [cursor=pointer]: English
+      - text: "|"
+      - link "Help" [ref=e13] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/help?ref_=kdp_kdp_TAC_TN_help
+      - text: "|"
+      - link "Sign in" [ref=e14] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin?ref_=kdp_kdp_TAC_TN_si
+      - text: "|"
+      - button "Give Feedback" [ref=e17] [cursor=pointer]: Give Feedback
+    - separator [ref=e19]
+    - generic [ref=e21]:
+      - link [ref=e23] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin
+      - generic [ref=e25]:
+        - link "Bookshelf" [ref=e26] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/bookshelf?ref_=kdp_kdp_TAC_TN_bs
+        - text: "|"
+        - link "Reports" [ref=e27] [cursor=pointer]:
+          - /url: https://kdpreports.amazon.com/
+        - text: "|"
+        - link "Community" [ref=e28] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+        - text: "|"
+        - link "Marketing" [ref=e29] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/marketing/manager?ref_=kdp_kdp_TAC_TN_mk
+  - generic [ref=e33]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - heading "Help Topics" [level=3] [ref=e39]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - generic [ref=e44]:
+              - text: Help
+              - list [ref=e45]:
+                - listitem [ref=e46]:
+                  - link "KDP Help Center Home" [ref=e48] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634280
+          - listitem [ref=e49]:
+            - generic [ref=e50]:
+              - text: Account & Taxes
+              - list [ref=e51]:
+                - listitem [ref=e52]:
+                  - link "Set up your KDP account" [ref=e54] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHASDBMPJDXLKXBC
+                - listitem [ref=e55]:
+                  - link "CreateSpace Account" [ref=e57] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GSJULX3WGP36HQ3R
+                - listitem [ref=e58]:
+                  - link "Tax Information" [ref=e60] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723290
+          - listitem [ref=e61]:
+            - generic [ref=e62]:
+              - text: Book Formatting
+              - list [ref=e63]:
+                - listitem [ref=e64]:
+                  - link "Format Your Paperback" [ref=e66] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201834190
+                - listitem [ref=e67]:
+                  - link "Format Your Hardcover" [ref=e69] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GKYZRXFBZH2LDXAK
+                - listitem [ref=e70]:
+                  - link "Format Your eBook" [ref=e72] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723130
+                - listitem [ref=e73]:
+                  - link "Tools and Resources" [ref=e75] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723100
+          - listitem [ref=e76]:
+            - generic [ref=e77]:
+              - text: KDP Publishing
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Start publishing with KDP" [ref=e81] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHKDSCW2KQ3K4UU4
+                - listitem [ref=e82]:
+                  - generic [ref=e83]:
+                    - link "Create a Book" [ref=e84] [cursor=pointer]:
+                      - /url: /en_US/help/topic/G202172740
+                    - list [ref=e85]:
+                      - listitem [ref=e86]:
+                        - link "Book Detail Resources" [ref=e88] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202105800
+                      - listitem [ref=e89]:
+                        - link "Release Date Options" [ref=e91] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GZUV7SNV728WT4QE
+                      - listitem [ref=e92]:
+                        - link "Upload Book Resources" [ref=e94] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202175860
+                      - listitem [ref=e95]:
+                        - link "Pricing Resources" [ref=e97] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G201723080
+                      - listitem [ref=e98]:
+                        - link "Timelines" [ref=e100] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202173620
+                      - listitem [ref=e101]:
+                        - link "Book Status" [ref=e103] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G200627450
+                      - listitem [ref=e104]:
+                        - link "Low-Content Books" [ref=e106] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GGE5T76TWKA85DJM
+                - listitem [ref=e107]:
+                  - link "Hardcover" [ref=e109] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GAVW3FZZAKA2KY3B
+                - listitem [ref=e110]:
+                  - link "Start a Book Series" [ref=e112] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GMFKBUS43QQ5AJ5A
+          - listitem [ref=e113]:
+            - generic [ref=e114]:
+              - text: Orders & Book Copies
+              - list [ref=e115]:
+                - listitem [ref=e116]:
+                  - link "Proof and Author Copies" [ref=e118] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G7BBN68RYX5UMDZF
+          - listitem [ref=e119]:
+            - generic [ref=e120]:
+              - text: Amazon Store & Detail Page
+              - list [ref=e121]:
+                - listitem [ref=e122]:
+                  - link "KDP Categories" [ref=e124] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652170
+                - listitem [ref=e125]:
+                  - link "Read Sample (Look Inside the Book)" [ref=e127] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644250
+                - listitem [ref=e128]:
+                  - link "Customer Reviews" [ref=e130] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202101910
+                - listitem [ref=e131]:
+                  - link "Search Results" [ref=e133] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GATLM5TG2NFRXQ89
+                - listitem [ref=e134]:
+                  - link "Link Your Books Together" [ref=e136] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652220
+                - listitem [ref=e137]:
+                  - link "Sales Ranking" [ref=e139] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201648140
+                - listitem [ref=e140]:
+                  - link "Book Trends Data" [ref=e142] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G3WC49TM63DUM4VW
+                - listitem [ref=e143]:
+                  - link "Recaps" [ref=e145] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHY9YRK5N6ZQJTNJ
+          - listitem [ref=e146]:
+            - generic [ref=e147]:
+              - text: Marketing & Distribution
+              - list [ref=e148]:
+                - listitem [ref=e149]:
+                  - link "Guidelines for use of the Available at Amazon Badge by KDP Publishers" [ref=e151] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G9WES4WJAC3GUVSV
+                - listitem [ref=e152]:
+                  - link "Ways to Promote Your Book" [ref=e154] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQSKV8L8EM6APYHN
+                - listitem [ref=e155]:
+                  - link "KDP Select" [ref=e157] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200798990
+                - listitem [ref=e158]:
+                  - link "Author Central" [ref=e160] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644310
+                - listitem [ref=e161]:
+                  - link "A+ Content" [ref=e163] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHL7P99B7AA543CN
+                - listitem [ref=e164]:
+                  - link "Advertising for KDP books" [ref=e166] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201499010
+                - listitem [ref=e167]:
+                  - link "Expanded Distribution" [ref=e169] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQTT4W3T5AYK7L45
+                - listitem [ref=e170]:
+                  - link "Merchandising Tips" [ref=e172] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200673650
+                - listitem [ref=e173]:
+                  - link "Nominate Your eBook for a Promotion (Beta)" [ref=e175] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHNKT7V426GVDM3G
+          - listitem [ref=e176]:
+            - generic [ref=e177]:
+              - text: Book Updates
+              - list [ref=e178]:
+                - listitem [ref=e179]:
+                  - link "Update Your Book" [ref=e181] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GBMC3A6JNGW9DU7X
+          - listitem [ref=e182]:
+            - generic [ref=e183]:
+              - text: Payments & Reports
+              - list [ref=e184]:
+                - listitem [ref=e185]:
+                  - link "Royalties" [ref=e187] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202181110
+                - listitem [ref=e188]:
+                  - link "KDP Reports" [ref=e190] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GVTTXHKHVPAPBEDQ
+                - listitem [ref=e191]:
+                  - link "KDP Payments" [ref=e193] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200641050
+          - listitem [ref=e194]:
+            - generic [ref=e195]:
+              - text: Legal & Content Guidelines
+              - list [ref=e196]:
+                - listitem [ref=e197]:
+                  - link "Kindle Direct Publishing Terms and Conditions" [ref=e199] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200627430
+                - listitem [ref=e200]:
+                  - link "Program Policies" [ref=e202] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634540
+          - listitem [ref=e203]:
+            - generic [ref=e204]:
+              - text: User Guides
+              - list [ref=e205]:
+                - listitem [ref=e206]:
+                  - link "Kindle Publishing Guidelines" [ref=e208] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GU72M65VRFPH43L6
+                - listitem [ref=e209]:
+                  - link "KDP Jumpstart" [ref=e211] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202187740
+                - listitem [ref=e212]:
+                  - link "KDP University" [ref=e214] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200783400
+      - generic [ref=e215]:
+        - heading "Contact Us" [level=3] [ref=e218]
+        - generic [ref=e220]:
+          - paragraph [ref=e221]: Have feedback? Can't find your answer in our Help pages?
+          - link "Contact Us" [ref=e224] [cursor=pointer]:
+            - /url: /en_US/contact-us
+    - generic [ref=e226]:
+      - generic [ref=e232]:
+        - searchbox "Topic or Keyword" [ref=e236]
+        - generic [ref=e240] [cursor=pointer]:
+          - button "Search Help" [ref=e241]
+          - generic [ref=e242]: Search Help
+      - generic [ref=e243]:
+        - text: KDP Publishing
+        - link "Create a Book" [ref=e245] [cursor=pointer]:
+          - /url: /en_US/help/topic/G202172740
+        - link "Low-Content Books" [ref=e247] [cursor=pointer]:
+          - /url: /en_US/help/topic/GGE5T76TWKA85DJM
+      - generic [ref=e249]:
+        - heading "Low-Content Books" [level=2] [ref=e250]
+        - generic [ref=e251]:
+          - text: A low-content book has minimal or no content on the interior pages. Low-content books are generally repetitive, and designed to be filled in by the user. This does not typically include activity books, such as puzzle books or coloring books, which generally do not feature repetitive content on each page. See common examples of low-content books in the table below, but note that there can be exceptions.
+          - text: Low-content books do not require an ISBN. If you want an ISBN for your low-content book, you can use your own ISBN, or publish without an ISBN. Low-content books are not eligible for the free KDP ISBN. See the differences between using your own ISBN and publishing without an ISBN below.
+          - text: "Note: we don’t currently offer Release Date for low-content books."
+          - paragraph
+          - generic [ref=e254]:
+            - heading "Contents" [level=3] [ref=e255]
+            - separator [ref=e256]
+            - listitem [ref=e257]:
+              - link "Examples of low-content books" [ref=e258] [cursor=pointer]:
+                - /url: "#examples"
+            - listitem [ref=e259]:
+              - link "How to create a low-content book" [ref=e260] [cursor=pointer]:
+                - /url: "#howto"
+            - listitem [ref=e261]:
+              - link "What type of barcode will appear on a low-content book?" [ref=e262] [cursor=pointer]:
+                - /url: "#barcode"
+            - listitem [ref=e263]:
+              - link "What information can be updated after publishing a low-content book?" [ref=e264] [cursor=pointer]:
+                - /url: "#updates"
+            - listitem [ref=e265]:
+              - link "Changing your ISBN option" [ref=e266] [cursor=pointer]:
+                - /url: "#changeISBN"
+            - listitem [ref=e267]:
+              - link "Differences between using your own ISBN and publishing without an ISBN" [ref=e268] [cursor=pointer]:
+                - /url: "#differences"
+          - separator [ref=e269]
+          - heading "Examples of low-content books" [level=3] [ref=e270]
+          - table [ref=e271]:
+            - rowgroup [ref=e272]:
+              - row "Low-Content Not Generally Low-Content" [ref=e273]:
+                - columnheader "Low-Content" [ref=e274]
+                - columnheader "Not Generally Low-Content" [ref=e275]
+            - rowgroup [ref=e276]:
+              - row "Notebooks Novels" [ref=e277]:
+                - cell "Notebooks" [ref=e278]
+                - cell "Novels" [ref=e279]
+              - row "Planners Nonfiction" [ref=e280]:
+                - cell "Planners" [ref=e281]
+                - cell "Nonfiction" [ref=e282]
+              - row "Diaries/Journals Puzzle books" [ref=e283]:
+                - cell "Diaries/Journals" [ref=e284]
+                - cell "Puzzle books" [ref=e285]
+              - row "Prompt journals Coloring books" [ref=e286]:
+                - cell "Prompt journals" [ref=e287]
+                - cell "Coloring books" [ref=e288]
+              - row "Log books (i.e., tracking habits, activity, thankfulness) Photography" [ref=e289]:
+                - cell "Log books (i.e., tracking habits, activity, thankfulness)" [ref=e290]
+                - cell "Photography" [ref=e291]
+              - row "Coupon books Sheet music" [ref=e292]:
+                - cell "Coupon books" [ref=e293]
+                - cell "Sheet music" [ref=e294]
+              - row "Score card templates Manuals" [ref=e295]:
+                - cell "Score card templates" [ref=e296]
+                - cell "Manuals" [ref=e297]
+              - row "Crafting templates (i.e., scrapbook paper, ephemera books, etc.) Textbooks" [ref=e298]:
+                - cell "Crafting templates (i.e., scrapbook paper, ephemera books, etc.)" [ref=e299]
+                - cell "Textbooks" [ref=e300]
+              - row "Blank sheet music (also known as manuscript or staff paper) Children's books" [ref=e301]:
+                - cell "Blank sheet music (also known as manuscript or staff paper)" [ref=e302]
+                - cell "Children's books" [ref=e303]
+          - text: "Note: there can be exceptions to these examples."
+          - separator [ref=e304]
+          - heading "How to create a low-content book" [level=3] [ref=e305]
+          - text: "Creating a low-content book is similar to creating other print books, but your ISBN options are different as noted in the steps below. To publish a low-content book:"
+          - list [ref=e306]:
+            - listitem [ref=e307]:
+              - text: Go to your
+              - link "Bookshelf" [ref=e308] [cursor=pointer]:
+                - /url: https://kdp.amazon.com/bookshelf
+              - text: .
+            - listitem [ref=e309]: Click + Create new title or series and then select Create paperback or Create hardcover.
+            - listitem [ref=e310]:
+              - text: "Enter your information for each section as follows:"
+              - list [ref=e311]:
+                - listitem [ref=e312]: Paperback or Hardcover details. Enter your title, description, keywords, etc. Under Categories you need to check the Low-content box. Please note that if you do not select this box, or select a different box, your book will be rejected.
+                - listitem [ref=e313]: Paperback or Hardcover content. Under Print ISBN, you can choose between Publish without an ISBN or Use my own ISBN. Upload your manuscript and cover files, preview your book, and order a proof.
+                - listitem [ref=e314]: Paperback or Hardcover rights and pricing. Choose the territories where you hold distribution rights and set your list price.
+            - listitem [ref=e315]: After entering your information, click Publish Your Paperback Book or Publish Your Hardcover Book.
+          - text: See more detailed instructions on
+          - link "creating a book" [ref=e316] [cursor=pointer]:
+            - /url: https://kdp.amazon.com/help/topic/G202172740
+          - text: .
+          - separator [ref=e317]
+          - heading "What type of barcode will appear on a low-content book?" [level=3] [ref=e318]
+          - text: If you use your own ISBN, you can upload a cover with or without a barcode. If you choose the option Publish without an ISBN, or decide not to provide your own barcode, we'll automatically place one on your back cover.
+          - text: We'll place a barcode in a 2" (50.8 mm) by 1.2" (30.5 mm) white box in the lower right-hand corner of your book's back cover. If you leave images or text on this part of the cover, the barcode will cover them during printing, which could result in your file being rejected, so don't include any text or objects in this area.
+          - text: Transparency codes are not available for low-content books published without an ISBN. If you’d like to enable a Transparency code for your low-content book, you can buy your own ISBN from Bowker, or through your local ISBN agency. Learn more about
+          - link "barcodes and transparency codes" [ref=e319] [cursor=pointer]:
+            - /url: https://kdp.amazon.com/help?topicId=G5HDYGP4BXLX4RUW
+          - text: .
+          - separator [ref=e320]
+          - heading "What information can be updated after publishing a low-content book?" [level=3] [ref=e321]
+          - text: After publishing your book, certain features are locked. Learn more about the
+          - link "changes that can be made after publishing" [ref=e322] [cursor=pointer]:
+            - /url: https://kdp.amazon.com/help/topic/G200736410#can_update_after_publishing
+          - text: .
+          - separator [ref=e323]
+          - heading "Changing your ISBN option" [level=3] [ref=e324]
+          - text: You cannot change your ISBN selection after you've published your book.
+          - text: If you need to change your ISBN selection after publishing your book, you’ll need to unpublish your book from your KDP Bookshelf, and then republish it. See more about
+          - link "unpublishing a book" [ref=e325] [cursor=pointer]:
+            - /url: https://kdp.amazon.com/help/topic/G4QJH4ENN4FZRFMP
+          - text: .
+          - separator [ref=e326]
+          - heading "Differences between using your own ISBN and publishing without an ISBN" [level=3] [ref=e327]
+          - text: There are a few differences regarding supported features if you decide to use your own ISBN or publish your low-content book without one, which we've included in the below table.
+          - table [ref=e328]:
+            - rowgroup [ref=e329]:
+              - row "Expanded Distribution Expanded Distribution is not supported for low-content books, regardless of the ISBN option you select. Learn more about enrollment requirements." [ref=e330]:
+                - cell "Expanded Distribution" [ref=e331]
+                - cell "Expanded Distribution is not supported for low-content books, regardless of the ISBN option you select. Learn more about enrollment requirements." [ref=e332]:
+                  - text: Expanded Distribution is not supported for low-content books, regardless of the ISBN option you select. Learn more about
+                  - link "enrollment requirements" [ref=e333] [cursor=pointer]:
+                    - /url: https://kdp.amazon.com/help/topic/GQTT4W3T5AYK7L45#eligibility
+                  - text: .
+              - row "Read Sample (Look Inside the Book) feature The sample and the back cover thumbnail are currently not supported for low-content books published without ISBN. If you’d like to activate this feature for your book, we recommend you to buy your own ISBN from Bowker or through your local ISBN agency. Learn more about using your own ISBN. Alternatively, you can use A+ Content to add images of your book’s interior so buyers can see what it looks like. These images will appear on your book detail page. Learn more about A+ Content." [ref=e334]:
+                - cell "Read Sample (Look Inside the Book) feature" [ref=e335]
+                - cell "The sample and the back cover thumbnail are currently not supported for low-content books published without ISBN. If you’d like to activate this feature for your book, we recommend you to buy your own ISBN from Bowker or through your local ISBN agency. Learn more about using your own ISBN. Alternatively, you can use A+ Content to add images of your book’s interior so buyers can see what it looks like. These images will appear on your book detail page. Learn more about A+ Content." [ref=e336]:
+                  - text: The sample and the back cover thumbnail are currently not supported for low-content books published without ISBN. If you’d like to activate this feature for your book, we recommend you to buy your own ISBN from Bowker or through your local ISBN agency. Learn more about
+                  - link "using your own ISBN" [ref=e337] [cursor=pointer]:
+                    - /url: https://kdp.amazon.com/help/topic/G201834170#Howto_own_ISBN
+                  - text: .
+                  - text: Alternatively, you can use A+ Content to add images of your book’s interior so buyers can see what it looks like. These images will appear on your book detail page. Learn more about
+                  - link "A+ Content" [ref=e338] [cursor=pointer]:
+                    - /url: /help?topicId=GHL7P99B7AA543CN
+                  - text: .
+              - row "Series Low-content books are not eligible for creating a series, regardless of the ISBN option you select. Learn more about series." [ref=e339]:
+                - cell "Series" [ref=e340]
+                - cell "Low-content books are not eligible for creating a series, regardless of the ISBN option you select. Learn more about series." [ref=e341]:
+                  - text: Low-content books are not eligible for creating a series, regardless of the ISBN option you select. Learn more about
+                  - link "series" [ref=e342] [cursor=pointer]:
+                    - /url: https://kdp.amazon.com/help/topic/GMFKBUS43QQ5AJ5A
+                  - text: .
+              - row "Transparency codes Transparency codes are not available for low-content books published without an ISBN. If you’d like to enable a Transparency code for your low-content book, you can buy your own ISBN from Bowker or through your local ISBN agency. Learn more about barcodes and transparency codes." [ref=e343]:
+                - cell "Transparency codes" [ref=e344]
+                - cell "Transparency codes are not available for low-content books published without an ISBN. If you’d like to enable a Transparency code for your low-content book, you can buy your own ISBN from Bowker or through your local ISBN agency. Learn more about barcodes and transparency codes." [ref=e345]:
+                  - text: Transparency codes are not available for low-content books published without an ISBN. If you’d like to enable a Transparency code for your low-content book, you can buy your own ISBN from Bowker or through your local ISBN agency. Learn more about
+                  - link "barcodes and transparency codes" [ref=e346] [cursor=pointer]:
+                    - /url: https://kdp.amazon.com/help?topicId=G5HDYGP4BXLX4RUW
+                  - text: .
+          - generic [ref=e349]:
+            - heading "Was this article helpful? Yes | No" [level=3] [ref=e350]:
+              - text: Was this article helpful?
+              - link "Yes" [ref=e351] [cursor=pointer]:
+                - /url: https://amazoninteu.qualtrics.com/jfe/form/SV_8CFu40iXSY3ksQe
+              - text: "|"
+              - link "No" [ref=e352] [cursor=pointer]:
+                - /url: https://amazoninteu.qualtrics.com/jfe/form/SV_8CFu40iXSY3ksQe
+            - text: The survey is hosted by Qualtrics, so you'll visit their site to fill it out.
+          - paragraph
+  - generic [ref=e353]:
+    - generic [ref=e355]:
+      - generic:
+        - generic [ref=e362]:
+          - paragraph [ref=e366]:
+            - generic [ref=e367]:
+              - text: Make more money and reach more readers through Kindle Unlimited.
+              - link "Learn More" [ref=e368] [cursor=pointer]:
+                - /url: https://kdp.amazon.com/en_US/select
+          - img "KDP Select logo" [ref=e369]
+        - generic [ref=e377]:
+          - paragraph [ref=e379]: Total KDP Select Author Earnings
+          - generic [ref=e381]:
+            - paragraph [ref=e383]: February 2026
+            - paragraph [ref=e385]: •
+            - paragraph [ref=e387]: $61.7 Million
+    - generic [ref=e388]:
+      - link "Amazon Kindle logo" [ref=e390] [cursor=pointer]:
+        - /url: http://www.amazon.com
+        - img "Amazon Kindle logo" [ref=e391]
+      - generic [ref=e392]:
+        - text: © 1996-2026, Amazon.com, Inc. or its affiliates. All Rights Reserved.
+        - text: Amazon and Kindle are trademarks of Amazon.com Inc. or its affiliates.
+      - link "Kindle Direct Publishing on Facebook, opens in a new window." [ref=e395] [cursor=pointer]:
+        - /url: https://www.facebook.com/KindleDirectPublishing
+      - link "Kindle Direct Publishing on X, opens in a new window." [ref=e398] [cursor=pointer]:
+        - /url: https://twitter.com/AmazonKDP
+      - link "Kindle Direct Publishing on Instagram, opens in a new window." [ref=e401] [cursor=pointer]:
+        - /url: https://www.instagram.com/amazonkdp?igsh=cmxubTlzbTAwdDl5
+      - generic [ref=e403]:
+        - link "KDP Select Earn more money and reach new readers" [ref=e405] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/select?ref_=kdp_kdp_TAC_FOOT_kdps
+          - generic [ref=e406]: KDP Select
+          - text: Earn more money and
+          - text: reach new readers
+        - link "KDP Community Connect with experts and fellow authors" [ref=e408] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+          - generic [ref=e409]: KDP Community
+          - text: Connect with experts
+          - text: and fellow authors
+        - link "CreateSpace Indie print publishing made easy" [ref=e411] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/createspace-transfer
+          - generic [ref=e412]: CreateSpace
+          - text: Indie print publishing
+          - text: made easy
+        - link "ACX Indie audiobook publishing made easy" [ref=e414] [cursor=pointer]:
+          - /url: https://www.acx.com/?utm_source=KDP&utm_medium=w&utm_campaign=home
+          - generic [ref=e415]: ACX
+          - text: Indie audiobook publishing
+          - text: made easy
+    - generic [ref=e417]:
+      - link "KDP Terms and Conditions" [ref=e418] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/terms-and-conditions?ref_=kdp_kdp_TAC_FOOT_tac
+      - text: "|"
+      - link "Privacy Notice" [ref=e419] [cursor=pointer]:
+        - /url: https://www.amazon.com/gp/help/customer/display.html?ie=UTF8&nodeId=468496
+      - text: "|"
+      - link "Conditions of Use" [ref=e420] [cursor=pointer]:
+        - /url: http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088
+      - text: "|"
+      - link "Contact Us" [ref=e421] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/contact-us?ref_=kdp_kdp_TAC_FOOT_cu
+      - text: "|"
+      - link "Join Our Team" [ref=e422] [cursor=pointer]:
+        - /url: https://www.amazon.jobs/en/teams/author-publisher-experience
+      - text: "|"
+      - link "kdp.amazon.co.jp" [ref=e423] [cursor=pointer]:
+        - /url: https://kdp.amazon.co.jp/

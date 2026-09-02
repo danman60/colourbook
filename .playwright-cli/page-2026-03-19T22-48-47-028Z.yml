@@ -1,0 +1,323 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e6]:
+        - link "Skip to Main Content" [ref=e7] [cursor=pointer]:
+          - /url: "#main-content"
+        - article [ref=e8]:
+          - generic [ref=e10]:
+            - img [ref=e12]
+            - generic [ref=e14]:
+              - text: "Important:"
+              - link "Some sections of our website" [ref=e15] [cursor=pointer]:
+                - /url: /cpc/en/our-company/news-and-media/corporate-news/closures-and-service-interruptions/2026-03-19-outage-details-saturday-march-21st-from-11-40-pm-until-sunday-march-22-at-5-00-am-eastern-time-et
+              - text: will be unavailable while we perform scheduled maintenance on Saturday, March 21st from 11:40 p.m. until Sunday, March 22 at 5:00 a.m. Eastern Time.
+            - button "Close notification" [ref=e17] [cursor=pointer]:
+              - img [ref=e18]
+        - navigation "Main" [ref=e22]:
+          - generic [ref=e24]:
+            - generic [ref=e25]:
+              - list "Primary Menu" [ref=e27]:
+                - listitem [ref=e28]:
+                  - link "Personal" [ref=e29] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/home.page?
+                    - generic [ref=e30]: Personal
+                - listitem [ref=e31]:
+                  - link "Small business" [ref=e32] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/small-business.page?
+                    - generic [ref=e33]: Small business
+                - listitem [ref=e34]:
+                  - link "Commercial" [ref=e35] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/commercial.page?
+                    - generic [ref=e36]: Commercial
+              - list [ref=e38]:
+                - listitem [ref=e39]:
+                  - link "Shop" [ref=e40] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/store-boutique/en/home
+                    - generic [ref=e41]: Shop
+                - listitem [ref=e42]:
+                  - link "Our company" [ref=e43] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company.page
+                    - generic [ref=e44]: Our company
+                - listitem [ref=e45]:
+                  - link "Support" [ref=e46] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/support.page
+                    - generic [ref=e47]: Support
+                - listitem [ref=e48]
+                - listitem [ref=e50]:
+                  - link "FR" [ref=e51] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e53]
+                    - generic [ref=e55]: FR
+                - listitem [ref=e56]:
+                  - link "Sign in" [ref=e57] [cursor=pointer]:
+                    - /url: https://sso-osu.canadapost-postescanada.ca/lfe-cap/en/login
+                    - img [ref=e59]
+                    - generic [ref=e63]: Sign in
+            - generic "Secondary navigation" [ref=e64]:
+              - generic [ref=e65]:
+                - link "Canada Post" [ref=e67] [cursor=pointer]:
+                  - /url: https://www.canadapost-postescanada.ca/cpc/en/home.page?name=tgt
+                  - img "Canada Post" [ref=e68]
+                - list "Secondary Menu" [ref=e72]:
+                  - listitem [ref=e73]:
+                    - button "Sending" [ref=e74] [cursor=pointer]:
+                      - generic [ref=e75]: Sending
+                  - listitem [ref=e76]:
+                    - button "Receiving" [ref=e77] [cursor=pointer]:
+                      - generic [ref=e78]: Receiving
+                  - listitem [ref=e79]:
+                    - button "Money services" [ref=e80] [cursor=pointer]:
+                      - generic [ref=e81]: Money services
+                  - listitem [ref=e82]:
+                    - button "Stamps and coins" [ref=e83] [cursor=pointer]:
+                      - generic [ref=e84]: Stamps and coins
+              - list [ref=e86]:
+                - listitem [ref=e87]:
+                  - list [ref=e88]:
+                    - listitem [ref=e89]:
+                      - button "Tools" [ref=e90] [cursor=pointer]:
+                        - generic [ref=e91]: Tools
+                - listitem [ref=e92]:
+                  - button "Search Canada Post website" [ref=e93] [cursor=pointer]:
+                    - generic [ref=e94]: Search
+                    - img [ref=e95]
+    - main [ref=e98]:
+      - generic [ref=e101]:
+        - img "A glacial lake surrounded by green mountains." [ref=e103]
+        - generic [ref=e105]:
+          - navigation "Breadcrumb" [ref=e106]:
+            - list [ref=e107]:
+              - listitem [ref=e108]:
+                - link "Personal" [ref=e109] [cursor=pointer]:
+                  - /url: /cpc/en/home.page?
+          - heading "Send within Canada" [level=1] [ref=e111]
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - heading "Send mail and packages within Canada" [level=2] [ref=e114]
+            - paragraph [ref=e115]: Compare domestic shipping and mailing services; view restrictions; and learn how to prepare your letters, documents and cards with the right amount of postage.
+            - link "Find out more about shipping and mailing services within Canada." [ref=e116] [cursor=pointer]:
+              - /url: "#OptionForShipping"
+              - text: Find out more
+          - generic [ref=e117]:
+            - heading "Quick links" [level=2] [ref=e118]
+            - list "Quick links" [ref=e120]:
+              - listitem [ref=e121]:
+                - link "Find a rate and send" [ref=e122] [cursor=pointer]:
+                  - /url: /cpc/en/tools/find-a-rate.page
+              - listitem [ref=e123]:
+                - link "Find a postal code" [ref=e124] [cursor=pointer]:
+                  - /url: /cpc/en/tools/find-a-postal-code.page
+              - listitem [ref=e125]:
+                - link "Track an item" [ref=e126] [cursor=pointer]:
+                  - /url: /track-reperage
+              - listitem [ref=e127]:
+                - link "How to address Lettermail" [ref=e128] [cursor=pointer]:
+                  - /url: /cpc/en/support/articles/lettermail/how-to-address-lettermail.page
+      - generic [ref=e131]:
+        - generic [ref=e135]:
+          - heading "Options for shipping and mailing within Canada" [level=2] [ref=e138]
+          - generic [ref=e139]:
+            - generic [ref=e140]:
+              - heading "National shipping services" [level=3] [ref=e141]
+              - generic [ref=e143]:
+                - paragraph [ref=e144]: "Ship packages to any address in Canada with these shipping services:"
+                - paragraph [ref=e145]:
+                  - link "Priority™" [ref=e146] [cursor=pointer]:
+                    - /url: /cpc/en/personal/send-within-canada/compare-services/priority.page
+                  - text: – our fastest option
+                - paragraph [ref=e147]:
+                  - link "Xpresspost™" [ref=e148] [cursor=pointer]:
+                    - /url: /cpc/en/personal/send-within-canada/compare-services/xpresspost.page
+                  - text: – next-day and 2-day shipping
+                - paragraph [ref=e149]:
+                  - link "Flat rate box" [ref=e150] [cursor=pointer]:
+                    - /url: /cpc/en/personal/stamps-and-packaging/flat-rate-box.page
+                  - text: – postage included shipping boxes in 4 sizes
+                - paragraph [ref=e151]:
+                  - link "Regular Parcel™" [ref=e152] [cursor=pointer]:
+                    - /url: /cpc/en/personal/send-within-canada/compare-services/regular.page
+                  - text: – affordable ground shipping
+                - link "Compare services from Canada Post for domestic shipping. Find out more on our website." [ref=e154] [cursor=pointer]:
+                  - /url: /cpc/en/personal/send-within-canada/compare-services.page
+                  - text: Compare services
+            - generic [ref=e155]:
+              - heading "Registered Mail (Canada)" [level=3] [ref=e156]
+              - generic [ref=e158]:
+                - paragraph [ref=e159]: Get proof of delivery when sending letters and documents within Canada.
+                - list [ref=e160]:
+                  - listitem [ref=e161]: Signature on delivery
+                  - listitem [ref=e162]: Date-stamped receipt
+                  - listitem [ref=e163]: Available for purchase at your local post office
+                - link "Send Registered Mail with Canada Post. Find out more on our website." [ref=e165] [cursor=pointer]:
+                  - /url: /cpc/en/personal/send-within-canada/registered-mail.page
+                  - text: Send Registered Mail™
+            - generic [ref=e166]:
+              - heading "Shipping restrictions" [level=3] [ref=e167]
+              - generic [ref=e169]:
+                - paragraph [ref=e170]: Keep up with the do's and don'ts of domestic shipping.
+                - list [ref=e171]:
+                  - listitem [ref=e172]: Stay up to date on rules, restrictions and guidelines.
+                  - listitem [ref=e173]: Learn the difference between prohibited and controlled items.
+                  - listitem [ref=e174]: Get tips on how to package your item to guarantee safe delivery.
+                - link "View restrictions for domestic shipping with Canada Post." [ref=e176] [cursor=pointer]:
+                  - /url: /cpc/en/personal/sending-guidelines/restrictions.page
+                  - text: View restrictions
+        - generic [ref=e178]:
+          - img "A person deposits an envelope into the slot of a street letter box." [ref=e180]
+          - generic [ref=e181]:
+            - heading "Size and weight guidelines for letters" [level=2] [ref=e182]
+            - generic [ref=e183]:
+              - paragraph [ref=e184]: Postage pricing is based on the size and weight of your letter. Learn how to purchase the right postage.
+              - link "Get all the details about postage and letter sizing on our website." [ref=e185] [cursor=pointer]:
+                - /url: /cpc/en/personal/sending-guidelines/letter-size.page
+                - text: Get all the
+                - generic [ref=e186]: details
+        - generic [ref=e191]:
+          - heading "In the shop" [level=2] [ref=e192]
+          - paragraph [ref=e193]: Find everything you need to get your item to its destination.
+          - generic [ref=e194]:
+            - generic [ref=e196]:
+              - heading [level=3] [ref=e198]: Shop flat rate (prepaid) products
+              - link "Shop flat rate (prepaid) products" [ref=e199] [cursor=pointer]:
+                - /url: https://store.canadapost-postescanada.ca/store-boutique/en/8/c/flat-rate-prepaid-products
+            - generic [ref=e201]:
+              - heading [level=3] [ref=e203]: Shop mailers and envelopes
+              - link "Shop mailers and envelopes" [ref=e204] [cursor=pointer]:
+                - /url: https://store.canadapost-postescanada.ca/store-boutique/en/7/c/shipping-supplies?facetValueFilter=tenant%7epackaging-type%3amailers-and-envelopes
+            - generic [ref=e206]:
+              - heading [level=3] [ref=e208]: Shop boxes
+              - link "Shop boxes" [ref=e209] [cursor=pointer]:
+                - /url: https://store.canadapost-postescanada.ca/store-boutique/en/7/c/shipping-supplies?facetValueFilter=tenant%7epackaging-type%3aboxes
+            - generic [ref=e211]:
+              - heading [level=3] [ref=e213]: Shop tapes and wraps
+              - link "Shop tapes and wraps" [ref=e214] [cursor=pointer]:
+                - /url: https://store.canadapost-postescanada.ca/store-boutique/en/7/c/shipping-supplies?facetValueFilter=tenant~packaging-type%3Atapes-and-wraps
+      - generic [ref=e220]:
+        - heading "Explore helpful blogs and resources" [level=2] [ref=e222]
+        - region "Explore helpful blogs and resources" [ref=e223]:
+          - generic [ref=e224]:
+            - group "1 / 2" [ref=e225]:
+              - link "Read our blog - Unlock convenience with a Canada Post account" [ref=e226] [cursor=pointer]:
+                - /url: /blogs/personal/canada-post-and-you/unlock-convenience-with-a-canada-post-account/
+              - generic [ref=e228]:
+                - paragraph [ref=e229]: Unlock convenience with a Canada Post account
+                - generic [ref=e230]: Read our blog
+            - group "2 / 2" [ref=e231]:
+              - link "Read our blog - Online shopping returns – explained" [ref=e232] [cursor=pointer]:
+                - /url: /blogs/personal/canada-post-and-you/online-shopping-returns-explained/
+              - generic [ref=e234]:
+                - paragraph [ref=e235]: Online shopping returns – explained
+                - generic [ref=e236]: Read our blog
+    - complementary
+    - contentinfo [ref=e237]:
+      - generic [ref=e242]:
+        - navigation "Footer navigation" [ref=e243]:
+          - generic [ref=e244]:
+            - generic [ref=e245]:
+              - heading "Canada Post" [level=2] [ref=e246]
+              - list [ref=e247]:
+                - listitem [ref=e248]:
+                  - link "Our company" [ref=e249] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company.page
+                - listitem [ref=e250]:
+                  - link "Corporate sustainability" [ref=e251] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company/about-us/corporate-sustainability.page
+                - listitem [ref=e252]:
+                  - link "Working at Canada Post" [ref=e253] [cursor=pointer]:
+                    - /url: https://jobs.canadapost.ca/
+                - listitem [ref=e254]:
+                  - link "I'm an employee" [ref=e255] [cursor=pointer]:
+                    - /url: https://infopost.ca/
+                - listitem [ref=e256]:
+                  - link "Media centre" [ref=e257] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company/news-and-media/media-centre.page
+                - listitem [ref=e258]:
+                  - link "Negotiations updates" [ref=e259] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company/news-and-media/corporate-news/negotiations-list.page
+            - generic [ref=e260]:
+              - heading "Support" [level=2] [ref=e261]
+              - list [ref=e262]:
+                - listitem [ref=e263]:
+                  - link "Contact us" [ref=e264] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/support.page#panel2-1
+                - listitem [ref=e265]:
+                  - link "Service alerts" [ref=e266] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company/news-and-media/service-alerts.page
+                - listitem [ref=e267]:
+                  - link "Accessibility" [ref=e268] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company/about-us/corporate-responsibility/accessibility.page
+            - generic [ref=e269]:
+              - heading "Connect with us" [level=2] [ref=e270]
+              - list [ref=e271]:
+                - listitem [ref=e272]:
+                  - link "Facebook" [ref=e273] [cursor=pointer]:
+                    - /url: https://www.facebook.com/canadapost
+                    - img "Facebook" [ref=e274]
+                - listitem [ref=e276]:
+                  - link "X" [ref=e277] [cursor=pointer]:
+                    - /url: https://x.com/canadapostcorp
+                    - img "X" [ref=e278]
+                - listitem [ref=e280]:
+                  - link "Instagram" [ref=e281] [cursor=pointer]:
+                    - /url: https://www.instagram.com/canadapostagram/?hl=en
+                    - img "Instagram" [ref=e282]
+                - listitem [ref=e284]:
+                  - link "Linkedin" [ref=e285] [cursor=pointer]:
+                    - /url: http://www.linkedin.com/company/canada-post?trk=company_name
+                    - img "Linkedin" [ref=e286]
+                - listitem [ref=e288]:
+                  - link "YouTube" [ref=e289] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/postescanadapost
+                    - img "YouTube" [ref=e290]
+              - list [ref=e292]:
+                - listitem [ref=e293]:
+                  - link "Provide website feedback" [ref=e294] [cursor=pointer]:
+                    - /url: https://evaluation.canadapost-postescanada.ca/jfe/form/SV_71iOFlig0vNugpn?Q_lang=EN
+                    - img [ref=e296]
+                    - generic [ref=e298]: Provide website feedback
+                - listitem [ref=e299]:
+                  - link "Provide accessibilty feedback" [ref=e300] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company/accessibility/accessibility-feedback-process.page#contactinformation
+                    - img [ref=e302]
+                    - generic [ref=e304]: Provide accessibilty feedback
+                - listitem [ref=e305]:
+                  - link "Become a research participant" [ref=e306] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company/research-panel.page
+                    - img [ref=e308]
+                    - generic [ref=e310]: Become a research participant
+            - generic [ref=e311]:
+              - heading "Blogs" [level=2] [ref=e312]
+              - list [ref=e313]:
+                - listitem [ref=e314]:
+                  - link "Business Matters" [ref=e315] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/blogs/business
+                - listitem [ref=e316]:
+                  - link "Canada Post Magazine" [ref=e317] [cursor=pointer]:
+                    - /url: https://www.canadapost-postescanada.ca/blogs/personal
+        - generic [ref=e318]:
+          - generic [ref=e319]: © Canada Post Corporation
+          - list [ref=e321]:
+            - listitem [ref=e322]:
+              - link "Legal" [ref=e323] [cursor=pointer]:
+                - /url: https://www.canadapost-postescanada.ca/cpc/en/support/kb/company-policies/terms-conditions/legal-terms-of-use-and-conditions.page
+            - listitem [ref=e324]:
+              - link "Privacy" [ref=e325] [cursor=pointer]:
+                - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company/about-us/transparency-and-trust/privacy-centre.page
+            - listitem [ref=e326]:
+              - link "Access to information" [ref=e327] [cursor=pointer]:
+                - /url: https://www.canadapost-postescanada.ca/cpc/en/our-company/about-us/transparency-and-trust/access-to-information.page
+          - link "Canada" [ref=e329] [cursor=pointer]:
+            - /url: https://www.canada.ca
+            - img [ref=e330]
+  - alertdialog [ref=e333]:
+    - generic [ref=e335]:
+      - paragraph [ref=e338]:
+        - text: We use cookies to enhance and promote our services. Choose “Accept All” to agree to the current cookie settings or “Customize” to make individual choices and get details on the cookies in use.
+        - link [ref=e339] [cursor=pointer]:
+          - /url: /cpc/en/our-company/about-us/transparency-and-trust/privacy-centre/cookie-policy.page
+          - text: Visit our Cookie Policy page to learn more.
+      - generic [ref=e341]:
+        - button [ref=e342] [cursor=pointer]: Customize
+        - button [ref=e343] [cursor=pointer]: Accept all
+  - button "Chat" [ref=e344] [cursor=pointer]

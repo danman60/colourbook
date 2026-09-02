@@ -1,0 +1,337 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e6]:
+        - link "Skip to Content" [ref=e7] [cursor=pointer]:
+          - /url: "#contentarea"
+        - button "" [ref=e10] [cursor=pointer]:
+          - strong
+          - text: 
+      - generic [ref=e13]:
+        - text: 
+        - link "store logo" [ref=e14] [cursor=pointer]:
+          - /url: https://4over.com/
+        - generic [ref=e15]:
+          - list [ref=e16]:
+            - listitem [ref=e17]:
+              - link " 1-844-944-6837" [ref=e18] [cursor=pointer]:
+                - /url: tel:1-844-944-6837
+          - generic [ref=e21]:
+            - text: 
+            - generic [ref=e22]:
+              - text: 
+              - generic [ref=e23]:
+                - combobox " Search  Search" [ref=e24]
+                - button " Search" [ref=e25] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e26]: Search
+          - list [ref=e27]:
+            - listitem [ref=e28]:
+              - link " Resources" [ref=e29]:
+                - button " Resources" [ref=e30] [cursor=pointer]
+              - generic:    
+          - list:
+            - listitem [ref=e31]:
+              - link " Sign In" [ref=e33] [cursor=pointer]:
+                - /url: https://4over.com/customer/account/login/referer/aHR0cHM6Ly80b3Zlci5jb20v/
+              - text: 
+            - text: 
+        - list [ref=e35]:
+          - listitem [ref=e36]:
+            - link "Create a Reseller Account" [ref=e37] [cursor=pointer]:
+              - /url: /company/account/create
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - navigation [ref=e43]:
+            - list [ref=e44]:
+              - listitem [ref=e45]:
+                - link "Majestic Products" [ref=e46] [cursor=pointer]:
+                  - /url: https://4over.com/majestic-products
+              - listitem [ref=e47]:
+                - link "Business Cards" [ref=e48] [cursor=pointer]:
+                  - /url: https://4over.com/business-cards
+              - listitem [ref=e49]:
+                - link "Marketing Products" [ref=e50] [cursor=pointer]:
+                  - /url: https://4over.com/marketing-products
+              - listitem [ref=e51]:
+                - link "Signs & Banners" [ref=e52] [cursor=pointer]:
+                  - /url: https://4over.com/signs-banners
+              - listitem [ref=e53]:
+                - link "Boxes & Packaging" [ref=e54] [cursor=pointer]:
+                  - /url: https://4over.com/boxes-packaging
+              - listitem [ref=e55]:
+                - link "Roll Labels & Stickers" [ref=e56] [cursor=pointer]:
+                  - /url: https://4over.com/rolls-labels-stickers
+              - listitem [ref=e57]:
+                - link "Promo Products" [ref=e58] [cursor=pointer]:
+                  - /url: https://4over.com/promo-products
+              - listitem [ref=e59]:
+                - link "Direct Mail Services" [ref=e60] [cursor=pointer]:
+                  - /url: https://4over.com/direct-mail-services
+              - listitem [ref=e61]:
+                - link "Marketplace" [ref=e62] [cursor=pointer]:
+                  - /url: https://4over.com/marketplace
+          - text:     
+        - generic: 
+  - main [ref=e63]:
+    - generic:
+      - generic:
+        - alert
+        - alert
+    - generic [ref=e65]:
+      - generic [ref=e68]:
+        - paragraph [ref=e69]: Welcome to 4over
+        - paragraph [ref=e70]:
+          - strong [ref=e71]: Elevating Print
+        - paragraph [ref=e72]
+        - paragraph [ref=e73]:
+          - generic [ref=e76]: Driving growth for printers and resellers with innovative print solutions crafted for every
+          - generic [ref=e79]: moment, with speed, quality, and value you can trust.
+      - generic [ref=e81]:
+        - heading "Featured Promotions & Services" [level=2] [ref=e83]
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - figure [ref=e87]:
+              - link [ref=e88] [cursor=pointer]:
+                - /url: https://4over.com/ready-print
+            - generic [ref=e89]:
+              - paragraph [ref=e90]:
+                - strong [ref=e92]: ReadyPrint
+              - paragraph [ref=e93]:
+                - generic [ref=e94]: Professional Prints Made Simple
+          - generic [ref=e95]:
+            - figure [ref=e96]:
+              - link [ref=e97] [cursor=pointer]:
+                - /url: https://4over.com/offers
+            - generic [ref=e98]:
+              - paragraph [ref=e99]:
+                - strong [ref=e101]: Quarterly Promotions
+              - paragraph [ref=e102]:
+                - generic [ref=e103]: Strengthen Your Sales Strategy
+          - generic [ref=e104]:
+            - figure [ref=e105]:
+              - link [ref=e106] [cursor=pointer]:
+                - /url: https://4over.com/mobile-app
+            - generic [ref=e107]:
+              - paragraph [ref=e108]:
+                - strong [ref=e110]: Mobile App
+              - paragraph [ref=e111]:
+                - generic [ref=e112]: Manage Your Print From Anywhere
+          - generic [ref=e113]:
+            - figure [ref=e114]:
+              - link [ref=e115] [cursor=pointer]:
+                - /url: https://4over.com/custom-pricing-center
+            - generic [ref=e116]:
+              - paragraph [ref=e117]:
+                - strong [ref=e119]: Price Match
+              - paragraph [ref=e120]:
+                - generic [ref=e121]: Lock In Your Pricing & Save
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - heading "Our Product Portfolio" [level=2] [ref=e125]
+          - paragraph [ref=e126]:
+            - generic [ref=e127]:
+              - generic [ref=e129]: Enjoy a full range of high-quality print solutions—from everyday marketing essentials to custom packaging, large format,
+              - generic [ref=e131]: promo products,
+              - generic [ref=e133]: and more.
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - figure [ref=e137]:
+              - link [ref=e138] [cursor=pointer]:
+                - /url: https://4over.com/marketing-products
+            - paragraph [ref=e140]:
+              - strong [ref=e141]: Marketing Essentials
+          - generic [ref=e142]:
+            - figure [ref=e143]:
+              - link [ref=e144] [cursor=pointer]:
+                - /url: https://4over.com/signs-banners
+            - paragraph [ref=e146]:
+              - strong [ref=e147]: Large Format
+          - generic [ref=e148]:
+            - figure [ref=e149]:
+              - link [ref=e150] [cursor=pointer]:
+                - /url: https://4over.com/direct-mail-services
+            - paragraph [ref=e152]:
+              - strong [ref=e153]: Mail (EDDM)
+          - generic [ref=e154]:
+            - figure [ref=e155]:
+              - link [ref=e156] [cursor=pointer]:
+                - /url: https://4over.com/boxes-packaging
+            - paragraph [ref=e158]:
+              - strong [ref=e159]: Packaging
+        - generic [ref=e161]:
+          - generic [ref=e162]:
+            - figure [ref=e163]:
+              - link [ref=e164] [cursor=pointer]:
+                - /url: https://4over.com/majestic-products
+            - paragraph [ref=e166]:
+              - strong [ref=e167]: Premium Products
+          - generic [ref=e168]:
+            - figure [ref=e169]:
+              - link [ref=e170] [cursor=pointer]:
+                - /url: https://4over.com/marketing-products
+            - paragraph [ref=e172]:
+              - strong [ref=e174]: Custom & Commercial
+          - generic [ref=e175]:
+            - figure [ref=e176]:
+              - link [ref=e177] [cursor=pointer]:
+                - /url: https://4over.com/promo-products
+            - paragraph [ref=e179]:
+              - strong [ref=e180]: Promotional Products
+          - generic [ref=e181]:
+            - figure [ref=e182]:
+              - link [ref=e183] [cursor=pointer]:
+                - /url: https://4over.com/marketplace
+            - paragraph [ref=e185]:
+              - strong [ref=e186]: Marketplace
+      - generic [ref=e188]:
+        - generic [ref=e189]:
+          - heading "4over By the Numbers" [level=2] [ref=e190]:
+            - strong [ref=e191]:
+              - generic [ref=e192]: 4over By the Numbers
+          - paragraph [ref=e193]:
+            - generic [ref=e196]: Unmatched quality, fast turnarounds, and trade-only commitment—everything you need to grow your business, all in one place
+        - generic [ref=e198]:
+          - generic [ref=e199]:
+            - figure [ref=e200]
+            - paragraph [ref=e202]:
+              - generic [ref=e204]: Trusted by 55k professionals
+          - generic [ref=e205]:
+            - figure [ref=e206]
+            - paragraph [ref=e208]:
+              - generic [ref=e210]: 4MM projects per year
+          - generic [ref=e211]:
+            - figure [ref=e212]
+            - paragraph [ref=e214]:
+              - generic [ref=e216]: 90+ presses and 9 locations
+          - generic [ref=e217]:
+            - figure [ref=e218]
+            - paragraph [ref=e220]:
+              - generic [ref=e221]: Offer 80+ stocks and 50+ finishes
+      - heading "What Our Customers Are Saying" [level=2] [ref=e225]:
+        - generic [ref=e226]: What Our Customers Are Saying
+      - generic [ref=e228]:
+        - generic [ref=e229]:
+          - heading "Ready to Start Your Next Project?" [level=2] [ref=e231]:
+            - generic [ref=e232]: Ready to Start Your Next Project?
+          - paragraph [ref=e234]:
+            - generic [ref=e236]: Whether you want to request a quote, explore our services, or connect with our team, we’re here to help. Get in touch today and see what’s possible.
+        - link "Request a quote" [ref=e239] [cursor=pointer]:
+          - /url: https://4over.com/estimate/request/#customer-content
+  - contentinfo [ref=e240]:
+    - generic [ref=e241]:
+      - generic [ref=e243]:
+        - generic [ref=e244]:
+          - generic [ref=e245]:
+            - heading "4OVER HEADQUARTERS" [level=6] [ref=e246]
+            - paragraph [ref=e247]: 1225 Los Angeles Street
+            - paragraph [ref=e248]: Glendale, CA 91204
+            - paragraph [ref=e249]: "Mon - Fri: 5am - 4pm PT"
+            - paragraph [ref=e250]
+            - paragraph [ref=e251]:
+              - text: "Phone:"
+              - link "1-844-944-6837" [ref=e252] [cursor=pointer]:
+                - /url: tel:1-844-944-6837
+          - list [ref=e257]:
+            - listitem [ref=e258]:
+              - link "Facebook" [ref=e259] [cursor=pointer]:
+                - /url: https://www.facebook.com/4overLLC/
+                - text: 
+            - listitem [ref=e260]:
+              - link "Twitter" [ref=e261] [cursor=pointer]:
+                - /url: https://twitter.com/4over
+                - text: 
+            - listitem [ref=e262]:
+              - link "YouTube" [ref=e263] [cursor=pointer]:
+                - /url: https://www.youtube.com/user/4overinc
+                - text: 
+        - generic [ref=e264]:
+          - heading "SHOP" [level=6] [ref=e266]
+          - generic [ref=e267]:
+            - link "Business Cards" [ref=e269] [cursor=pointer]:
+              - /url: https://4over.com/business-cards
+            - link "Marketing Products" [ref=e271] [cursor=pointer]:
+              - /url: https://4over.com/marketing-products
+            - link "Signs & Banners" [ref=e273] [cursor=pointer]:
+              - /url: https://4over.com/signs-banners
+            - link "Boxes & Packaging" [ref=e275] [cursor=pointer]:
+              - /url: https://4over.com/boxes-packaging
+            - link "Roll Labels & Stickers" [ref=e277] [cursor=pointer]:
+              - /url: https://4over.com/rolls-labels-stickers
+            - link "Promo Products" [ref=e279] [cursor=pointer]:
+              - /url: https://4over.com/promo-products
+            - link "Majestic Products" [ref=e281] [cursor=pointer]:
+              - /url: https://4over.com/majestic-products
+            - link "Direct Mail Services" [ref=e283] [cursor=pointer]:
+              - /url: https://4over.com/direct-mail-services
+            - link "Marketplace" [ref=e285] [cursor=pointer]:
+              - /url: https://4over.com/marketplace
+        - generic [ref=e286]:
+          - heading "RESOURCES" [level=6] [ref=e288]
+          - link "Mobile App" [ref=e291] [cursor=pointer]:
+            - /url: https://4over.com/mobile-app
+          - link "Templates" [ref=e294] [cursor=pointer]:
+            - /url: /templates
+          - link "Ready-to-use Marketing" [ref=e297] [cursor=pointer]:
+            - /url: https://go.4over.com/mymarketing?utm_source=4overPrinting&utm_medium=website&utm_campaign=marketing-assets&_ga=2.166136632.742829743.1668447246-301952361.1638987833
+          - link "FAQs" [ref=e300] [cursor=pointer]:
+            - /url: https://4over.com/general-faqs/
+          - link "Becoming a Wholesale Printer" [ref=e303] [cursor=pointer]:
+            - /url: https://4over.com/wholesale-printing
+        - generic [ref=e304]:
+          - heading "CUSTOMER SERVICE" [level=6] [ref=e306]
+          - generic [ref=e307]:
+            - link "Contact Us" [ref=e309] [cursor=pointer]:
+              - /url: https://4over.com/contact-us
+            - link "Request a Callback" [ref=e311] [cursor=pointer]:
+              - /url: https://4over.com/request-call-back
+            - link "Return Policy" [ref=e313] [cursor=pointer]:
+              - /url: https://4over.com/return-policy
+            - link "Shipping Policy" [ref=e315] [cursor=pointer]:
+              - /url: https://4over.com/shipping-policy
+            - link "Reward Rules" [ref=e317] [cursor=pointer]:
+              - /url: https://4over.com/reward-rules
+            - link "Turnaround Times" [ref=e319] [cursor=pointer]:
+              - /url: https://4over.com/turnaround-times
+            - link "Shipping Times" [ref=e321] [cursor=pointer]:
+              - /url: https://4over.com/shipping-times
+            - link "Site Requirements" [ref=e323] [cursor=pointer]:
+              - /url: https://4over.com/site-requirements
+        - generic [ref=e324]:
+          - heading "ABOUT 4OVER" [level=6] [ref=e326]
+          - generic [ref=e327]:
+            - link "About Us" [ref=e329] [cursor=pointer]:
+              - /url: https://4over.com/about
+            - link "Careers" [ref=e331] [cursor=pointer]:
+              - /url: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f23afd98-86ab-4ab9-b047-316f03abaeb7&ccId=19000101_000001&type=MP&lang=en_US
+            - link "4over Newsletter" [ref=e333] [cursor=pointer]:
+              - /url: https://4over.com/online-newsletter
+            - link "4over Blog" [ref=e335] [cursor=pointer]:
+              - /url: https://blog.4over.com/?utm_source=4overPrinting&utm_medium=website&utm_campaign=Blog
+            - link "Loyalty & Rewards Program" [ref=e337] [cursor=pointer]:
+              - /url: https://4over.com/loyalty-rewards-benefits
+            - link "News Center" [ref=e339] [cursor=pointer]:
+              - /url: https://go.4over.com/news-center
+      - generic [ref=e341]:
+        - generic [ref=e342]: © 2026 4over, LLC.
+        - list [ref=e343]:
+          - listitem [ref=e344]:
+            - link "Terms & Conditions" [ref=e345] [cursor=pointer]:
+              - /url: https://4over.com/terms-conditions/
+            - text: "|"
+          - listitem [ref=e346]:
+            - link "Privacy Statement" [ref=e347] [cursor=pointer]:
+              - /url: https://4over.com/privacy-policy-cookie-restriction-mode/
+            - text: "|"
+          - listitem [ref=e348]:
+            - link "CA Supply Chains Act" [ref=e349] [cursor=pointer]:
+              - /url: https://4over.com/ca-supply-chains-act/
+        - list [ref=e352]:
+          - listitem [ref=e353]:
+            - generic [ref=e354]: 
+          - listitem [ref=e355]:
+            - generic [ref=e356]: 
+          - listitem [ref=e357]:
+            - generic [ref=e358]: 
+          - listitem [ref=e359]:
+            - generic [ref=e360]: 

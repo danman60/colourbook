@@ -1,0 +1,176 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - list:
+      - listitem:
+        - link "Skip to primary navigation" [ref=e3] [cursor=pointer]:
+          - /url: "#genesis-nav-primary"
+      - listitem:
+        - link "Skip to main content" [ref=e4] [cursor=pointer]:
+          - /url: "#genesis-content"
+      - listitem:
+        - link "Skip to footer" [ref=e5] [cursor=pointer]:
+          - /url: "#genesis-footer-widgets"
+    - banner [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Printing for Less" [ref=e9] [cursor=pointer]:
+            - /url: https://www.printingforless.com/
+            - img "Printing for Less" [ref=e11]
+          - paragraph [ref=e12]: Printing for Less
+          - paragraph [ref=e13]: At Printing for Less, we've offered high quality online printing services since 1996. Shop business cards, booklets, stickers, and more!
+        - generic [ref=e14]:
+          - search [ref=e19]:
+            - searchbox "Search query" [ref=e20]
+            - button "Search" [ref=e21] [cursor=pointer]
+          - generic [ref=e24]:
+            - link "My LoginMy Login" [ref=e26] [cursor=pointer]:
+              - /url: https://mypfl.com/login.aspx
+              - img "My Login" [ref=e27]
+              - text: My Login
+            - generic [ref=e28]:
+              - link "866-501-7488":
+                - /url: tel:866-501-7488
+    - navigation "Main" [ref=e29]:
+      - list [ref=e31]:
+        - listitem [ref=e32]:
+          - link "Printing " [ref=e33] [cursor=pointer]:
+            - /url: https://www.printingforless.com/products-all/
+        - listitem [ref=e34]:
+          - link "Direct Mail " [ref=e35] [cursor=pointer]:
+            - /url: https://www.printingforless.com/services/direct-mail-marketing/
+        - listitem [ref=e36]:
+          - link "Services " [ref=e37] [cursor=pointer]:
+            - /url: https://www.printingforless.com/services/services-overview/
+        - listitem [ref=e38]:
+          - link "Industries " [ref=e39] [cursor=pointer]:
+            - /url: https://www.printingforless.com/industries/
+        - listitem [ref=e40]:
+          - link "Resources " [ref=e41] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e42]:
+          - link "Get Samples" [ref=e43] [cursor=pointer]:
+            - /url: https://www.printingforless.com/printing-samples-request/
+        - listitem [ref=e44]:
+          - link "Get a Quote" [ref=e45] [cursor=pointer]:
+            - /url: https://www.printingforless.com/quote-request/print-pricing/
+    - main [ref=e48]:
+      - article [ref=e49]:
+        - generic [ref=e50]:
+          - heading "404" [level=3] [ref=e51]
+          - heading "You have entered a wrong address or the page you are looking for no longer exists." [level=3] [ref=e52]
+          - paragraph [ref=e53]: Use our links or site search to find what you are looking for..
+          - paragraph [ref=e54]
+    - generic [ref=e57]:
+      - heading "Footer" [level=2] [ref=e58]
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - generic [ref=e63]:
+            - paragraph [ref=e64]:
+              - img "Printing for Less" [ref=e66]
+            - paragraph [ref=e67]:
+              - link "info@printingforless.com" [ref=e68] [cursor=pointer]:
+                - /url: mailto:info@printingforless.com
+                - strong [ref=e69]: info@printingforless.com
+              - text: 100 P F L Way, Livingston, MT 59047
+            - paragraph [ref=e70]:
+              - link "866-501-7488":
+                - /url: tel:866-501-7488
+          - generic [ref=e74]:
+            - link "Facebook" [ref=e75] [cursor=pointer]:
+              - /url: https://www.facebook.com/PrintingForLess
+              - generic [ref=e76]: 
+            - link "Instagram" [ref=e77] [cursor=pointer]:
+              - /url: https://www.instagram.com/printingforless
+              - generic [ref=e78]: 
+        - navigation "Menu" [ref=e82]:
+          - list [ref=e83]:
+            - listitem [ref=e84]:
+              - link "Home" [ref=e85] [cursor=pointer]:
+                - /url: https://www.printingforless.com/
+            - listitem [ref=e86]:
+              - link "Products" [ref=e87] [cursor=pointer]:
+                - /url: https://www.printingforless.com/products-all/
+            - listitem [ref=e88]:
+              - link "Services" [ref=e89] [cursor=pointer]:
+                - /url: https://www.printingforless.com/services/services-overview/
+            - listitem [ref=e90]:
+              - link "Industries" [ref=e91] [cursor=pointer]:
+                - /url: https://www.printingforless.com/industries/
+            - listitem [ref=e92]:
+              - link "Get Printing Samples" [ref=e93] [cursor=pointer]:
+                - /url: https://www.printingforless.com/printing-samples-request/
+        - navigation "Menu" [ref=e97]:
+          - list [ref=e98]:
+            - listitem [ref=e99]:
+              - link "Direct Mail Marketing Resource Center" [ref=e100] [cursor=pointer]:
+                - /url: https://www.printingforless.com/direct-mail-marketing-resource-center/
+            - listitem [ref=e101]:
+              - link "Printing Resource Center" [ref=e102] [cursor=pointer]:
+                - /url: https://www.printingforless.com/printing-resource-center/
+            - listitem [ref=e103]:
+              - link "Blogs" [ref=e104] [cursor=pointer]:
+                - /url: https://www.printingforless.com/blog/
+            - listitem [ref=e105]:
+              - link "Templates" [ref=e106] [cursor=pointer]:
+                - /url: https://www.printingforless.com/resources/templates/
+            - listitem [ref=e107]:
+              - link "Terms & Conditions" [ref=e108] [cursor=pointer]:
+                - /url: https://www.printingforless.com/terms/
+        - navigation "Menu" [ref=e112]:
+          - list [ref=e113]:
+            - listitem [ref=e114]:
+              - link "Contact" [ref=e115] [cursor=pointer]:
+                - /url: https://www.printingforless.com/contact-us-today/
+            - listitem [ref=e116]:
+              - link "About Printing for Less" [ref=e117] [cursor=pointer]:
+                - /url: https://www.printingforless.com/about-overview/
+            - listitem [ref=e118]:
+              - link "Careers" [ref=e119] [cursor=pointer]:
+                - /url: https://www.pfl.com/employment-at-pfl/
+            - listitem [ref=e120]:
+              - link "Login" [ref=e121] [cursor=pointer]:
+                - /url: https://mypfl.com/
+    - contentinfo [ref=e122]:
+      - paragraph [ref=e124]: Copyright © 1998-2026 PrintingforLess.com. All Rights Reserved.
+  - dialog [ref=e125]:
+    - generic [ref=e126]:
+      - generic [active] [ref=e127]:
+        - generic [ref=e129]:
+          - figure [ref=e133]:
+            - img "2026 Calendar" [ref=e135]
+          - generic [ref=e137]:
+            - generic [ref=e139]:
+              - generic [ref=e141]:
+                - generic [ref=e142]:
+                  - paragraph [ref=e143]:
+                    - img "Get 20% Off" [ref=e145]
+                  - paragraph [ref=e146]: Subscribe to our weekly newsletter and get an instant 20% off your first print project.
+                - group "Name (Required)" [ref=e147]:
+                  - generic [ref=e148]:
+                    - text: Name
+                    - generic [ref=e150]: (Required)
+                  - generic [ref=e151]:
+                    - generic [ref=e152]:
+                      - textbox "First" [ref=e153]:
+                        - /placeholder: First Name
+                      - generic [ref=e154]: First
+                    - generic [ref=e155]:
+                      - textbox "Last" [ref=e156]:
+                        - /placeholder: Last Name
+                      - generic [ref=e157]: Last
+                - generic [ref=e158]:
+                  - generic [ref=e159]:
+                    - text: Email
+                    - generic [ref=e161]: (Required)
+                  - textbox "Email (Required)" [ref=e163]:
+                    - /placeholder: Email
+              - button "Let’s Get My 20% Discount" [ref=e169] [cursor=pointer]
+              - generic [ref=e170]:
+                - text: "Alternative:"
+                - textbox "Alternative:" [ref=e171]
+            - paragraph [ref=e172]:
+              - text: "*Some exclusions apply."
+              - link "See details" [ref=e173] [cursor=pointer]:
+                - /url: https://www.printingforless.com/20-off-first-order/?pid=15719
+        - paragraph
+      - button "Close" [ref=e174] [cursor=pointer]: ×

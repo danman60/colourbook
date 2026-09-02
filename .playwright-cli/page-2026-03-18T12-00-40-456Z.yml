@@ -1,0 +1,112 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e36]:
+    - complementary [ref=e37]:
+      - link "Colourbook" [ref=e39] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e40]
+        - generic [ref=e46]: Colourbook
+      - generic [ref=e48]:
+        - img
+        - text: 20 credits
+      - navigation [ref=e49]:
+        - link "Dashboard" [ref=e50] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e51]
+          - text: Dashboard
+        - link "Family" [ref=e56] [cursor=pointer]:
+          - /url: /family
+          - img [ref=e57]
+          - text: Family
+        - link "Generate" [ref=e62] [cursor=pointer]:
+          - /url: /generate
+          - img [ref=e63]
+          - text: Generate
+        - link "Gallery" [ref=e66] [cursor=pointer]:
+          - /url: /gallery
+          - img [ref=e67]
+          - text: Gallery
+        - link "Books" [ref=e71] [cursor=pointer]:
+          - /url: /books
+          - img [ref=e72]
+          - text: Books
+        - link "Orders" [ref=e74] [cursor=pointer]:
+          - /url: /orders
+          - img [ref=e75]
+          - text: Orders
+      - generic [ref=e79]:
+        - generic [ref=e81]: TU
+        - generic [ref=e82]:
+          - paragraph [ref=e83]: Test User
+          - paragraph [ref=e84]: test@colourbook.com
+        - button [ref=e85] [cursor=pointer]:
+          - img
+    - main [ref=e87]:
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - heading "Hey Test 👋" [level=1] [ref=e90]:
+            - text: Hey Test
+            - generic [ref=e91]: 👋
+          - paragraph [ref=e92]: Welcome to your Colourbook studio
+        - generic [ref=e93]:
+          - link "0 Family Members" [ref=e94] [cursor=pointer]:
+            - /url: /family
+            - generic [ref=e97]:
+              - generic [ref=e98]:
+                - paragraph [ref=e99]: "0"
+                - paragraph [ref=e100]: Family Members
+              - img [ref=e102]
+          - link "0 Pages Generated" [ref=e107] [cursor=pointer]:
+            - /url: /gallery
+            - generic [ref=e110]:
+              - generic [ref=e111]:
+                - paragraph [ref=e112]: "0"
+                - paragraph [ref=e113]: Pages Generated
+              - img [ref=e115]
+          - link "0 Books Created" [ref=e119] [cursor=pointer]:
+            - /url: /books
+            - generic [ref=e122]:
+              - generic [ref=e123]:
+                - paragraph [ref=e124]: "0"
+                - paragraph [ref=e125]: Books Created
+              - img [ref=e127]
+          - link "0 Orders" [ref=e129] [cursor=pointer]:
+            - /url: /orders
+            - generic [ref=e132]:
+              - generic [ref=e133]:
+                - paragraph [ref=e134]: "0"
+                - paragraph [ref=e135]: Orders
+              - img [ref=e137]
+        - generic [ref=e140]:
+          - link "Upload Family Photos Add your family members" [ref=e141] [cursor=pointer]:
+            - /url: /family
+            - generic [ref=e143]:
+              - img [ref=e145]
+              - paragraph [ref=e150]: Upload Family Photos
+              - paragraph [ref=e151]: Add your family members
+          - link "Generate a Page Create AI coloring pages" [ref=e152] [cursor=pointer]:
+            - /url: /generate
+            - generic [ref=e154]:
+              - img [ref=e156]
+              - paragraph [ref=e159]: Generate a Page
+              - paragraph [ref=e160]: Create AI coloring pages
+          - link "Build a Book Compile your coloring book" [ref=e161] [cursor=pointer]:
+            - /url: /books
+            - generic [ref=e163]:
+              - img [ref=e165]
+              - paragraph [ref=e167]: Build a Book
+              - paragraph [ref=e168]: Compile your coloring book
+        - generic [ref=e171]:
+          - generic [ref=e172]:
+            - img [ref=e174]
+            - generic [ref=e177]:
+              - paragraph [ref=e178]: You have 20 generation credits
+              - paragraph [ref=e179]: Each credit creates one AI coloring page
+          - link "Generate" [ref=e180] [cursor=pointer]:
+            - /url: /generate
+            - button "Generate" [ref=e181]:
+              - text: Generate
+              - img
+  - region "Notifications alt+T"
+  - button "Share an idea or report a bug" [ref=e32] [cursor=pointer]:
+    - img [ref=e33]
+  - alert [ref=e35]

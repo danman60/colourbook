@@ -1,0 +1,2 @@
+[   25308ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://netbsyvxrhrqxyzqflmd.supabase.co/auth/v1/token?grant_type=password:0
+[   25309ms] [ERROR] [login] error: Invalid login credentials @ https://ddd-one-tawny.vercel.app/feedback-widget.js:33

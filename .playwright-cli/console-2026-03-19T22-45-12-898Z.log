@@ -1,0 +1,2 @@
+[     422ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://api.lulu.com/api/address/v1/address-validation-rules/:0
+[     635ms] [WARNING] "x-code-samples" is deprecated. Use "x-codeSamples" instead @ https://cdn.jsdelivr.net/npm/redoc/bundles/redoc.standalone.js:40

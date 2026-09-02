@@ -1,0 +1,83 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Colourbook" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - generic [ref=e11]: Colourbook
+      - generic [ref=e12]:
+        - link "Pricing" [ref=e13] [cursor=pointer]:
+          - /url: /pricing
+          - button "Pricing" [ref=e14]
+        - link "Log in" [ref=e15] [cursor=pointer]:
+          - /url: /login
+          - button "Log in" [ref=e16]
+        - link "Get Started" [ref=e17] [cursor=pointer]:
+          - /url: /signup
+          - button "Get Started" [ref=e18]
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - img [ref=e21]
+        - text: AI-Powered Family Coloring Books
+      - heading "Turn Your Family Photos Into Beautiful Coloring Books" [level=1] [ref=e24]
+      - paragraph [ref=e25]: Upload photos of your family, let AI create stunning coloring pages, and order a professionally printed book — or download free PDFs to color at home.
+      - generic [ref=e26]:
+        - link "Start Creating" [ref=e27] [cursor=pointer]:
+          - /url: /signup
+          - button "Start Creating" [ref=e28]:
+            - text: Start Creating
+            - img
+        - link "View Pricing" [ref=e29] [cursor=pointer]:
+          - /url: /pricing
+          - button "View Pricing" [ref=e30]
+      - paragraph [ref=e31]: 20 free coloring pages included — no credit card required
+    - generic [ref=e33]:
+      - heading "How It Works" [level=2] [ref=e34]
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - img [ref=e38]
+          - heading "Upload Photos" [level=3] [ref=e41]
+          - paragraph [ref=e42]: Add photos of your family members — kids, parents, grandparents, even pets!
+        - generic [ref=e43]:
+          - img [ref=e45]
+          - heading "Generate Pages" [level=3] [ref=e48]
+          - paragraph [ref=e49]: Choose fun scenes and our AI transforms them into beautiful coloring pages.
+        - generic [ref=e50]:
+          - img [ref=e52]
+          - heading "Build Your Book" [level=3] [ref=e54]
+          - paragraph [ref=e55]: Arrange your favorite pages into a custom coloring book.
+        - generic [ref=e56]:
+          - img [ref=e58]
+          - heading "Print & Enjoy" [level=3] [ref=e62]
+          - paragraph [ref=e63]: Download free PDFs or order a professionally printed and bound book.
+    - generic [ref=e64]:
+      - heading "Made for Families, By Families" [level=2] [ref=e65]
+      - paragraph [ref=e66]: Every coloring book is unique — featuring your family in fun, imaginative scenes that kids (and adults!) will love to colour.
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - paragraph [ref=e69]: "20"
+          - paragraph [ref=e70]: Free pages per account
+        - generic [ref=e71]:
+          - paragraph [ref=e72]: $29.99
+          - paragraph [ref=e73]: Printed book starting price
+        - generic [ref=e74]:
+          - paragraph [ref=e75]: 100%
+          - paragraph [ref=e76]: Family-friendly content
+    - generic [ref=e78]:
+      - heading "Ready to Create Your Family's Coloring Book?" [level=2] [ref=e79]
+      - paragraph [ref=e80]: Start with 20 free coloring pages. No credit card needed.
+      - link "Get Started Free" [ref=e81] [cursor=pointer]:
+        - /url: /signup
+        - button "Get Started Free" [ref=e82]:
+          - text: Get Started Free
+          - img
+    - contentinfo [ref=e83]:
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - img [ref=e86]
+          - generic [ref=e92]: Colourbook
+        - paragraph [ref=e93]: © 2026 Colourbook. Made with love for families.
+  - region "Notifications alt+T"
+  - button "Share an idea or report a bug" [ref=e94] [cursor=pointer]:
+    - img [ref=e95]
+  - alert [ref=e97]

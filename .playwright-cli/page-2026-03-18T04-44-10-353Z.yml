@@ -1,0 +1,55 @@
+- generic [ref=e1]:
+  - generic [ref=e36]:
+    - complementary [ref=e37]:
+      - link "Colourbook" [ref=e39] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e40]
+        - generic [ref=e46]: Colourbook
+      - generic [ref=e48]:
+        - img
+        - text: 20 credits
+      - navigation [ref=e49]:
+        - link "Dashboard" [ref=e50] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e51]
+          - text: Dashboard
+        - link "Family" [ref=e56] [cursor=pointer]:
+          - /url: /family
+          - img [ref=e57]
+          - text: Family
+        - link "Generate" [ref=e62] [cursor=pointer]:
+          - /url: /generate
+          - img [ref=e63]
+          - text: Generate
+        - link "Gallery" [ref=e66] [cursor=pointer]:
+          - /url: /gallery
+          - img [ref=e67]
+          - text: Gallery
+        - link "Books" [ref=e71] [cursor=pointer]:
+          - /url: /books
+          - img [ref=e72]
+          - text: Books
+        - link "Orders" [active] [ref=e74] [cursor=pointer]:
+          - /url: /orders
+          - img [ref=e75]
+          - text: Orders
+      - generic [ref=e79]:
+        - generic [ref=e81]: TU
+        - generic [ref=e82]:
+          - paragraph [ref=e83]: Test User
+          - paragraph [ref=e84]: test@colourbook.com
+        - button [ref=e85] [cursor=pointer]:
+          - img
+    - main [ref=e87]:
+      - generic [ref=e133]:
+        - generic [ref=e134]:
+          - heading "My Orders" [level=1] [ref=e135]
+          - paragraph [ref=e136]: Track your printed coloring book orders
+        - generic [ref=e137]:
+          - img [ref=e139]
+          - heading "No orders yet" [level=3] [ref=e142]
+          - paragraph [ref=e143]: Create a coloring book and order a printed copy!
+  - region "Notifications alt+T"
+  - button "Share an idea or report a bug" [ref=e32] [cursor=pointer]:
+    - img [ref=e33]
+  - alert [ref=e35]

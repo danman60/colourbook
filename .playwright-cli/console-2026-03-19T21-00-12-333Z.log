@@ -1,0 +1,10 @@
+[     636ms] [ERROR] Mixed Content: The page at 'https://www.colourcodeprinting.com/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Roboto:400,100,300,500,700,900'. This request has been blocked; the content must be served over HTTPS. @ https://www.colourcodeprinting.com/:0
+[     637ms] [ERROR] Mixed Content: The page at 'https://www.colourcodeprinting.com/' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Montserrat:400,700'. This request has been blocked; the content must be served over HTTPS. @ https://www.colourcodeprinting.com/:0
+[    1105ms] TypeError: $(...).countdown is not a function
+    at https://www.colourcodeprinting.com/js/main.js:1142:21
+[    1151ms] TypeError: $(...).fitVids is not a function
+    at HTMLDocument.<anonymous> (https://www.colourcodeprinting.com/js/main.js:376:22)
+    at j (https://www.colourcodeprinting.com/js/jquery.min.js:2:26860)
+    at Object.fireWith [as resolveWith] (https://www.colourcodeprinting.com/js/jquery.min.js:2:27673)
+    at n.ready (https://www.colourcodeprinting.com/js/jquery.min.js:2:29467)
+    at HTMLDocument.I (https://www.colourcodeprinting.com/js/jquery.min.js:2:29658)

@@ -1,0 +1,182 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - heading "Oops, something went wrong." [level=2] [ref=e4]
+    - generic [ref=e5]: The page you're looking for no longer exists!
+    - generic [ref=e6]:
+      - link "Browse products" [ref=e7] [cursor=pointer]:
+        - /url: /products
+      - link "Start printing" [ref=e8] [cursor=pointer]:
+        - /url: /
+  - dialog "Cookie consent dialog":
+    - dialog "Cookie consent dialog" [ref=e9]:
+      - button "Close" [ref=e11] [cursor=pointer]: ×
+      - generic [ref=e12]: This website uses cookies
+      - generic [ref=e13]:
+        - text: We use cookies to personalise content, ads and to analyse our traffic. We also share information about your use of our site with our advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+        - link "Read more, opens a new window" [ref=e14] [cursor=pointer]:
+          - /url: /policy.html
+          - text: Read more
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17] [cursor=pointer]:
+            - checkbox "Strictly necessary" [checked] [disabled]
+          - generic [ref=e19] [cursor=pointer]: Strictly necessary
+        - generic [ref=e20]:
+          - checkbox "Performance" [ref=e22] [cursor=pointer]
+          - generic [ref=e24] [cursor=pointer]: Performance
+        - generic [ref=e25]:
+          - checkbox "Targeting" [ref=e27] [cursor=pointer]
+          - generic [ref=e29] [cursor=pointer]: Targeting
+        - generic [ref=e30]:
+          - checkbox "Functionality" [ref=e32] [cursor=pointer]
+          - generic [ref=e34] [cursor=pointer]: Functionality
+      - generic [ref=e35]:
+        - button "Accept all" [ref=e36] [cursor=pointer]
+        - button "Decline all" [ref=e37] [cursor=pointer]
+      - button "Show details" [ref=e38]:
+        - generic [ref=e39] [cursor=pointer]: Show details
+      - generic:
+        - generic [ref=e43]:
+          - button "Cookie declaration" [ref=e44] [cursor=pointer]
+          - button "About cookies" [ref=e45] [cursor=pointer]
+        - generic:
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - button "Strictly necessary" [ref=e48] [cursor=pointer]
+              - button "Performance" [ref=e49] [cursor=pointer]
+              - button "Targeting" [ref=e50] [cursor=pointer]
+              - button "Functionality" [ref=e51] [cursor=pointer]
+            - generic [ref=e52]:
+              - generic [ref=e53]:
+                - generic [ref=e54]: Strictly necessary cookies allow core website functionality such as user login and account management. The website cannot be used properly without strictly necessary cookies.
+                - table "Cookie report" [ref=e56]:
+                  - rowgroup [ref=e57]:
+                    - row "Name Provider / Domain Expiration Description" [ref=e58]:
+                      - columnheader "Name" [ref=e59]
+                      - columnheader "Provider / Domain" [ref=e60]
+                      - columnheader "Expiration" [ref=e61]
+                      - columnheader "Description" [ref=e62]
+                  - rowgroup [ref=e63]:
+                    - row "AWSELBCORS Amazon.com Inc. www.peecho.com 23 seconds The cookies AWSELB and AWSELBCORS are functionally the same cookies. The latter has an explicit SameSite attribute set because of changes made from Chrome 80 and upwards." [ref=e64]:
+                      - cell "AWSELBCORS" [ref=e65]
+                      - cell "Amazon.com Inc. www.peecho.com" [ref=e66]:
+                        - link "Amazon.com Inc." [ref=e68] [cursor=pointer]:
+                          - /url: https://advertising.amazon.com/legal/privacy-notice
+                        - text: www.peecho.com
+                      - cell "23 seconds" [ref=e69]
+                      - cell "The cookies AWSELB and AWSELBCORS are functionally the same cookies. The latter has an explicit SameSite attribute set because of changes made from Chrome 80 and upwards." [ref=e70]
+                    - row "__cf_bm Cloudflare Inc. .hsforms.net 30 minutes This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website." [ref=e71]:
+                      - cell "__cf_bm" [ref=e72]
+                      - cell "Cloudflare Inc. .hsforms.net" [ref=e73]:
+                        - link "Cloudflare Inc." [ref=e75] [cursor=pointer]:
+                          - /url: https://www.cloudflare.com/privacypolicy
+                        - text: .hsforms.net
+                      - cell "30 minutes" [ref=e76]
+                      - cell "This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website." [ref=e77]
+                    - row "__cf_bm Cloudflare Inc. .hsappstatic.net 30 minutes This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website." [ref=e78]:
+                      - cell "__cf_bm" [ref=e79]
+                      - cell "Cloudflare Inc. .hsappstatic.net" [ref=e80]:
+                        - link "Cloudflare Inc." [ref=e82] [cursor=pointer]:
+                          - /url: https://www.cloudflare.com/privacypolicy
+                        - text: .hsappstatic.net
+                      - cell "30 minutes" [ref=e83]
+                      - cell "This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website." [ref=e84]
+                    - row "CookieScriptConsent CookieScript www.peecho.com 1 month This cookie is used by Cookie-Script.com service to remember visitor cookie consent preferences. It is necessary for Cookie-Script.com cookie banner to work properly." [ref=e85]:
+                      - cell "CookieScriptConsent" [ref=e86]
+                      - cell "CookieScript www.peecho.com" [ref=e87]:
+                        - link "CookieScript" [ref=e89] [cursor=pointer]:
+                          - /url: https://cookie-script.com/privacy-policy.html
+                        - text: www.peecho.com
+                      - cell "1 month" [ref=e90]
+                      - cell "This cookie is used by Cookie-Script.com service to remember visitor cookie consent preferences. It is necessary for Cookie-Script.com cookie banner to work properly." [ref=e91]
+                    - row "__cf_bm Cloudflare Inc. .hubspot.com 30 minutes This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website." [ref=e92]:
+                      - cell "__cf_bm" [ref=e93]
+                      - cell "Cloudflare Inc. .hubspot.com" [ref=e94]:
+                        - link "Cloudflare Inc." [ref=e96] [cursor=pointer]:
+                          - /url: https://www.cloudflare.com/privacypolicy
+                        - text: .hubspot.com
+                      - cell "30 minutes" [ref=e97]
+                      - cell "This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website." [ref=e98]
+                    - row "__cf_bm Cloudflare Inc. .hsforms.com 30 minutes This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website." [ref=e99]:
+                      - cell "__cf_bm" [ref=e100]
+                      - cell "Cloudflare Inc. .hsforms.com" [ref=e101]:
+                        - link "Cloudflare Inc." [ref=e103] [cursor=pointer]:
+                          - /url: https://www.cloudflare.com/privacypolicy
+                        - text: .hsforms.com
+                      - cell "30 minutes" [ref=e104]
+                      - cell "This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website." [ref=e105]
+              - generic:
+                - generic [ref=e106]: Performance cookies are used to see how visitors use the website, eg. analytics cookies. Those cookies cannot be used to directly identify a certain visitor.
+                - table "Cookie report" [ref=e108]:
+                  - rowgroup [ref=e109]:
+                    - row "Name Provider / Domain Expiration Description" [ref=e110]:
+                      - columnheader "Name" [ref=e111]
+                      - columnheader "Provider / Domain" [ref=e112]
+                      - columnheader "Expiration" [ref=e113]
+                      - columnheader "Description" [ref=e114]
+                  - rowgroup [ref=e115]:
+                    - row "_ga_5XK1LZ9YNB .peecho.com 1 year 1 month This cookie is used by Google Analytics to persist session state." [ref=e116]:
+                      - cell "_ga_5XK1LZ9YNB" [ref=e117]
+                      - cell ".peecho.com" [ref=e118]
+                      - cell "1 year 1 month" [ref=e119]
+                      - cell "This cookie is used by Google Analytics to persist session state." [ref=e120]
+                    - row "_ga Google LLC .peecho.com 1 year 1 month This cookie name is associated with Google Universal Analytics - which is a significant update to Google's more commonly used analytics service. This cookie is used to distinguish unique users by assigning a randomly generated number as a client identifier. It is included in each page request in a site and used to calculate visitor, session and campaign data for the sites analytics reports." [ref=e121]:
+                      - cell "_ga" [ref=e122]
+                      - cell "Google LLC .peecho.com" [ref=e123]:
+                        - link "Google LLC" [ref=e125] [cursor=pointer]:
+                          - /url: https://policies.google.com/privacy
+                        - text: .peecho.com
+                      - cell "1 year 1 month" [ref=e126]
+                      - cell "This cookie name is associated with Google Universal Analytics - which is a significant update to Google's more commonly used analytics service. This cookie is used to distinguish unique users by assigning a randomly generated number as a client identifier. It is included in each page request in a site and used to calculate visitor, session and campaign data for the sites analytics reports." [ref=e127]
+                    - row "dtCookie .peecho.com Session Used to monitor and analyze web traffic, track user session on the site for performance measurement." [ref=e128]:
+                      - cell "dtCookie" [ref=e129]
+                      - cell ".peecho.com" [ref=e130]
+                      - cell "Session" [ref=e131]
+                      - cell "Used to monitor and analyze web traffic, track user session on the site for performance measurement." [ref=e132]
+              - generic [ref=e133]: Targeting cookies are used to identify visitors between different websites, eg. content partners, banner networks. Those cookies may be used by companies to build a profile of visitor interests or show relevant ads on other websites.
+              - generic:
+                - generic [ref=e134]: Functionality cookies are used to remember visitor information on the website, eg. language, timezone, enhanced content.
+                - table "Cookie report" [ref=e136]:
+                  - rowgroup [ref=e137]:
+                    - row "Name Provider / Domain Expiration Description" [ref=e138]:
+                      - columnheader "Name" [ref=e139]
+                      - columnheader "Provider / Domain" [ref=e140]
+                      - columnheader "Expiration" [ref=e141]
+                      - columnheader "Description" [ref=e142]
+                  - rowgroup [ref=e143]:
+                    - row "_cfuvid .hubspot.com Session This cookie is used for purposes of tracking users across sessions to optimize user experience by maintaining session consistency and providing personalized services." [ref=e144]:
+                      - cell "_cfuvid" [ref=e145]
+                      - cell ".hubspot.com" [ref=e146]
+                      - cell "Session" [ref=e147]
+                      - cell "This cookie is used for purposes of tracking users across sessions to optimize user experience by maintaining session consistency and providing personalized services." [ref=e148]
+                    - row "AWSELB Amazon.com Inc. www.peecho.com 23 seconds This cookie name is associated with the Amazon Web Services Elastic Load Balancing functionality for routing client request on the server." [ref=e149]:
+                      - cell "AWSELB" [ref=e150]
+                      - cell "Amazon.com Inc. www.peecho.com" [ref=e151]:
+                        - link "Amazon.com Inc." [ref=e153] [cursor=pointer]:
+                          - /url: https://advertising.amazon.com/legal/privacy-notice
+                        - text: www.peecho.com
+                      - cell "23 seconds" [ref=e154]
+                      - cell "This cookie name is associated with the Amazon Web Services Elastic Load Balancing functionality for routing client request on the server." [ref=e155]
+                    - row "_cfuvid .hsforms.com Session This cookie is used for purposes of tracking users across sessions to optimize user experience by maintaining session consistency and providing personalized services." [ref=e156]:
+                      - cell "_cfuvid" [ref=e157]
+                      - cell ".hsforms.com" [ref=e158]
+                      - cell "Session" [ref=e159]
+                      - cell "This cookie is used for purposes of tracking users across sessions to optimize user experience by maintaining session consistency and providing personalized services." [ref=e160]
+          - generic:
+            - generic [ref=e161]:
+              - text: Cookies are small text files that are placed on your computer by websites that you visit. Websites use cookies to help users navigate efficiently and perform certain functions. Cookies that are required for the website to operate properly are allowed to be set without your permission. All other cookies need to be approved before they can be set in the browser.
+              - text: You can change your consent to cookie usage at any time on our Privacy Policy page.
+            - generic [ref=e163]:
+              - text: We also use cookies to collect data for the purpose of personalizing and measuring the effectiveness of our advertising. For more details, visit the
+              - link "Google Privacy Policy" [ref=e164] [cursor=pointer]:
+                - /url: https://business.safety.google/privacy/
+              - text: .
+        - contentinfo [ref=e165]:
+          - text: Cookie
+          - link "report, opens a new window" [ref=e166] [cursor=pointer]:
+            - /url: https://cookie-script.com/cookie-report?identifier=a08b77be7f2a3d8eb575ff2c0ef99b8e
+            - text: report
+          - text: created by
+          - link "CookieScript Consent Management Platform, opens a new window" [ref=e167] [cursor=pointer]:
+            - /url: https://cookie-script.com
+            - text: CookieScript

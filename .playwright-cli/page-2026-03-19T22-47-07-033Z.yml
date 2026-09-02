@@ -1,0 +1,1245 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "ShipStation - Go to homepage" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "ShipStation" [ref=e7]
+      - generic [ref=e8]:
+        - navigation "Main navigation" [ref=e9]:
+          - list [ref=e10]:
+            - listitem [ref=e11]:
+              - link "Solutions" [ref=e12] [cursor=pointer]:
+                - /url: "#"
+              - generic:
+                - generic:
+                  - heading "Who We Help" [level=2]
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: Small Businesses
+                        - generic: Start small, think big. Elevate your small-business shipping today.
+                    - generic:
+                      - generic:
+                        - heading "Solutions for Small Businesses" [level=3]
+                        - generic:
+                          - generic:
+                            - link "Start Shipping in Minutes":
+                              - /url: /fulfillment/shipping
+                            - generic: Start shipping instantly with a simple setup. Buy and print labels in minutes with no training needed and no unnecessary steps.
+                          - generic:
+                            - link "Automate and Scale":
+                              - /url: /fulfillment/automation
+                            - generic: Save time with rules that batch, route, and print labels automatically so your shipping keeps up as orders grow.
+                          - generic:
+                            - link "Save on Every Shipment":
+                              - /url: /fulfillment/shipping/print-labels
+                            - generic: Access exclusive 80% – 90% discounts from every major carrier and cut costs on every label, no matter where you ship.
+                          - generic:
+                            - link "Connect and Customize":
+                              - /url: /partners
+                            - generic: Plug into hundreds of stores, marketplaces, and carriers, or extend ShipStation with custom API integrations built for your business.
+                          - generic:
+                            - link "Manage Everything in One Place":
+                              - /url: /fulfillment
+                            - generic: Manage shipping, inventory, warehouse, tracking, and returns for all your stores and marketplaces in one simple platform.
+                          - generic:
+                            - link "Simplify Returns":
+                              - /url: /fulfillment/returns
+                            - generic: Manage returns in one platform with prepaid labels and self-serve features that keep the process fast and frustration-free.
+                        - link "Explore All Solutions":
+                          - /url: /fulfillment
+                      - generic:
+                        - img
+                        - heading "Get a 30-day free trial" [level=4]
+                        - paragraph: No credit card required.
+                        - link "Start 30-Day Free Trial":
+                          - /url: /start-a-free-trial/
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: Mid-size and Growing
+                        - generic: Ship smarter, grow faster. Scale your fulfillment with ease.
+                    - generic:
+                      - generic:
+                        - heading "Solutions for Growing Midsize Companies" [level=3]
+                        - generic:
+                          - generic:
+                            - link "Save on Shipping as you Scale":
+                              - /url: /fulfillment/shipping/rate-shopper
+                            - generic: Automate rate shopping across 200+ carriers, bring your own carrier accounts, and unlock deep volume discounts that grow with you.
+                          - generic:
+                            - link "Unlock Shipping Insights":
+                              - /url: /fulfillment/reporting
+                            - generic: Analyze sales trends, shipping costs, and delivery times in one platform to identify savings, improve efficiency, and keep fulfillment running smoothly.
+                          - generic:
+                            - link "Centralize Omnichannel Fulfillment":
+                              - /url: /fulfillment/omnichannel
+                            - generic: Manage orders, shipping, inventory, warehouse operations, tracking, returns, and analytics across online stores and marketplaces with one platform.
+                          - generic:
+                            - link "Automate Order Management":
+                              - /url: /fulfillment/order-management
+                            - generic: Combine AI intelligence with rule-based workflows to speed up fulfillment, streamline operations, and eliminate bottlenecks
+                          - generic:
+                            - link "Scale With our APIs":
+                              - /url: /fulfillment/api
+                            - generic: Extend your setup using our developer-friendly API for custom automated workflows and insights.
+                          - generic:
+                            - link "Start with Guided Onboarding":
+                              - /url: /contact-us
+                            - generic: Our experts walk you through setup, training, and workflows so your team feels confident and ready to ship quickly.
+                        - link "Explore All Solutions":
+                          - /url: /fulfillment
+                      - generic:
+                        - img
+                        - heading "Scale Your Business With Our Integrations" [level=4]
+                        - paragraph: We integrate with how you do business. Move fulfillment onto a single platform that scales with your shipping needs.
+                        - link "Explore Integrations":
+                          - /url: /partners/?country=all
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: Enterprise
+                        - generic: Global scale, local precision. Master shipping at every level.
+                    - generic:
+                      - generic:
+                        - heading "Solutions for Enterprise" [level=3]
+                        - generic:
+                          - generic:
+                            - link "Lower Shipping Costs at Global Scale":
+                              - /url: /fulfillment/shipping/rate-shopper
+                            - generic: Reduce global shipping expenses with real-time rate shopping and discounted carrier rates, helping your enterprise control costs and ship efficiently at scale.
+                          - generic:
+                            - link "International Shipping Made Simple":
+                              - /url: /fulfillment/shipping/international
+                            - generic: Easily manage customs forms, duties, taxes, and tracking while accessing global carrier options from one platform built for cross-border shipping.
+                          - generic:
+                            - link "Fulfillment APIs":
+                              - /url: /fulfillment/api
+                            - generic: Customize workflows at scale with APIs for consolidating orders across channels, comparing shipping rates, validating addresses, tracking, analytics, and more.
+                          - generic:
+                            - link "Multi-Location Fulfillment":
+                              - /url: /fulfillment
+                            - generic: Manage inventory, orders, and shipping across multiple warehouses and stores with one platform built for multi-location fulfillment.
+                          - generic:
+                            - link "Advanced Shipping Intelligence":
+                              - /url: /fulfillment/reporting
+                            - generic: Access powerful analytics that reveal trends, track spend, and measure performance to unlock global fulfillment efficiencies.
+                          - generic:
+                            - link "Dedicated Guidance and Support":
+                              - /url: /contact-us
+                            - generic: Count on 24x7 support plus dedicated onboarding guidance so your enterprise shipping runs reliably from day one and beyond.
+                        - link "Explore All Solutions":
+                          - /url: /fulfillment
+                      - generic:
+                        - img
+                        - heading "Scale Your Business With Our Integrations" [level=4]
+                        - paragraph: We integrate with how you do business. Move fulfillment onto a single platform that scales with your shipping needs.
+                        - link "Explore Integrations":
+                          - /url: /partners/?country=all
+            - listitem [ref=e13]:
+              - link "Products" [ref=e14] [cursor=pointer]:
+                - /url: "#"
+              - generic:
+                - generic:
+                  - heading "Products" [level=2]
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: ShipStation
+                        - generic: The scalable shipping software with carriers, automations, discounts, and more in one login.
+                    - generic:
+                      - generic:
+                        - heading "Core ShipStation Capabilities" [level=3]
+                        - generic:
+                          - generic:
+                            - link "Rate Comparison":
+                              - /url: /fulfillment/shipping/rate-shopper
+                            - generic: Automatically get the cheapest, fastest, or best-value shipping option based on your criteria.
+                          - generic:
+                            - link "Buy and Print Labels":
+                              - /url: /fulfillment/shipping/print-labels
+                            - generic: Get exclusive discounts from UPS, USPS, FedEx, and more. Cut costs everywhere you ship.
+                          - generic:
+                            - link "Fulfillment Automation":
+                              - /url: /fulfillment/automation
+                            - generic: Batch, route, and print labels automatically for fast, seamless order fulfillment.
+                          - generic:
+                            - link "Order Management":
+                              - /url: /fulfillment/order-management
+                            - generic: Combine orders across channels and prioritize based on filters, tags, stores, and more.
+                          - generic:
+                            - link "Inventory Management":
+                              - /url: /fulfillment/inventory-management
+                            - generic: Optimize picking, packing, and shipping so orders move faster with fewer errors.
+                          - generic:
+                            - link "Warehouse Management":
+                              - /url: /fulfillment/warehouse-management
+                            - generic: Create pick lists that align with your warehouse layouts and workflows to reduce time and errors.
+                          - generic:
+                            - link "Returns and Exchanges":
+                              - /url: /fulfillment/returns
+                            - generic: Turn returns into opportunities with a smooth, branded return process that fosters trust.
+                          - generic:
+                            - link "Analytics and Reporting":
+                              - /url: /fulfillment/reporting
+                            - generic: Use advanced analytics to spot trends, monitor spend, and evaluate performance.
+                          - generic:
+                            - link "Tracking":
+                              - /url: /fulfillment/shipping/tracking
+                            - generic: Keep customers informed with order updates at every step, reducing support calls.
+                          - generic:
+                            - link "International Shipping":
+                              - /url: /fulfillment/shipping/international
+                            - generic: Confidently ship globally with prepaid duties and taxes, customs forms, and more.
+                        - link "See All Capabilities":
+                          - /url: /fulfillment
+                      - generic:
+                        - img
+                        - heading "Get a 30-day free trial" [level=4]
+                        - paragraph: No credit card required.
+                        - link "Start 30-Day Free Trial":
+                          - /url: /start-a-free-trial/
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: ShipStation API
+                        - generic: An API with powerful shipping speed, scalability, 200+ carriers, and quality support.
+                    - generic:
+                      - generic:
+                        - heading "Core ShipStation API Capabilities" [level=3]
+                        - generic:
+                          - generic:
+                            - link "Order Consolidation":
+                              - /url: /fulfillment/api/order-consolidation
+                            - generic: Centralize data from marketplaces, shopping carts, and custom platforms.
+                          - generic:
+                            - link "Shipping":
+                              - /url: /fulfillment/api/shipping
+                            - generic: Ingest order sources, print labels, schedule pickups and simplify shipping globally.
+                          - generic:
+                            - link "Shipping Rate Comparison":
+                              - /url: /fulfillment/api/shipping-rate-comparison
+                            - generic: Access discounted rates with 250+ carriers, use your own carrier accounts — or both.
+                          - generic:
+                            - link "Address Validation":
+                              - /url: /fulfillment/api/address-validation
+                            - generic: Prevent label-printing errors and failed deliveries with automated address checks.
+                          - generic:
+                            - link "Checkout":
+                              - /url: /fulfillment/api/checkout
+                            - generic: Offer convenient delivery options, show accurate costs, validate addresses, and more.
+                          - generic:
+                            - link "Tracking":
+                              - /url: /fulfillment/api/tracking
+                            - generic: Reduce and resolve customer queries with enhanced tracking from warehouse to delivery.
+                          - generic:
+                            - link "Analytics":
+                              - /url: /fulfillment/api/analytics
+                            - generic: Identify carrier, shipping and delivery trends while improving efficiency and reducing risk.
+                        - link "Explore All APIs":
+                          - /url: /fulfillment/api
+                      - generic:
+                        - img
+                        - heading "Talk to an Expert" [level=4]
+                        - paragraph: We're ready to answer any questions you may have about ShipStation API.
+                        - link "Talk to an Expert":
+                          - /url: https://www.shipengine.com/contact/?__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+            - listitem [ref=e15]:
+              - link "Integrations" [ref=e16] [cursor=pointer]:
+                - /url: "#"
+              - generic:
+                - generic:
+                  - heading "Integrations and APIs" [level=2]
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: Carriers
+                        - generic: Get discounted rates from the top carriers around the world.
+                    - generic:
+                      - generic:
+                        - heading "Carriers" [level=3]
+                        - generic:
+                          - link "USPS":
+                            - /url: /partners/usps/
+                            - img
+                            - generic: USPS
+                          - link "UPS":
+                            - /url: /partners/ups/
+                            - img
+                            - generic: UPS
+                          - link "FedEx":
+                            - /url: /partners/fedex/
+                            - img
+                            - generic: FedEx
+                          - link "GlobalPost":
+                            - /url: /partners/globalpost/
+                            - img
+                            - generic: GlobalPost
+                          - link "DHL":
+                            - /url: /partners/dhl-express/
+                            - img
+                            - generic: DHL
+                          - link "Canada Post":
+                            - /url: /partners/canada-post/
+                            - img
+                            - generic: Canada Post
+                          - link "Royal Mail":
+                            - /url: /partners/royal-mail/
+                            - img
+                            - generic: Royal Mail
+                          - link "Australia Post":
+                            - /url: /partners/australia-post/
+                            - img
+                            - generic: Australia Post
+                          - link "Amazon":
+                            - /url: /partners/amazon/
+                            - img
+                            - generic: Amazon
+                          - link "DPD":
+                            - /url: /partners/dpd-uk
+                            - img
+                            - generic: DPD
+                        - link "See All Carriers":
+                          - /url: /partners/?country=all&category=carriers
+                      - generic:
+                        - img
+                        - heading "Scale Your Business With Our Integrations" [level=4]
+                        - paragraph: We integrate with how you do business. Move fulfillment onto a single platform that scales with your shipping needs.
+                        - link "Explore All Integrations":
+                          - /url: /partners/?country=all
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: Marketplaces
+                        - generic: Connect with the most popular marketplaces across the globe.
+                    - generic:
+                      - generic:
+                        - heading [level=3]
+                        - generic:
+                          - link "TikTok Shop":
+                            - /url: /partners/tiktok-shop/
+                            - img
+                            - generic: TikTok Shop
+                          - link "Etsy":
+                            - /url: /partners/etsy/
+                            - img
+                            - generic: Etsy
+                          - link "Walmart":
+                            - /url: /partners/walmart
+                            - img
+                            - generic: Walmart
+                          - link "Amazon":
+                            - /url: /partners/amazon
+                            - img
+                            - generic: Amazon
+                          - link "Ebay":
+                            - /url: /partners/ebay
+                            - img
+                            - generic: Ebay
+                          - link "Shein":
+                            - /url: /partners/shein/
+                            - img
+                            - generic: Shein
+                          - link "Temu":
+                            - /url: /partners/temu/
+                            - img
+                            - generic: Temu
+                          - link "Alibaba":
+                            - /url: /partners/alibaba
+                            - img
+                            - generic: Alibaba
+                        - link "See All Marketplaces":
+                          - /url: /partners/?country=all&category=marketplaces
+                      - generic:
+                        - img
+                        - heading "Scale Your Business With Our Integrations" [level=4]
+                        - paragraph: We integrate with how you do business. Move fulfillment onto a single platform that scales with your shipping needs.
+                        - link "Explore All Integrations":
+                          - /url: /partners/?country=all
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: Online Stores
+                        - generic: Connect with the most popular online stores across the globe.
+                    - generic:
+                      - generic:
+                        - heading [level=3]
+                        - generic:
+                          - link "Shopify":
+                            - /url: /partners/shopify
+                            - img
+                            - generic: Shopify
+                          - link "WooCommerce":
+                            - /url: /partners/woocommerce
+                            - img
+                            - generic: WooCommerce
+                          - link "BigCommerce":
+                            - /url: /partners/bigcommerce
+                            - img
+                            - generic: BigCommerce
+                          - link "Squarespace":
+                            - /url: /partners/squarespace
+                            - img
+                            - generic: Squarespace
+                          - link "Wix":
+                            - /url: /partners/wix
+                            - img
+                            - generic: Wix
+                          - link "Big Cartel":
+                            - /url: /partners/big-cartel/
+                            - img
+                            - generic: Big Cartel
+                          - link "Adobe Commerce":
+                            - /url: /partners/adobe-commerce/
+                            - img
+                            - generic: Adobe Commerce
+                          - link "PayPal":
+                            - /url: /partners/paypal
+                            - img
+                            - generic: PayPal
+                        - link "See All Online Stores":
+                          - /url: /partners/?country=all&category=carts
+                      - generic:
+                        - img
+                        - heading "Scale Your Business With Our Integrations" [level=4]
+                        - paragraph: We integrate with how you do business. Move fulfillment onto a single platform that scales with your shipping needs.
+                        - link "Explore All Integrations":
+                          - /url: /partners/?country=all
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: APIs
+                        - generic: Customize your fulfillment workflows with flexible, fast APIs
+                    - generic:
+                      - generic:
+                        - heading [level=3]
+                        - generic:
+                          - link "Order Consolidation API Centralize data from marketplaces, shopping carts, and custom platforms.":
+                            - /url: /fulfillment/api/
+                            - img
+                            - generic:
+                              - generic: Order Consolidation API
+                              - generic: Centralize data from marketplaces, shopping carts, and custom platforms.
+                          - link "Shipping API Print shipping labels, schedule pickups, and simplify shipping with 200+ carriers.":
+                            - /url: /fulfillment/api/shipping
+                            - img
+                            - generic:
+                              - generic: Shipping API
+                              - generic: Print shipping labels, schedule pickups, and simplify shipping with 200+ carriers.
+                          - link "Shipping Rate Comparison API Get exclusive discounts from top carriers like USPS, UPS, FedEx, GlobalPost, and more.":
+                            - /url: /fulfillment/api/shipping-rate-comparison
+                            - img
+                            - generic:
+                              - generic: Shipping Rate Comparison API
+                              - generic: Get exclusive discounts from top carriers like USPS, UPS, FedEx, GlobalPost, and more.
+                          - link "Address Validation API Prevent label-printing errors and failed deliveries with automated address checks.":
+                            - /url: /fulfillment/api/address-validation
+                            - img
+                            - generic:
+                              - generic: Address Validation API
+                              - generic: Prevent label-printing errors and failed deliveries with automated address checks.
+                          - link "Checkout API Offer convenient delivery options, show accurate costs, validate addresses, and more.":
+                            - /url: /fulfillment/api/checkout
+                            - img
+                            - generic:
+                              - generic: Checkout API
+                              - generic: Offer convenient delivery options, show accurate costs, validate addresses, and more.
+                          - link "Tracking API Reduce and resolve customer queries with enhganced tracking from warehouse to delivery.":
+                            - /url: /fulfillment/api/tracking
+                            - img
+                            - generic:
+                              - generic: Tracking API
+                              - generic: Reduce and resolve customer queries with enhganced tracking from warehouse to delivery.
+                          - link "Analytics API Identify carrier, shipping and delivery trends while improving efficiency and reducing risk.":
+                            - /url: /fulfillment/api/analytics
+                            - img
+                            - generic:
+                              - generic: Analytics API
+                              - generic: Identify carrier, shipping and delivery trends while improving efficiency and reducing risk.
+                        - link "See All APIs":
+                          - /url: /fulfillment/api
+                      - generic:
+                        - img
+                        - heading "Scale Your Business With Our Integrations" [level=4]
+                        - paragraph: We integrate with how you do business. Move fulfillment onto a single platform that scales with your shipping needs.
+                        - link "Explore All Integrations":
+                          - /url: /partners/?country=all
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: All Integrations
+                        - generic: Connect your entire stack, from ERPs to e-commerce solutions
+                    - generic:
+                      - generic:
+                        - heading [level=3]
+                        - generic:
+                          - link "Shopify":
+                            - /url: /partners/shopify
+                            - img
+                            - generic: Shopify
+                          - link "WooCommerce":
+                            - /url: /partners/woocommerce
+                            - img
+                            - generic: WooCommerce
+                          - link "Paypal":
+                            - /url: /partners/paypal
+                            - img
+                            - generic: Paypal
+                          - link "USPS":
+                            - /url: /partners/usps
+                            - img
+                            - generic: USPS
+                          - link "UPS":
+                            - /url: /partners/UPS
+                            - img
+                            - generic: UPS
+                          - link "Amazon":
+                            - /url: /partners/amazon
+                            - img
+                            - generic: Amazon
+                          - link "Big Cartel":
+                            - /url: /partners/big-cartel
+                            - img
+                            - generic: Big Cartel
+                          - link "Yodel":
+                            - /url: /partners/yodel
+                            - img
+                            - generic: Yodel
+                          - link "FedEx":
+                            - /url: /partners/fedex
+                            - img
+                            - generic: FedEx
+                          - link "TikTok Shop":
+                            - /url: /partners/tiktok-shop/
+                            - img
+                            - generic: TikTok Shop
+                      - generic:
+                        - img
+                        - heading "Scale Your Business With Our Integrations" [level=4]
+                        - paragraph: We integrate with how you do business. Move fulfillment onto a single platform that scales with your shipping needs.
+                        - link "Explore All Integrations":
+                          - /url: /partners/?country=all
+            - listitem [ref=e17]:
+              - link "Resources" [ref=e18] [cursor=pointer]:
+                - /url: "#"
+              - generic:
+                - generic:
+                  - heading "Resources" [level=2]
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: Customer Stories
+                        - generic: Learn how customers across the globe are shipping their products more efficiently with ShipStation
+                    - generic:
+                      - generic:
+                        - heading "Customer Stories" [level=3]
+                        - generic:
+                          - link "Green Gridiron Authentic NFL game-used footballs transformed into premium collectible display pieces.":
+                            - /url: /stories/green-gridiron/
+                            - img
+                            - generic:
+                              - generic: Green Gridiron
+                              - generic: Authentic NFL game-used footballs transformed into premium collectible display pieces.
+                          - link "Selkirk High-performance pickleball brand crafting premium paddles and gear for players at every level.":
+                            - /url: /stories/selkirk/
+                            - img
+                            - generic:
+                              - generic: Selkirk
+                              - generic: High-performance pickleball brand crafting premium paddles and gear for players at every level.
+                          - link "People’s Choice Beef Jerky Family-owned jerky company crafting premium, handcrafted, small-batch beef snacks.":
+                            - /url: /stories/peoples-choice-beef-jerky/
+                            - img
+                            - generic:
+                              - generic: People’s Choice Beef Jerky
+                              - generic: Family-owned jerky company crafting premium, handcrafted, small-batch beef snacks.
+                          - link "Rush Order Tees Custom apparel company delivering fast, high-quality printed shirts nationwide.":
+                            - /url: /stories/rush-order-tees/
+                            - img
+                            - generic:
+                              - generic: Rush Order Tees
+                              - generic: Custom apparel company delivering fast, high-quality printed shirts nationwide.
+                          - link "Coggins Promotional Advertising Promotional products company helping businesses strengthen brands through custom merchandise.":
+                            - /url: /stories/coggins-promotional-advertising-inc/
+                            - img
+                            - generic:
+                              - generic: Coggins Promotional Advertising
+                              - generic: Promotional products company helping businesses strengthen brands through custom merchandise.
+                          - link "Spiceology Innovative spice brand creating bold seasonings for chefs and homecooks.":
+                            - /url: /stories/spiceology/
+                            - img
+                            - generic:
+                              - generic: Spiceology
+                              - generic: Innovative spice brand creating bold seasonings for chefs and homecooks.
+                        - link "View All Customer Stories":
+                          - /url: /customer-stories
+                      - generic:
+                        - img
+                        - heading "FEATURED CUSTOMER STORY" [level=3]
+                        - heading "How Guardian Sports Used Automated Returns to Scale After Going Viral with the NFL" [level=4]
+                        - paragraph: After the NFL adopted their concussion-reducing Guardian Cap, this Atlanta-based sports safety company saw orders explode to 400 per day—and the team’s manual processes couldn’t keep up.
+                        - link "Read the Customer Story":
+                          - /url: /stories/guardian-sports/
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: Resource Hub
+                        - generic: Your stop for everything from best practices to holiday trends to product tips and more.
+                    - generic:
+                      - generic:
+                        - heading "Resource Hub" [level=3]
+                        - generic:
+                          - link "Shipping Rates Calculator":
+                            - /url: /shipping-rates-calculator/
+                            - img
+                            - generic: Shipping Rates Calculator
+                          - link "Speak With Sales":
+                            - /url: /contact-us/
+                            - img
+                            - generic: Speak With Sales
+                          - link "Blog":
+                            - /url: /blog
+                            - img
+                            - generic: Blog
+                          - link "Speak With Support":
+                            - /url: https://help.shipstation.com/hc/en-us
+                            - img
+                            - generic: Speak With Support
+                          - link "Guides":
+                            - /url: /guides
+                            - img
+                            - generic: Guides
+                          - link "Videos":
+                            - /url: /videos/
+                            - img
+                            - generic: Videos
+                          - link "Knowledge Base":
+                            - /url: https://help.shipstation.com/hc/en-us
+                            - img
+                            - generic: Knowledge Base
+                          - link "Events and Webinars":
+                            - /url: /webinars/
+                            - img
+                            - generic: Events and Webinars
+                          - link "Community Forum":
+                            - /url: https://community.shipstation.com/
+                            - img
+                            - generic: Community Forum
+                          - link "Newsroom":
+                            - /url: /press/
+                            - img
+                            - generic: Newsroom
+                          - link "About Us":
+                            - /url: /about-us/
+                            - img
+                            - generic: About Us
+                        - link "View All Resources":
+                          - /url: /resource-hub
+                      - generic:
+                        - img
+                        - heading "FEATURED BLOG" [level=3]
+                        - heading "ShipStation Ecommerce Benchmark Report 2026" [level=4]
+                        - paragraph: "The conclusion is clear: AI is already influencing demand, competition, and delivery performance—and retailers that fail to adapt risk being excluded from AI-led shopping journeys altogether."
+                        - link "Get the Report":
+                          - /url: /blog/shipstation-ecommerce-benchmark-report-2026-ai-is-reshaping-the-shopper-journey/
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: Developers Hub
+                        - generic: Get developer guides, API documentation, libraries, and SDKs.
+                    - generic:
+                      - generic:
+                        - heading "Developers Hub" [level=3]
+                        - generic:
+                          - link "Getting Started":
+                            - /url: https://www.shipengine.com/docs?__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+                            - img
+                            - generic: Getting Started
+                          - link "API Documentation":
+                            - /url: https://shipengine.github.io/shipengine-openapi/
+                            - img
+                            - generic: API Documentation
+                          - link "Developer Guides":
+                            - /url: https://www.shipengine.com/docs/auth/?__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+                            - img
+                            - generic: Developer Guides
+                          - link "Postman Collections":
+                            - /url: https://www.shipengine.com/docs/postman/?__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+                            - img
+                            - generic: Postman Collections
+                          - link "Libraries and SDKs":
+                            - /url: https://www.shipengine.com/docs/tools/?__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+                            - img
+                            - generic: Libraries and SDKs
+                          - link "Open API 3.0 Definition":
+                            - /url: https://github.com/ShipEngine/shipengine-openapi
+                            - img
+                            - generic: Open API 3.0 Definition
+                          - link "API Status":
+                            - /url: https://status.shipengine.com/?__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+                            - img
+                            - generic: API Status
+                      - generic:
+                        - img
+                        - heading "FEATURED BLOG" [level=3]
+                        - heading "ShipStation Ecommerce Benchmark Report 2026" [level=4]
+                        - paragraph: "The conclusion is clear: AI is already influencing demand, competition, and delivery performance—and retailers that fail to adapt risk being excluded from AI-led shopping journeys altogether."
+                        - link "Get the Report":
+                          - /url: /blog/shipstation-ecommerce-benchmark-report-2026-ai-is-reshaping-the-shopper-journey/
+            - listitem [ref=e19]:
+              - link "Pricing" [ref=e20] [cursor=pointer]:
+                - /url: "#"
+              - generic:
+                - generic:
+                  - heading [level=2]
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - generic: Product Pricing
+                        - generic: Explore pricing options for ShipStation and ShipStation API products.
+                    - generic:
+                      - generic:
+                        - heading "Product Pricing" [level=3]
+                        - generic:
+                          - link "ShipStation":
+                            - /url: /pricing
+                            - img
+                            - generic: ShipStation
+                          - link "ShipStation API":
+                            - /url: https://www.shipengine.com/pricing/?ref=shipstation_nav&utm_medium=crossbrand&utm_source=shipstation&utm_campaign=nav&__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+                            - img
+                            - generic: ShipStation API
+                      - generic:
+                        - img
+                        - heading "FEATURED BLOG" [level=3]
+                        - heading "ShipStation Ecommerce Benchmark Report 2026" [level=4]
+                        - paragraph: "The conclusion is clear: AI is already influencing demand, competition, and delivery performance—and retailers that fail to adapt risk being excluded from AI-led shopping journeys altogether."
+                        - link "Get the Report":
+                          - /url: /blog/shipstation-ecommerce-benchmark-report-2026-ai-is-reshaping-the-shopper-journey/
+        - generic [ref=e21]:
+          - button "Login menu" [ref=e22] [cursor=pointer]:
+            - generic [ref=e23]: Login
+          - link "Start a Free Trial" [ref=e24] [cursor=pointer]:
+            - /url: https://www.shipstation.com/start-a-free-trial/
+  - main [ref=e25]:
+    - generic [ref=e26]:
+      - generic [ref=e32]:
+        - heading "Flexible plans for every stage of growth" [level=1] [ref=e33]
+        - list [ref=e35]:
+          - listitem [ref=e36]: 30-day free trial
+          - listitem [ref=e37]: No credit card required
+          - listitem [ref=e38]: Cancel anytime
+      - generic [ref=e45]:
+        - generic [ref=e47]:
+          - img [ref=e48]
+          - paragraph [ref=e51]:
+            - text: Looking for API pricing?
+            - link "Learn More" [ref=e52] [cursor=pointer]:
+              - /url: https://www.shipengine.com/pricing/?ref=shipstation_pricing&utm_medium=crossbrand&utm_source=shipstation&utm_campaign=pricingpage&__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e55]:
+              - generic [ref=e56]:
+                - heading "Free" [level=3] [ref=e58]
+                - generic [ref=e59]: Ideal for quick label printing and basic shipping
+              - generic [ref=e63] [cursor=pointer]:
+                - generic [ref=e64]: 10 per month
+                - img [ref=e66]
+            - generic [ref=e68]:
+              - subscript [ref=e69]: from
+              - text: $0
+              - subscript [ref=e70]: /month
+            - generic [ref=e71]:
+              - link "Start Your Free Trial" [ref=e73] [cursor=pointer]:
+                - /url: https://www.shipstation.com/?shipmentVolume=10+Shipments&planType=free
+              - list [ref=e76]:
+                - listitem [ref=e77]: 1 user
+                - listitem [ref=e78]: 1 store connection
+                - listitem [ref=e79]: Discounted Carrier Rates
+                - listitem [ref=e80]: Tracking emails
+                - listitem [ref=e81]: Chatbot support
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - generic [ref=e84]:
+                - heading "Starter" [level=3] [ref=e86]
+                - generic [ref=e87]: Perfect for small businesses to set up and manage their shipping operation.
+              - generic [ref=e91] [cursor=pointer]:
+                - generic [ref=e92]: 50 per month
+                - img [ref=e94]
+            - generic [ref=e96]:
+              - text: $14.99
+              - subscript [ref=e97]: /month
+            - generic [ref=e98]:
+              - link "Start Your Free Trial" [ref=e100] [cursor=pointer]:
+                - /url: https://www.shipstation.com/start-a-free-trial/?shipmentVolume=50&planType=starter
+              - generic [ref=e102]:
+                - heading "Features include:" [level=6] [ref=e103]
+                - list [ref=e104]:
+                  - listitem [ref=e105]: 3 users
+                  - listitem [ref=e106]: Unlimited store connections
+                  - listitem [ref=e107]: Automated rate shopping
+                  - listitem [ref=e108]: Return labels
+                  - listitem [ref=e109]: Basic automations
+                  - listitem [ref=e110]: Reporting
+                  - listitem [ref=e111]: Email support
+          - generic [ref=e112]:
+            - generic [ref=e113]:
+              - generic [ref=e114]:
+                - generic [ref=e115]:
+                  - heading "Standard" [level=3] [ref=e116]
+                  - generic [ref=e117]: Most Popular
+                - generic [ref=e118]: Designed for businesses needing more advanced capabilities that scale.
+              - generic [ref=e122] [cursor=pointer]:
+                - generic [ref=e123]: 50 per month
+                - img [ref=e125]
+            - generic [ref=e127]:
+              - text: $29.99
+              - subscript [ref=e128]: /month
+            - generic [ref=e129]:
+              - link "Start Your Free Trial" [ref=e131] [cursor=pointer]:
+                - /url: https://www.shipstation.com/start-a-free-trial/?shipmentVolume=50&planType=standard
+              - generic [ref=e133]:
+                - heading "Everything in Starter, plus:" [level=6] [ref=e134]
+                - list [ref=e135]:
+                  - listitem [ref=e136]: 10 users
+                  - listitem [ref=e137]: Unlimited automations
+                  - listitem [ref=e138]: Combine and split orders
+                  - listitem [ref=e139]: Bring your existing carrier accounts
+                  - listitem [ref=e140]: Returns and exchanges
+                  - listitem [ref=e141]: Basic warehouse management
+                  - listitem [ref=e142]: Shipping API
+                  - listitem [ref=e143]: Phone support
+          - generic [ref=e144]:
+            - generic [ref=e145]:
+              - generic [ref=e146]:
+                - heading "Premium" [level=3] [ref=e148]
+                - generic [ref=e149]: Built for larger businesses managing complex shipping and logistics.
+              - generic [ref=e153] [cursor=pointer]:
+                - generic [ref=e154]: 50 per month
+                - img [ref=e156]
+            - generic [ref=e158]:
+              - text: $349.99
+              - subscript [ref=e159]: /month
+            - generic [ref=e160]:
+              - link "Start Your Free Trial" [ref=e162] [cursor=pointer]:
+                - /url: https://www.shipstation.com/start-a-free-trial/?shipmentVolume=50&planType=premium
+              - generic [ref=e164]:
+                - heading "Everything in Standard, plus:" [level=6] [ref=e165]
+                - list [ref=e166]:
+                  - listitem [ref=e167]: 15 users
+                  - listitem [ref=e168]: Inventory management
+                  - listitem [ref=e169]: Auto-Split
+                  - listitem [ref=e170]: Cubiscan
+                  - listitem [ref=e171]: Open Database Connectivity (ODBC)
+      - generic [ref=e178]: Show All Features
+      - generic [ref=e185]:
+        - generic [ref=e188]:
+          - heading "Returns and Exchanges" [level=5] [ref=e189]
+          - paragraph [ref=e190]: Create a seamless customer experience that helps you recapture revenue.
+        - generic [ref=e193]:
+          - heading "Inventory Management" [level=5] [ref=e194]
+          - paragraph [ref=e195]: Centralize and manage your inventory with reliable tracking and updates.
+        - generic [ref=e198]:
+          - heading "Warehouse Management" [level=5] [ref=e199]
+          - paragraph [ref=e200]: Pick and pack faster and more accurately with a streamlined warehouse workflow.
+        - generic [ref=e203]:
+          - heading "Advanced Automations" [level=5] [ref=e204]
+          - paragraph [ref=e205]: Save time, reduce errors, and keep orders moving, automatically.
+        - generic [ref=e208]:
+          - heading "Order Management" [level=5] [ref=e209]
+          - paragraph [ref=e210]: Combine and split orders, auto-route packages, and more.
+        - generic [ref=e213]:
+          - heading "Advanced Customization" [level=5] [ref=e214]
+          - paragraph [ref=e215]: Let your brand shine with branded tracking slips and custom shipping labels.
+      - generic [ref=e219]:
+        - heading "Customize your plan with add-on features" [level=2] [ref=e226]
+        - generic [ref=e227]:
+          - generic [ref=e230]:
+            - heading "Dropshipping" [level=5] [ref=e231]
+            - paragraph [ref=e232]: Invite multiple vendors to connect their ShipStation accounts to yours as fulfillment providers.
+          - generic [ref=e235]:
+            - heading "3PL" [level=5] [ref=e236]
+            - paragraph [ref=e237]: Save costs by outsourcing logistics operations and avoiding high warehouse maintenance fees.
+          - generic [ref=e240]:
+            - heading "Fulfillment" [level=5] [ref=e241]
+            - paragraph [ref=e242]: ShipStation integrates directly with multiple fulfillment providers to help mange all your shipping needs.
+      - generic [ref=e244]:
+        - heading "Delivering results for 130,000+ brands" [level=2] [ref=e251]
+        - generic [ref=e262]:
+          - generic [ref=e264]:
+            - generic [ref=e265]:
+              - img [ref=e266]
+              - img [ref=e268]
+              - img [ref=e270]
+              - img [ref=e272]
+              - img [ref=e274]
+            - paragraph [ref=e276]:
+              - strong [ref=e277]: 4.9 rating
+              - text: 67 reviews
+          - generic [ref=e279]:
+            - generic [ref=e280]:
+              - img [ref=e281]
+              - img [ref=e283]
+              - img [ref=e285]
+              - img [ref=e287]
+              - img [ref=e289]
+            - paragraph [ref=e292]:
+              - strong [ref=e293]: 4.6 rating
+              - text: 897 reviews
+          - generic [ref=e295]:
+            - generic [ref=e296]:
+              - img [ref=e297]
+              - img [ref=e299]
+              - img [ref=e301]
+              - img [ref=e303]
+              - img [ref=e305]
+            - paragraph [ref=e308]:
+              - strong [ref=e309]: 4.3 rating
+              - text: 531 reviews
+      - generic [ref=e313]:
+        - heading "Frequently Asked Questions" [level=2] [ref=e320]
+        - generic [ref=e321]:
+          - generic [ref=e322]:
+            - generic [ref=e323] [cursor=pointer]:
+              - heading "The ShipStation Promise" [level=5] [ref=e324]
+              - img "Accordion Toggle" [ref=e326]
+            - paragraph [ref=e328]: If you’re not satisfied, for any reason, within 90 days you get a full refund – No questions asked (other than how we could have provided better features or service to fit your business).
+          - generic [ref=e329]:
+            - generic [ref=e330] [cursor=pointer]:
+              - heading "What type of support do you offer?" [level=5] [ref=e331]
+              - img "Accordion Toggle" [ref=e333]
+            - list [ref=e335]:
+              - listitem [ref=e336]:
+                - text: "We offer free support options for each plan level:"
+                - text: "Free Plan: Chatbot support"
+              - listitem [ref=e337]: "Starter Plan: Email and chat support"
+              - listitem [ref=e338]: "Standard Plan: Email, chat, and phone support"
+              - listitem [ref=e339]: "Premium Plan: Dedicated account management"
+          - generic [ref=e340]:
+            - generic [ref=e341] [cursor=pointer]:
+              - heading "Are there any other fees?" [level=5] [ref=e342]
+              - img "Accordion Toggle" [ref=e344]
+            - paragraph [ref=e346]: We won’t charge you any additional fees outside of the subscription cost, unless you are adding additional users or accessing certain add-ons. Please note that you also are responsible for the cost of your postage and insurance. For prepaid postage (from USPS), you can set up certain auto-refill amounts. For all the post-billed postage (from FedEx, UPS, etc.), you’ll be billed just like you always have been.
+          - generic [ref=e347]:
+            - generic [ref=e348] [cursor=pointer]:
+              - heading "Can I change my plan?" [level=5] [ref=e349]
+              - img "Accordion Toggle" [ref=e351]
+            - paragraph [ref=e353]: Sure thing! It’s easy to change your account’s plan to a different one if you want access to features not included in your plan. You can upgrade from within ShipStation at any time. We also make it easy to increase your shipping volume tier within your specified plan if your volume needs increase or decrease. Should your needs change, you can always downgrade your plan at any time, as well. Downgrades will be effective at the start of the next billing cycle.
+          - generic [ref=e354]:
+            - generic [ref=e355] [cursor=pointer]:
+              - heading "Can I cancel my account at any time?" [level=5] [ref=e356]
+              - img "Accordion Toggle" [ref=e358]
+            - paragraph [ref=e360]: Absolutely! Once you sign into the app, you can cancel your account by going into the settings and going to your subscription plan, or reach out to sales@shipstation.com. We’ll be sad to see you go!
+          - generic [ref=e361]:
+            - generic [ref=e362] [cursor=pointer]:
+              - heading "When will I be charged?" [level=5] [ref=e363]
+              - img "Accordion Toggle" [ref=e365]
+            - paragraph [ref=e367]: If you sign up for a free trial, we will not charge you a dime unless you upgrade your subscription to a paid plan level. If you need to purchase insurance or postage, we’ll collect billing information to pay for services provided by those partners. If you want to upgrade to a ShipStation subscription, we’ll bill you at the end of your 30-day free trial for the plan that you choose. Plans are charged for the following month of service.
+          - generic [ref=e368]:
+            - generic [ref=e369] [cursor=pointer]:
+              - heading "What marketplaces and shopping carts do you support?" [level=5] [ref=e370]
+              - img "Accordion Toggle" [ref=e372]
+            - paragraph [ref=e374]:
+              - text: We strive to be there for wherever you sell and however you ship, so we’re always working towards having every selling channel solution ever.
+              - link "For the full list of our partners, check out this page" [ref=e375] [cursor=pointer]:
+                - /url: https://www.shipstation.com/partners/?country=all&category=all
+              - text: .
+          - generic [ref=e376]:
+            - generic [ref=e377] [cursor=pointer]:
+              - heading "Is there a fee to connect additional channels?" [level=5] [ref=e378]
+              - img "Accordion Toggle" [ref=e380]
+            - paragraph [ref=e382]: Nothing. Zero. Zilch. Nada. Our mission is to make you efficient at fulfilling your orders – wherever you sell. We don’t think it’s right to charge you more if you want to use multiple selling channels to grow your sales. The only time you would see an additional fee is if the selling channel you want to connect is a Premium Integration.
+          - generic [ref=e383]:
+            - generic [ref=e384] [cursor=pointer]:
+              - heading "Is there a fee to connect my own carrier accounts through ShipStation?" [level=5] [ref=e385]
+              - img "Accordion Toggle" [ref=e387]
+            - generic [ref=e388]:
+              - paragraph [ref=e389]: Not at all! Whether you choose to use the discounted rates we provide through our carrier integrations or bring your own negotiated rates, you won’t pay an additional fee for connecting carriers.
+              - paragraph [ref=e390]:
+                - text: "*Note: Plans with a registration date before July 8, 2025, may incur additional fees to connect carriers. Please see"
+                - link "this help article" [ref=e391] [cursor=pointer]:
+                  - /url: https://help.shipstation.com/hc/en-us/articles/22354433862555-Shipment-Fees-by-Plan?_gl=1*zcy5y*_gcl_au*MzM5NjIxNTY1LjE3NTE0MDM4Nzg.*_ga*ODMwOTU1MTEyLjE3NTE0MDM4Nzk.*_ga_JJZL85YBP3*czE3NTE1NzgyMDYkbzUkZzEkdDE3NTE1NzgyMjAkajQ2JGwwJGgw#UUID-528f5f0c-414a-f421-6a4c-038de445de60
+                - text: for more information on fees associated with older plans.
+      - generic [ref=e403]:
+        - heading "The carriers you want. The discounts you need. All in one place." [level=2] [ref=e404]
+        - paragraph [ref=e406]: Whether your customers are down the street or across the globe, ShipStation gives you everything you need to make shipping simple and affordable.
+        - link "Start Saving" [ref=e408] [cursor=pointer]:
+          - /url: https://www.shipstation.com/start-a-free-trial/
+      - generic [ref=e413]:
+        - heading "Frequently Asked Questions" [level=2] [ref=e420]
+        - generic [ref=e421]:
+          - generic [ref=e422]:
+            - generic [ref=e423] [cursor=pointer]:
+              - heading "ShipStation Promise" [level=5] [ref=e424]
+              - img "Accordion Toggle" [ref=e426]
+            - paragraph [ref=e428]: If you’re not satisfied, for any reason, within 90 days you get a full refund – No questions asked (other than how we could have provided better features or service to fit your business).
+          - generic [ref=e429]:
+            - generic [ref=e430] [cursor=pointer]:
+              - heading "What type of support do you offer?" [level=5] [ref=e431]
+              - img "Accordion Toggle" [ref=e433]
+            - paragraph [ref=e435]:
+              - text: "We offer free support to all of our subscribers via our:"
+              - link "online help center" [ref=e436] [cursor=pointer]:
+                - /url: https://help.shipstation.com/
+              - text: ", live chat, email,"
+              - link "community forum" [ref=e437] [cursor=pointer]:
+                - /url: https://community.shipstation.com/
+              - text: ", and phone support (platinum, enterprise, & high-volume only). Our techs are available during local business hours, and we’re always monitoring ShipStation for any emergency issues. You can view our entire support policy"
+              - link "here." [ref=e438] [cursor=pointer]:
+                - /url: https://help.shipstation.com/
+          - generic [ref=e439]:
+            - generic [ref=e440] [cursor=pointer]:
+              - heading "Are there any other fees?" [level=5] [ref=e441]
+              - img "Accordion Toggle" [ref=e443]
+            - paragraph [ref=e445]: We won’t charge you any additional fees outside of the subscription cost and the cost to bring your own carrier accounts; except in the case of Premium Integrations. Also, please note that you are responsible for the cost of your postage and insurance. For prepaid postage (from USPS), you can set up certain auto-refill amounts. For all the post-billed postage (from FedEx, UPS, etc.), you’ll be billed just like you always have been.
+          - generic [ref=e446]:
+            - generic [ref=e447] [cursor=pointer]:
+              - heading "Can I change my plan?" [level=5] [ref=e448]
+              - img "Accordion Toggle" [ref=e450]
+            - paragraph [ref=e452]: Sure thing! It’s easy to change your account’s plan to a different one. We’ll be there if you have a sudden influx of orders and need to ship more than what your previous plan allowed. (In case you have a downturn, that’s no problem, either; we’ll be there.)
+          - generic [ref=e453]:
+            - generic [ref=e454] [cursor=pointer]:
+              - heading "Can I cancel my account at any time?" [level=5] [ref=e455]
+              - img "Accordion Toggle" [ref=e457]
+            - paragraph [ref=e459]:
+              - text: Absolutely! Once you sign into the app, you can
+              - link "cancel your account" [ref=e460] [cursor=pointer]:
+                - /url: https://help.shipstation.com/hc/en-us/articles/360026158291-Manage-Your-Subscription
+              - text: by going into the settings and going to your subscription plan, or reach out to sales@shipstation.com. We’ll be sad to see you go!
+          - generic [ref=e461]:
+            - generic [ref=e462] [cursor=pointer]:
+              - heading "When will I be charged?" [level=5] [ref=e463]
+              - img "Accordion Toggle" [ref=e465]
+            - paragraph [ref=e467]: We will not charge you a dime unless you upgrade your subscription. If you need to purchase insurance or postage, we’ll collect billing information then for those partners. If you want to upgrade to a ShipStation subscription, we’ll bill you at the end of your 30-day free trial for the plan that you choose.
+          - generic [ref=e468]:
+            - generic [ref=e469] [cursor=pointer]:
+              - heading "What marketplaces and shopping carts do you support?" [level=5] [ref=e470]
+              - img "Accordion Toggle" [ref=e472]
+            - paragraph [ref=e474]:
+              - text: We strive to be there for wherever you sell and however you ship, so we’re always working towards having every selling channel solution ever. For the full list of our partners,
+              - link "check out this page." [ref=e475] [cursor=pointer]:
+                - /url: https://www.shipstation.com/partners/
+          - generic [ref=e476]:
+            - generic [ref=e477] [cursor=pointer]:
+              - heading "Is there a fee to connect additional channels?" [level=5] [ref=e478]
+              - img "Accordion Toggle" [ref=e480]
+            - paragraph [ref=e482]: Nothing. Zero. Zilch. Nada. Our mission is to make you efficient at fulfilling your orders – wherever you sell. We don’t think it’s right to charge you more if you want to use multiple selling channels to grow your sales. The only time you would see an additional fee is if the selling channel you want to connect is a Premium Integration.
+          - generic [ref=e483]:
+            - generic [ref=e484] [cursor=pointer]:
+              - heading "Is there a fee to connect my own carrier accounts through ShipStation?" [level=5] [ref=e485]
+              - img "Accordion Toggle" [ref=e487]
+            - generic [ref=e488]:
+              - paragraph [ref=e489]: "**ShipStation offers competitive shipping rates through direct agreements with carriers like UPS, FedEx, DHL, Canpar, CanadaPost, and Puralator. Accessing independently-negotiated carrier rates through ShipStation will incur an additional monthly fee that varies by plan level."
+              - paragraph [ref=e490]
+              - list [ref=e491]:
+                - listitem [level=1] [ref=e492]: $5, Starter Plan
+                - listitem [level=1] [ref=e493]: $20, Bronze Plan
+                - listitem [level=1] [ref=e494]: $30, Silver Plan
+                - listitem [level=1] [ref=e495]: $40, Gold Plan
+                - listitem [level=1] [ref=e496]: $60, Platinum Plan
+                - listitem [level=1] [ref=e497]: Per shipment fee, Enterprise Plan
+              - paragraph [ref=e498]
+              - paragraph [ref=e499]: The monthly fee is charged if a merchant identifies itself as (i) having its own direct carrier account and (ii) deciding to use the rates available in its own direct carrier account. This type of merchant would receive access to the ‘connect with your carrier’ page via ShipStation.
+  - contentinfo [ref=e500]:
+    - generic [ref=e501]:
+      - generic [ref=e503]:
+        - generic [ref=e504]:
+          - link "ShipStation - Go to homepage" [ref=e506] [cursor=pointer]:
+            - /url: /
+            - img "ShipStation" [ref=e507]
+          - list [ref=e509]:
+            - listitem [ref=e510]:
+              - link "Facebook" [ref=e511] [cursor=pointer]:
+                - /url: https://www.facebook.com/ShipStation
+                - img "Facebook" [ref=e512]
+            - listitem [ref=e513]:
+              - link "LinkedIn" [ref=e514] [cursor=pointer]:
+                - /url: http://www.linkedin.com/company/shipstation
+                - img "LinkedIn" [ref=e515]
+            - listitem [ref=e516]:
+              - link "Instagram" [ref=e517] [cursor=pointer]:
+                - /url: http://www.instagram.com/shipstation
+                - img "Instagram" [ref=e518]
+        - generic [ref=e519]:
+          - list [ref=e520]:
+            - listitem [ref=e521]: Top Carrier Shipping Integrations
+            - listitem [ref=e522]:
+              - link "USPS" [ref=e523] [cursor=pointer]:
+                - /url: /partners/usps/
+            - listitem [ref=e524]:
+              - link "UPS" [ref=e525] [cursor=pointer]:
+                - /url: /partners/ups/
+            - listitem [ref=e526]:
+              - link "Stamps.com" [ref=e527] [cursor=pointer]:
+                - /url: /partners/stamps/
+            - listitem [ref=e528]:
+              - link "FedEx" [ref=e529] [cursor=pointer]:
+                - /url: /partners/fedex/
+            - listitem [ref=e530]:
+              - link "GlobalPost" [ref=e531] [cursor=pointer]:
+                - /url: /partners/globalpost/
+            - listitem [ref=e532]:
+              - link "DHL Express" [ref=e533] [cursor=pointer]:
+                - /url: /partners/dhl-express/
+            - listitem [ref=e534]:
+              - link "GLS" [ref=e535] [cursor=pointer]:
+                - /url: /partners/gls-us/
+            - listitem [ref=e536]:
+              - link "Asendia" [ref=e537] [cursor=pointer]:
+                - /url: /partners/asendia/
+            - listitem [ref=e538]:
+              - link "Amazon FBA" [ref=e539] [cursor=pointer]:
+                - /url: /partners/fulfillment-by-amazon-fba/
+            - listitem [ref=e540]:
+              - link "DHL Ecommerce" [ref=e541] [cursor=pointer]:
+                - /url: /partners/dhl-global-mail/
+          - list [ref=e542]:
+            - listitem [ref=e543]: Top Ecommerce Shipping Integrations
+            - listitem [ref=e544]:
+              - link "Amazon" [ref=e545] [cursor=pointer]:
+                - /url: /partners/amazon/
+            - listitem [ref=e546]:
+              - link "Shopify" [ref=e547] [cursor=pointer]:
+                - /url: /partners/shopify/
+            - listitem [ref=e548]:
+              - link "Squarespace" [ref=e549] [cursor=pointer]:
+                - /url: /partners/squarespace/
+            - listitem [ref=e550]:
+              - link "WooCommerce" [ref=e551] [cursor=pointer]:
+                - /url: /partners/woocommerce/
+            - listitem [ref=e552]:
+              - link "eBay" [ref=e553] [cursor=pointer]:
+                - /url: /partners/ebay/
+            - listitem [ref=e554]:
+              - link "Etsy" [ref=e555] [cursor=pointer]:
+                - /url: /partners/etsy/
+            - listitem [ref=e556]:
+              - link "Walmart" [ref=e557] [cursor=pointer]:
+                - /url: /partners/walmart/
+            - listitem [ref=e558]:
+              - link "Shein" [ref=e559] [cursor=pointer]:
+                - /url: /partners/shein/
+            - listitem [ref=e560]:
+              - link "TikTok Shop" [ref=e561] [cursor=pointer]:
+                - /url: /partners/tiktok-shop/
+            - listitem [ref=e562]:
+              - link "NetSuite" [ref=e563] [cursor=pointer]:
+                - /url: /partners/netsuite/
+            - listitem [ref=e564]:
+              - link "PayPal" [ref=e565] [cursor=pointer]:
+                - /url: /partners/paypal/
+          - list [ref=e567]:
+            - listitem [ref=e568]: International Shipping
+            - listitem [ref=e569]:
+              - link "International Shipping Software" [ref=e570] [cursor=pointer]:
+                - /url: /features/international-shipping/
+            - listitem [ref=e571]:
+              - link "Ecommerce Shipping UK" [ref=e572] [cursor=pointer]:
+                - /url: /shipstation-uk/
+            - listitem [ref=e573]:
+              - link "Ecommerce Shipping Canada" [ref=e574] [cursor=pointer]:
+                - /url: /shipstation-canada/
+            - listitem [ref=e575]:
+              - link "Ecommerce Shipping Australia" [ref=e576] [cursor=pointer]:
+                - /url: /shipstation-australia/
+            - listitem [ref=e577]:
+              - link "Royal Mail" [ref=e578] [cursor=pointer]:
+                - /url: /partners/royal-mail/
+            - listitem [ref=e579]:
+              - link "Yodel" [ref=e580] [cursor=pointer]:
+                - /url: /partners/yodel/
+            - listitem [ref=e581]:
+              - link "Evri" [ref=e582] [cursor=pointer]:
+                - /url: /partners/evri/
+            - listitem [ref=e583]:
+              - link "Canada Post" [ref=e584] [cursor=pointer]:
+                - /url: /partners/canada-post/
+            - listitem [ref=e585]:
+              - link "Australia Post" [ref=e586] [cursor=pointer]:
+                - /url: /partners/australia-post/
+          - list [ref=e587]:
+            - listitem [ref=e588]: Resources & Company
+            - listitem [ref=e589]:
+              - link "Shipping Rates Calculator" [ref=e590] [cursor=pointer]:
+                - /url: https://www.shipstation.com/shipping-rates-calculator/
+            - listitem [ref=e591]:
+              - link "Checkout Shipping Rates" [ref=e592] [cursor=pointer]:
+                - /url: /checkout-rates/
+            - listitem [ref=e593]:
+              - link "Carrier Services" [ref=e594] [cursor=pointer]:
+                - /url: /carrier-services/
+            - listitem [ref=e595]:
+              - link "ShipStation API" [ref=e596] [cursor=pointer]:
+                - /url: https://www.shipengine.com/?__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+            - listitem [ref=e597]:
+              - link "Become a Partner" [ref=e598] [cursor=pointer]:
+                - /url: /partnership-options/
+            - listitem [ref=e599]:
+              - link "Companion API" [ref=e600] [cursor=pointer]:
+                - /url: /shipping-api/
+            - listitem [ref=e601]:
+              - link "ShipStation Referral" [ref=e602] [cursor=pointer]:
+                - /url: /refer-a-friend/
+            - listitem [ref=e603]:
+              - link "Community Forum" [ref=e604] [cursor=pointer]:
+                - /url: https://community.shipstation.com/
+            - listitem [ref=e605]:
+              - link "Speak with Sales" [ref=e606] [cursor=pointer]:
+                - /url: /contact-us/
+            - listitem [ref=e607]:
+              - link "About Us" [ref=e608] [cursor=pointer]:
+                - /url: /about-us/
+            - listitem [ref=e609]:
+              - link "Newsroom" [ref=e610] [cursor=pointer]:
+                - /url: /newsroom/
+            - listitem [ref=e611]:
+              - link "Blog" [ref=e612] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e613]:
+              - link "Jobs" [ref=e614] [cursor=pointer]:
+                - /url: https://auctane.com/careers/?__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+      - separator [ref=e616]
+      - generic [ref=e617]:
+        - generic [ref=e620]:
+          - paragraph [ref=e621]: ShipStation is powered by Auctane, a global delivery experience company.
+          - paragraph [ref=e622]: © 2026 Auctane, Inc. All rights reserved
+        - list [ref=e623]:
+          - listitem [ref=e624]:
+            - link "Terms" [ref=e625] [cursor=pointer]:
+              - /url: https://www.shipstation.com/terms-of-service
+          - listitem [ref=e626]:
+            - link "Privacy" [ref=e627] [cursor=pointer]:
+              - /url: https://auctane.com/legal/privacy-policy?__hstc=13459048.323947d5f37b60b70d26285a85ef7669.1773960426928.1773960426928.1773960426928.1&__hssc=13459048.1.1773960426928&__hsfp=3d728198f9d4303c4eac1b0e1423c479
+          - listitem [ref=e628]:
+            - link "Do Not Sell My Personal Information" [ref=e629] [cursor=pointer]:
+              - /url: https://www.shipstation.com/ccpa/
+          - listitem [ref=e630]:
+            - link "Limit the Use of My Sensitive Personal Information" [ref=e631] [cursor=pointer]:
+              - /url: https://www.shipstation.com/cpra/
+          - listitem [ref=e632]:
+            - link "Customize Cookie Settings" [ref=e633] [cursor=pointer]:
+              - /url: "#"
+  - region "Cookie banner" [ref=e634]:
+    - dialog "We Use Cookies" [ref=e635]:
+      - generic [ref=e636]:
+        - generic [ref=e637]:
+          - generic:
+            - heading "We Use Cookies" [level=2] [ref=e638]
+            - generic [ref=e639]: By clicking “Accept All,” you agree to the storing of cookies on your device to enhance site navigation, analyze usage, and assist in our marketing efforts.
+        - generic [ref=e641]:
+          - button "Accept All" [ref=e643] [cursor=pointer]
+          - button "Customize Cookie Settings" [ref=e644] [cursor=pointer]
+        - button "Close" [ref=e646] [cursor=pointer]

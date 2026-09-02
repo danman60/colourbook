@@ -1,0 +1,46 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "Error 1016" [level=1] [ref=e5]
+    - generic [ref=e6]: "Ray ID: 9defaa62b8b4ab16 •"
+    - generic [ref=e7]: 2026-03-19 21:45:41 UTC
+    - heading "Origin DNS error" [level=2] [ref=e8]
+  - generic [ref=e9]:
+    - generic [ref=e10]:
+      - heading "What happened?" [level=2] [ref=e11]
+      - paragraph [ref=e12]:
+        - text: You've requested a page on a website (apidocs.gelato.com) that is on the
+        - link "Cloudflare" [ref=e13] [cursor=pointer]:
+          - /url: https://www.cloudflare.com/5xx-error-landing/
+        - text: network. Cloudflare is currently unable to resolve your requested domain (apidocs.gelato.com).
+      - paragraph [ref=e14]:
+        - text: Please see
+        - link "https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1016/" [ref=e15] [cursor=pointer]:
+          - /url: https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1016/
+        - text: for more details.
+    - generic [ref=e16]:
+      - heading "What can I do?" [level=2] [ref=e17]
+      - paragraph [ref=e18]:
+        - strong [ref=e19]: "If you are a visitor of this website:"
+        - text: Please try again in a few minutes.
+      - paragraph [ref=e20]:
+        - strong [ref=e21]: "If you are the owner of this website:"
+        - text: Check your DNS settings. If you are using a CNAME origin record, make sure it is valid and resolvable.
+        - link "Additional troubleshooting information here." [ref=e22] [cursor=pointer]:
+          - /url: https://support.cloudflare.com/hc/en-us/articles/234979888-Error-1016-Origin-DNS-error
+  - generic [ref=e24]:
+    - text: Was this page helpful?
+    - button "Yes" [ref=e25] [cursor=pointer]
+    - button "No" [ref=e26] [cursor=pointer]
+  - paragraph [ref=e28]:
+    - generic [ref=e29]:
+      - text: "Cloudflare Ray ID:"
+      - strong [ref=e30]: 9defaa62b8b4ab16
+    - text: •
+    - generic [ref=e31]:
+      - text: "Your IP:"
+      - button "Click to reveal" [ref=e32] [cursor=pointer]
+      - text: •
+    - generic [ref=e33]:
+      - text: Performance & security by
+      - link "Cloudflare" [ref=e34] [cursor=pointer]:
+        - /url: https://www.cloudflare.com/5xx-error-landing

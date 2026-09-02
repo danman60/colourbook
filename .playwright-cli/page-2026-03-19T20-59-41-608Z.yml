@@ -1,0 +1,730 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e6]:
+        - generic [ref=e8] [cursor=pointer]: 
+        - generic:
+          - link:
+            - /url: "#"
+      - generic [ref=e9]:
+        - link [ref=e11] [cursor=pointer]:
+          - /url: https://www.copywell.com
+        - list [ref=e13]:
+          - listitem [ref=e14]:
+            - link "About" [ref=e15] [cursor=pointer]:
+              - /url: https://www.copywell.com/about-copywell/
+          - listitem [ref=e16]:
+            - link "Gallery" [ref=e17] [cursor=pointer]:
+              - /url: https://www.copywell.com/gallery/
+          - listitem [ref=e18]:
+            - link "Quality" [ref=e19] [cursor=pointer]:
+              - /url: https://www.copywell.com/printing-quality/
+          - listitem [ref=e20]:
+            - link "Books" [ref=e21] [cursor=pointer]:
+              - /url: https://www.copywell.com/book-printing-canada/
+          - listitem [ref=e22]:
+            - link "Shipping" [ref=e23] [cursor=pointer]:
+              - /url: https://www.copywell.com/book-shipping/
+          - listitem [ref=e24]:
+            - link "Contact" [ref=e25] [cursor=pointer]:
+              - /url: https://www.copywell.com/contact/
+          - listitem [ref=e26]:
+            - link "QUOTES" [ref=e27] [cursor=pointer]:
+              - /url: https://www.copywell.com/contact/quote-request/
+              - strong [ref=e30]: QUOTES
+          - listitem [ref=e31]:
+            - link "UPLOAD" [ref=e32] [cursor=pointer]:
+              - /url: https://copywell.wetransfer.com/
+              - strong [ref=e35]: UPLOAD
+          - listitem [ref=e36]:
+            - link "HELP CENTER" [ref=e37] [cursor=pointer]:
+              - /url: https://www.copywell.com/copywell-help-center/
+              - strong [ref=e40]: HELP CENTER
+    - paragraph [ref=e42]: Minimum order quantity of 50 copies
+  - main [ref=e44]:
+    - article [ref=e46]:
+      - generic [ref=e48]:
+        - generic [ref=e54]:
+          - generic [ref=e57]:
+            - generic [ref=e59]:
+              - heading "Let’s Chat" [level=2] [ref=e60]
+              - paragraph [ref=e61]:
+                - generic [ref=e63]:
+                  - text: About Your Unique
+                  - text: Book Project
+            - link " 905 264 6006" [ref=e65] [cursor=pointer]:
+              - /url: tel:+19052646006
+              - generic [ref=e66]: 
+              - text: 905 264 6006
+          - generic [ref=e69]:
+            - generic [ref=e71]:
+              - heading "Visit Us" [level=2] [ref=e72]
+              - paragraph [ref=e73]:
+                - strong [ref=e75]: 60 Creditview Road
+              - paragraph [ref=e76]:
+                - strong [ref=e78]: Woodbridge ON L4L 9N4
+            - link " Visit" [ref=e80] [cursor=pointer]:
+              - /url: https://www.google.com/maps/place/Copywell+Inc./@43.810888,-79.5510617,17z/data=!3m1!4b1!4m5!3m4!1s0x882b2f7759c6f713:0x753c0942ee550b34!8m2!3d43.810888!4d-79.548873
+              - generic [ref=e81]: 
+              - text: Visit
+          - generic [ref=e84]:
+            - generic [ref=e86]:
+              - heading "Email" [level=2] [ref=e87]
+              - paragraph [ref=e88]:
+                - generic [ref=e90]:
+                  - text: For General Inquiries
+                  - text: "& Questions"
+            - link " customerservice@copywell.com" [ref=e92] [cursor=pointer]:
+              - /url: mailto:customerservice@copywell.com
+              - generic [ref=e93]: 
+              - text: customerservice@copywell.com
+        - generic [ref=e98]:
+          - generic [ref=e101]:
+            - paragraph [ref=e102]:
+              - strong [ref=e104]: Let’s Get Started
+            - separator [ref=e105]
+            - paragraph [ref=e106]:
+              - generic [ref=e107]: Just fill out the form below and a Copywell team member will reach out with a prompt estimate with options that will optimize your project.
+          - generic [ref=e112]:
+            - generic [ref=e113]:
+              - status
+              - list
+            - form "Contact form" [ref=e114]:
+              - generic [ref=e115]:
+                - heading "Book Printing Quote Form" [level=2] [ref=e116]:
+                  - strong [ref=e117]: Book Printing Quote Form
+                - paragraph [ref=e118]:
+                  - generic [ref=e119]:
+                    - text: Fields with an asterisk
+                    - generic [ref=e120]: "*"
+                    - text: are required
+              - generic [ref=e121]:
+                - generic [ref=e124]:
+                  - generic [ref=e126]:
+                    - paragraph:
+                      - generic [ref=e127]: 
+                  - generic [ref=e129]:
+                    - heading "Step 1" [level=2] [ref=e130]:
+                      - strong [ref=e131]: Step 1
+                    - paragraph [ref=e132]: Fill out the form to the best of your knowledge to provide the information required to factor a price
+                - generic [ref=e135]:
+                  - generic [ref=e137]:
+                    - paragraph:
+                      - generic [ref=e138]: 
+                  - generic [ref=e140]:
+                    - heading "Step 2" [level=2] [ref=e141]:
+                      - strong [ref=e142]: Step 2
+                    - paragraph [ref=e143]: Ask questions by replying to the quote you receive by email and send files
+                - generic [ref=e146]:
+                  - generic [ref=e148]:
+                    - paragraph:
+                      - generic [ref=e149]: 
+                  - generic [ref=e151]:
+                    - heading "Step 3" [level=2] [ref=e152]:
+                      - strong [ref=e153]: Step 3
+                    - paragraph [ref=e154]: Confirm your order by email with your dedicated customer service representative
+              - generic [ref=e156]:
+                - paragraph [ref=e158]: Contact Info
+                - generic [ref=e160]:
+                  - generic [ref=e161]:
+                    - paragraph [ref=e162]:
+                      - text: First Name
+                      - generic [ref=e163]: "*"
+                    - paragraph [ref=e164]:
+                      - textbox [ref=e166]
+                  - generic [ref=e167]:
+                    - paragraph [ref=e168]:
+                      - text: Last Name
+                      - generic [ref=e169]: "*"
+                    - paragraph [ref=e170]:
+                      - textbox [ref=e172]
+                  - generic [ref=e173]:
+                    - paragraph [ref=e174]:
+                      - text: Your Email
+                      - generic [ref=e175]: "*"
+                    - paragraph [ref=e176]:
+                      - textbox [ref=e178]
+                  - generic [ref=e179]:
+                    - generic [ref=e180]:
+                      - paragraph [ref=e181]:
+                        - text: Phone
+                        - generic [ref=e182]: "*"
+                      - paragraph [ref=e183]:
+                        - textbox [ref=e185]
+                    - generic [ref=e186]:
+                      - paragraph [ref=e187]:
+                        - text: Your City
+                        - generic [ref=e188]: "*"
+                      - paragraph [ref=e189]:
+                        - textbox [ref=e191]
+                    - generic [ref=e192]:
+                      - paragraph [ref=e193]:
+                        - text: Your Country
+                        - generic [ref=e194]: "*"
+                      - paragraph [ref=e195]:
+                        - generic [ref=e196]:
+                          - combobox [ref=e197]:
+                            - option "—Please choose an option—" [selected]
+                            - option "Canada"
+                            - option "USA"
+                            - option "Australia"
+                            - option "Europe"
+                          - text: ▼
+                - paragraph [ref=e200]: Size & Page Count
+                - generic [ref=e201]:
+                  - generic [ref=e202]:
+                    - paragraph [ref=e203]:
+                      - text: Orientation
+                      - generic [ref=e204]: "*"
+                    - paragraph [ref=e205]:
+                      - generic [ref=e206]:
+                        - combobox [ref=e207]:
+                          - option "—Please choose an option—" [selected]
+                          - option "Portrait"
+                          - option "Landscape"
+                        - text: ▼
+                  - generic [ref=e208]:
+                    - paragraph [ref=e209]:
+                      - text: Finished Width
+                      - generic [ref=e210]: "*"
+                    - paragraph [ref=e211]:
+                      - generic [ref=e212]:
+                        - combobox [ref=e213]:
+                          - option "—Please choose an option—" [selected]
+                          - option "5.25"
+                          - option "5.5"
+                          - option "5.875"
+                          - option "6"
+                          - option "6.25"
+                          - option "6.5"
+                          - option "6.875"
+                          - option "7"
+                          - option "7.25"
+                          - option "7.5"
+                          - option "7.875"
+                          - option "8"
+                          - option "8.25"
+                          - option "8.27"
+                          - option "8.5"
+                          - option "8.875"
+                          - option "9"
+                          - option "9.5"
+                          - option "9.875"
+                          - option "10"
+                          - option "10.25"
+                          - option "10.5"
+                          - option "10.875"
+                          - option "11"
+                          - option "11.25"
+                          - option "11.5"
+                          - option "11.69"
+                          - option "11.875"
+                        - text: ▼
+                  - generic [ref=e214]:
+                    - paragraph [ref=e215]:
+                      - text: Finished Height
+                      - generic [ref=e216]: "*"
+                    - paragraph [ref=e217]:
+                      - generic [ref=e218]:
+                        - combobox [ref=e219]:
+                          - option "—Please choose an option—" [selected]
+                          - option "5.25"
+                          - option "5.5"
+                          - option "5.875"
+                          - option "6"
+                          - option "6.25"
+                          - option "6.5"
+                          - option "6.875"
+                          - option "7"
+                          - option "7.25"
+                          - option "7.5"
+                          - option "7.875"
+                          - option "8"
+                          - option "8.25"
+                          - option "8.5"
+                          - option "8.875"
+                          - option "9"
+                          - option "9.5"
+                          - option "9.875"
+                          - option "10"
+                          - option "10.25"
+                          - option "10.5"
+                          - option "10.875"
+                          - option "11"
+                          - option "11.25"
+                          - option "11.5"
+                          - option "11.69"
+                          - option "11.875"
+                        - text: ▼
+                  - generic [ref=e220]:
+                    - paragraph [ref=e221]:
+                      - text: "Double or Single Sided Interiors:"
+                      - generic [ref=e222]: "*"
+                    - paragraph [ref=e223]:
+                      - generic [ref=e224]:
+                        - combobox [ref=e225]:
+                          - option "—Please choose an option—" [selected]
+                          - option "Single Sided"
+                          - option "Double Sided"
+                        - text: ▼
+                    - paragraph [ref=e226]:
+                      - text: "* Please note"
+                      - text: each sheet of paper = 2 pages, please include the blank pages in your page count.
+                  - generic [ref=e227]:
+                    - paragraph [ref=e228]:
+                      - text: "# of Colour Pgs"
+                      - generic [ref=e229]: "*"
+                    - paragraph [ref=e230]:
+                      - spinbutton [ref=e232]
+                  - generic [ref=e233]:
+                    - paragraph [ref=e234]:
+                      - text: "# of Black Pgs"
+                      - generic [ref=e235]: "*"
+                    - paragraph [ref=e236]:
+                      - spinbutton [ref=e238]
+                - paragraph [ref=e241]: Stock & Inks
+                - generic [ref=e242]:
+                  - generic [ref=e243]:
+                    - generic [ref=e244]:
+                      - paragraph [ref=e245]:
+                        - text: Cover Stock
+                        - generic [ref=e246]: "*"
+                      - paragraph [ref=e247]:
+                        - generic [ref=e248]:
+                          - combobox [ref=e249]:
+                            - option "—Please choose an option—" [selected]
+                            - option "I'm not sure, whatever you recommend"
+                            - option "8 PT"
+                            - option "10 PT"
+                            - option "12 PT"
+                            - option "14 PT"
+                          - text: ▼
+                    - generic [ref=e250]:
+                      - paragraph [ref=e251]:
+                        - text: Cover Coating
+                        - generic [ref=e252]: "*"
+                      - paragraph [ref=e253]:
+                        - generic [ref=e254]:
+                          - combobox [ref=e255]:
+                            - option "—Please choose an option—" [selected]
+                            - option "Gloss Laminate"
+                            - option "Matte Laminate"
+                            - option "Soft Touch Laminate"
+                            - option "Raised Spot Gloss UV & Matte Lamination"
+                          - text: ▼
+                    - generic [ref=e256]:
+                      - paragraph [ref=e257]:
+                        - text: Cover Inks
+                        - generic [ref=e258]: "*"
+                      - paragraph [ref=e259]:
+                        - generic [ref=e260]:
+                          - combobox [ref=e261]:
+                            - option "—Please choose an option—" [selected]
+                            - option "Full Colour Double Sided - 4/4"
+                            - option "Full Colour Single Sided - 4/0"
+                            - option "Black Only Double Sided - 1/1"
+                            - option "Black Only Single Sided - 1/0"
+                          - text: ▼
+                  - generic [ref=e262]:
+                    - generic [ref=e263]:
+                      - paragraph [ref=e264]:
+                        - text: Interior Stock
+                        - generic [ref=e265]: "*"
+                      - paragraph [ref=e266]:
+                        - generic [ref=e267]:
+                          - combobox [ref=e268]:
+                            - option "—Please choose an option—" [selected]
+                            - option "I'm not sure, whatever you recommend"
+                            - option "45 lb Cream Groundwood"
+                            - option "60 lb Cream Smooth"
+                            - option "45 lb Newsprint"
+                            - option "50 lb white offset"
+                            - option "60 lb white offset"
+                            - option "70 lb white offset"
+                            - option "80 lb white offset"
+                            - option "70 lb gloss"
+                            - option "80 lb gloss"
+                            - option "100 lb gloss"
+                            - option "70 lb silk"
+                            - option "80 lb silk"
+                            - option "100 lb silk"
+                          - text: ▼
+                    - generic [ref=e269]:
+                      - paragraph [ref=e270]:
+                        - text: Interior Imagery
+                        - generic [ref=e271]: "*"
+                      - paragraph [ref=e272]:
+                        - generic [ref=e273]:
+                          - combobox [ref=e274]:
+                            - option "—Please choose an option—" [selected]
+                            - option "Children's Book"
+                            - option "Black Text Only"
+                            - option "Colour Photos and Black Text"
+                            - option "Black and White Colouring Book"
+                            - option "High Quality Photography Book"
+                          - text: ▼
+                - paragraph [ref=e277]: Bindery & Copies
+                - generic [ref=e278]:
+                  - generic [ref=e279]:
+                    - generic [ref=e282]:
+                      - generic [ref=e284]:
+                        - paragraph:
+                          - generic [ref=e285]: 
+                      - paragraph [ref=e288]:
+                        - strong [ref=e290]: Lowest Cost
+                      - figure [ref=e292]:
+                        - paragraph [ref=e294]
+                      - generic [ref=e296]:
+                        - paragraph [ref=e297]:
+                          - strong [ref=e299]: Saddle Stitched
+                        - paragraph [ref=e300]: 4 pg spreads are stapled together and folded
+                    - generic [ref=e303]:
+                      - generic [ref=e305]:
+                        - paragraph:
+                          - generic [ref=e306]: 
+                      - paragraph [ref=e309]:
+                        - generic [ref=e310]: Classic
+                      - figure [ref=e312]:
+                        - paragraph [ref=e314]
+                      - generic [ref=e316]:
+                        - paragraph [ref=e317]:
+                          - strong [ref=e319]: Wire/Plastic Coil
+                        - paragraph [ref=e320]: 2 pg spreads are punched and tied together with wire or plastic coil
+                    - generic [ref=e323]:
+                      - generic [ref=e325]:
+                        - paragraph:
+                          - generic [ref=e326]: 
+                      - paragraph [ref=e329]:
+                        - strong [ref=e331]: Most Popular
+                      - figure [ref=e333]:
+                        - paragraph [ref=e335]
+                      - generic [ref=e337]:
+                        - paragraph [ref=e338]:
+                          - strong [ref=e340]: Softcover
+                        - paragraph [ref=e341]: 2 pg spreads are stacked and glued together, forming a spine
+                    - generic [ref=e344]:
+                      - generic [ref=e346]:
+                        - paragraph:
+                          - generic [ref=e347]: 
+                      - paragraph [ref=e350]:
+                        - strong [ref=e352]: Highest Cost
+                      - figure [ref=e354]:
+                        - paragraph [ref=e356]
+                      - generic [ref=e358]:
+                        - paragraph [ref=e359]:
+                          - strong [ref=e361]: Hardcover
+                        - paragraph [ref=e362]: 2 pg spreads are stacked and glued together, then encased into a thick board cover
+                    - generic [ref=e365]:
+                      - generic [ref=e367]:
+                        - paragraph:
+                          - generic [ref=e368]: 
+                      - paragraph [ref=e371]:
+                        - generic [ref=e372]: Gaining Popularity
+                      - figure [ref=e374]:
+                        - paragraph [ref=e376]
+                      - generic [ref=e378]:
+                        - paragraph [ref=e379]:
+                          - strong [ref=e381]: Ebook
+                        - paragraph [ref=e382]: Digitally readable files in ePub2, ePub3 and mobi
+                  - generic [ref=e383]:
+                    - generic [ref=e384]:
+                      - paragraph [ref=e385]:
+                        - text: Bindery Format
+                        - generic [ref=e386]: "*"
+                      - paragraph [ref=e387]:
+                        - generic [ref=e388]:
+                          - combobox [ref=e389]:
+                            - option "—Please choose an option—" [selected]
+                            - option "Saddle-Stitched"
+                            - option "Wire-O"
+                            - option "Plastic Coil"
+                            - option "Softcover Perfect Bound"
+                            - option "Hardcover Perfect Case Bound"
+                          - text: ▼
+                    - generic [ref=e390]:
+                      - paragraph [ref=e391]:
+                        - text: Copies
+                        - generic [ref=e392]: "*"
+                        - text: NEW50 copy minimum order
+                      - paragraph [ref=e393]:
+                        - spinbutton [ref=e395]: "50"
+                    - generic [ref=e396]:
+                      - paragraph [ref=e398]:
+                        - text: Do you require an ebook version?
+                        - generic [ref=e399]: "*"
+                        - generic [ref=e400]:
+                          - combobox [ref=e401]:
+                            - option "—Please choose an option—" [selected]
+                            - option "Yes"
+                            - option "No"
+                          - text: ▼
+                      - text: ▼
+                - paragraph [ref=e404]: Shipping Info
+                - generic [ref=e405]:
+                  - generic [ref=e406]:
+                    - paragraph [ref=e407]:
+                      - text: Receiver Name
+                      - generic [ref=e408]: "*"
+                    - paragraph [ref=e409]:
+                      - textbox [ref=e411]
+                  - generic [ref=e412]:
+                    - paragraph [ref=e413]: Company Name
+                    - paragraph [ref=e414]:
+                      - textbox [ref=e416]
+                  - generic [ref=e417]:
+                    - paragraph [ref=e418]:
+                      - text: Receiver Phone Number
+                      - generic [ref=e419]: "*"
+                    - paragraph [ref=e420]:
+                      - textbox [ref=e422]
+                  - generic [ref=e423]:
+                    - generic [ref=e424]:
+                      - paragraph [ref=e425]:
+                        - text: "Street # and Street Name"
+                        - generic [ref=e426]: "*"
+                      - paragraph [ref=e427]:
+                        - textbox [ref=e429]
+                    - generic [ref=e430]:
+                      - paragraph [ref=e431]: "Unit or Suite #"
+                      - paragraph [ref=e432]:
+                        - textbox [ref=e434]
+                  - generic [ref=e435]:
+                    - generic [ref=e436]:
+                      - paragraph [ref=e437]:
+                        - text: City
+                        - generic [ref=e438]: "*"
+                      - paragraph [ref=e439]:
+                        - textbox [ref=e441]
+                    - generic [ref=e442]:
+                      - paragraph [ref=e443]:
+                        - text: Province / State
+                        - generic [ref=e444]: "*"
+                      - paragraph [ref=e445]:
+                        - textbox [ref=e447]
+                    - generic [ref=e448]:
+                      - paragraph [ref=e449]:
+                        - text: Postal / Zip Code
+                        - generic [ref=e450]: "*"
+                      - paragraph [ref=e451]:
+                        - textbox [ref=e453]
+                    - generic [ref=e454]:
+                      - paragraph [ref=e455]:
+                        - text: Country
+                        - generic [ref=e456]: "*"
+                      - paragraph [ref=e457]:
+                        - generic [ref=e458]:
+                          - combobox [ref=e459]:
+                            - option "Canada" [selected]
+                            - option "United States"
+                          - text: ▼
+                - paragraph [ref=e462]: Artwork & Deadline
+                - generic [ref=e463]:
+                  - generic [ref=e464]:
+                    - paragraph [ref=e465]:
+                      - text: Packing Requirement
+                      - generic [ref=e466]: "*"
+                    - paragraph [ref=e467]:
+                      - generic [ref=e468]:
+                        - combobox [ref=e469]:
+                          - option "—Please choose an option—" [selected]
+                          - option "Bulk in Boxes"
+                          - option "Shrink Wrap Individually and Pack Bulk in Boxes"
+                        - text: ▼
+                  - generic [ref=e470]:
+                    - paragraph [ref=e471]:
+                      - generic [ref=e472]:
+                        - text: Do you have art files ready?
+                        - generic [ref=e473]: "*"
+                    - paragraph [ref=e474]:
+                      - generic [ref=e475]:
+                        - combobox [ref=e476]:
+                          - option "—Please choose an option—" [selected]
+                          - option "Yes"
+                          - option "No, still working on them"
+                        - text: ▼
+                  - generic [ref=e477]:
+                    - paragraph [ref=e478]:
+                      - text: Deadline to Complete
+                      - generic [ref=e479]: "*"
+                    - paragraph [ref=e480]:
+                      - generic [ref=e481]:
+                        - combobox [ref=e482]:
+                          - option "—Please choose an option—" [selected]
+                          - option "Standard Turnaround 10-24 Business Days"
+                        - text: ▼
+                - paragraph [ref=e485]: Book Title
+                - generic [ref=e487]:
+                  - paragraph [ref=e488]:
+                    - generic [ref=e489]:
+                      - text: Please provide a reference name for your project
+                      - generic [ref=e490]: "*"
+                  - paragraph [ref=e491]:
+                    - textbox [ref=e493]
+                - paragraph [ref=e496]: Discovery
+                - generic [ref=e497]:
+                  - generic [ref=e498]:
+                    - generic [ref=e499]:
+                      - paragraph [ref=e500]:
+                        - generic [ref=e501]:
+                          - text: Are you self-publishing?
+                          - generic [ref=e502]: "*"
+                      - paragraph [ref=e503]:
+                        - generic [ref=e504]:
+                          - combobox [ref=e505]:
+                            - option "—Please choose an option—" [selected]
+                            - option "Yes"
+                            - option "No"
+                          - text: ▼
+                    - generic [ref=e506]:
+                      - paragraph [ref=e507]:
+                        - generic [ref=e508]:
+                          - text: Is this a first edition?
+                          - generic [ref=e509]: "*"
+                      - paragraph [ref=e510]:
+                        - generic [ref=e511]:
+                          - combobox [ref=e512]:
+                            - option "—Please choose an option—" [selected]
+                            - option "Yes"
+                            - option "No, it's a reprint"
+                          - text: ▼
+                  - generic [ref=e514]:
+                    - paragraph [ref=e515]:
+                      - generic [ref=e516]:
+                        - text: How did you find Copywell?
+                        - generic [ref=e517]: "*"
+                    - paragraph [ref=e518]:
+                      - generic [ref=e519]:
+                        - combobox [ref=e520]:
+                          - option "—Please choose an option—" [selected]
+                          - option "Google search"
+                          - option "Publishers Association"
+                          - option "Book Manufacturers Institution"
+                          - option "Customer Referral"
+                          - option "I'm an existing customer"
+                        - text: ▼
+              - generic [ref=e522]:
+                - paragraph [ref=e523]:
+                  - button "Submit Inquiry" [ref=e524] [cursor=pointer]
+                - paragraph
+        - generic [ref=e526]:
+          - figure [ref=e531]:
+            - img "Book Printing At Copywell Meet The Team" [ref=e533]
+          - generic [ref=e536]:
+            - generic [ref=e538]:
+              - heading "Real Team Players" [level=2] [ref=e539]
+              - paragraph [ref=e540]:
+                - strong [ref=e543]: Our team of book printing experts know what it takes to make your books the right way, in every aspect.
+            - link "About Copywell" [ref=e545] [cursor=pointer]:
+              - /url: https://www.copywell.com/about-copywell/
+  - contentinfo [ref=e546]:
+    - generic [ref=e549]:
+      - complementary [ref=e551]:
+        - generic [ref=e552]: ABOUT
+        - generic [ref=e553]:
+          - generic [ref=e554]:
+            - paragraph [ref=e555]
+            - paragraph [ref=e556]
+          - paragraph [ref=e557]
+          - paragraph [ref=e558]:
+            - strong [ref=e560]: Copywell is Canada’s Fastest-Growing Book Printer servicing a wide variety of clients in the publishing and graphic arts industries.
+          - paragraph [ref=e561]:
+            - strong [ref=e563]: Experience the Copywell difference and print your book with Copywell as we celebrate over 35 years of book printing and publishing service.
+      - complementary [ref=e565]:
+        - generic [ref=e566]: CONTACT
+        - generic:
+          - link " Email Us" [ref=e571] [cursor=pointer]:
+            - /url: mailto:customerservice@copywell.com
+            - generic [ref=e572]: 
+            - text: Email Us
+          - link " 905 264 6006" [ref=e577] [cursor=pointer]:
+            - /url: tel:+19052646006
+            - generic [ref=e578]: 
+            - text: 905 264 6006
+          - link " Get A Quote" [ref=e583] [cursor=pointer]:
+            - /url: https://www.copywell.com/contact/quote-request/
+            - generic [ref=e584]: 
+            - text: Get A Quote
+          - link " Visit" [ref=e589] [cursor=pointer]:
+            - /url: http://www.google.com/maps/place/Copywell+Inc./@43.810888,-79.5510617,17z/data=!4m8!1m2!3m1!2sCopywell+Inc.!3m4!1s0x0
+            - generic [ref=e590]: 
+            - text: Visit
+          - link " Submit Payment" [ref=e595] [cursor=pointer]:
+            - /url: https://www.copywell.com/payments
+            - generic [ref=e596]: 
+            - text: Submit Payment
+      - complementary [ref=e598]:
+        - generic [ref=e599]: LOCATION & HOURS
+        - generic [ref=e600]:
+          - paragraph [ref=e601]:
+            - strong [ref=e602]:
+              - text: Monday – Friday
+              - text: (closed weekends)
+              - text: 9 a.m. to 5 p.m.
+          - paragraph [ref=e603]:
+            - strong [ref=e604]:
+              - text: 60 Creditview Road
+              - text: Woodbridge, ON L4L 9N4
+          - paragraph [ref=e605]:
+            - iframe [ref=e606]
+          - paragraph [ref=e607]:
+            - generic [ref=e608]:
+              - text: No delivery appointment required
+              - text: Order pickup at rear of building
+          - paragraph [ref=e609]
+      - generic [ref=e610]:
+        - complementary [ref=e611]:
+          - generic [ref=e612]: REVIEWS
+        - complementary [ref=e613]:
+          - generic [ref=e615]:
+            - generic [ref=e617]:
+              - img "Copywell Inc. place picture" [ref=e619]
+              - generic [ref=e620]:
+                - link "Copywell Inc." [ref=e622] [cursor=pointer]:
+                  - /url: https://maps.google.com/?cid=8447637184111250228
+                - generic [ref=e623]: "4.9"
+                - generic [ref=e624]: Based on 185 reviews
+                - generic [ref=e625]:
+                  - text: powered by
+                  - generic [ref=e626]: Google
+                - link "review us on" [ref=e628] [cursor=pointer]:
+                  - /url: https://search.google.com/local/writereview?placeid=ChIJE_fGWXcvK4gRNAtV7kIJPHU
+                  - text: review us on
+            - generic [ref=e630]:
+              - generic [ref=e632]:
+                - img "Jessica Tweedhope profile picture" [ref=e634]
+                - generic [ref=e635]:
+                  - link "Jessica Tweedhope" [ref=e636] [cursor=pointer]:
+                    - /url: https://www.google.com/maps/contrib/111448658038528765680/reviews
+                  - generic [ref=e637]: 3 months ago
+                  - generic [ref=e640]: We have had an incredible experience with Copywell for printing our textbo... read more
+              - generic [ref=e642]:
+                - img "santina cross profile picture" [ref=e644]
+                - generic [ref=e645]:
+                  - link "santina cross" [ref=e646] [cursor=pointer]:
+                    - /url: https://www.google.com/maps/contrib/110486754520800174544/reviews
+                  - generic [ref=e647]: 4 months ago
+                  - generic [ref=e650]: It was so nice to be able to speak directly to a professional, instead of ... read more
+              - generic [ref=e652]:
+                - img "Jeff K. profile picture" [ref=e654]
+                - generic [ref=e655]:
+                  - link "Jeff K." [ref=e656] [cursor=pointer]:
+                    - /url: https://www.google.com/maps/contrib/117686568911704695394/reviews
+                  - generic [ref=e657]: 5 months ago
+                  - generic [ref=e660]: I needed a small print run (trade paperback) at a reasonable price, and en... read more
+            - link "More reviews" [ref=e661] [cursor=pointer]:
+              - /url: "#"
+        - complementary [ref=e662]:
+          - generic [ref=e663]:
+            - paragraph [ref=e664]
+            - link " Review Copywell" [ref=e669] [cursor=pointer]:
+              - /url: https://www.copywell.com/reviewcopywell
+              - generic [ref=e670]: 
+              - text: Review Copywell
+            - paragraph
+            - paragraph [ref=e671]:
+              - strong [ref=e672]: Copywell is powered by
+            - paragraph [ref=e673]:
+              - link "Book printing with Copywell is powered by Sparky, Copywell's custom built CRM" [ref=e674] [cursor=pointer]:
+                - /url: http://www.wp.sparkystudio.com
+                - img "Book printing with Copywell is powered by Sparky, Copywell's custom built CRM" [ref=e675]
+  - status [ref=e680]

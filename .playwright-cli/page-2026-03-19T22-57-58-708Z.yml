@@ -1,0 +1,801 @@
+- generic [ref=e4]:
+  - banner [ref=e8]:
+    - generic [ref=e9]:
+      - generic [ref=e11]:
+        - generic [ref=e14]:
+          - strong [ref=e15]: Get over $50K in potential incentives when you start selling with Amazon.
+          - link "Learn how" [ref=e16] [cursor=pointer]:
+            - /url: https://sell.amazon.com/grow#nsi?test
+        - list [ref=e17]:
+          - listitem [ref=e18]:
+            - generic [ref=e19] [cursor=pointer]:
+              - img [ref=e20]
+              - strong [ref=e24]: Search
+            - generic [ref=e26]:
+              - generic [ref=e27]:
+                - generic [ref=e28]:
+                  - searchbox "Search sell.amazon.com" [ref=e29]
+                  - img [ref=e32] [cursor=pointer]
+                - list
+              - generic [ref=e35]:
+                - generic [ref=e36]: "Quick links:"
+                - list [ref=e37]:
+                  - listitem [ref=e38]:
+                    - link "Selling on Amazon" [ref=e39] [cursor=pointer]:
+                      - /url: /search?search=Selling%20on%20Amazon
+                  - listitem [ref=e40]:
+                    - link "Fulfillment by Amazon" [ref=e41] [cursor=pointer]:
+                      - /url: /search?search=Fulfillment%20by%20Amazon
+          - listitem [ref=e42]:
+            - generic [ref=e43] [cursor=pointer]:
+              - img [ref=e44]
+              - strong [ref=e48]: English
+            - generic [ref=e49]:
+              - img [ref=e51] [cursor=pointer]
+              - heading "Select your preferred language" [level=3] [ref=e54]
+              - list [ref=e55]:
+                - listitem [ref=e56]:
+                  - link "English - US" [ref=e57] [cursor=pointer]:
+                    - /url: "?mons_sel_locale=en_US"
+                - listitem [ref=e58]:
+                  - link "Español - US" [ref=e59] [cursor=pointer]:
+                    - /url: "?mons_sel_locale=es_US"
+                - listitem [ref=e60]:
+                  - link "中文 - CN" [ref=e61] [cursor=pointer]:
+                    - /url: "?mons_sel_locale=zh_CN"
+      - navigation [ref=e62]:
+        - generic [ref=e63]:
+          - list [ref=e64]:
+            - listitem [ref=e65]:
+              - link "Amazon logo" [ref=e66] [cursor=pointer]:
+                - /url: /?ref_=sdus_soa_home_n
+                - img "Amazon logo" [ref=e67]
+            - listitem [ref=e68]:
+              - generic [ref=e69] [cursor=pointer]:
+                - strong [ref=e70]: Start
+                - img [ref=e71]
+              - generic:
+                - generic:
+                  - generic [ref=e74]:
+                    - generic [ref=e75]:
+                      - heading "Learn how to sell" [level=3] [ref=e77]
+                      - list [ref=e79]:
+                        - listitem [ref=e80]:
+                          - link "Registering as a seller Review steps for creating a seller account" [ref=e81] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/sell/registration-guide
+                            - img
+                            - generic [ref=e82]:
+                              - strong [ref=e84]: Registering as a seller
+                              - generic [ref=e85]: Review steps for creating a seller account
+                        - listitem [ref=e86]:
+                          - link "Listing products Find out how to match or create listings" [ref=e87] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/sell#list-products
+                            - img
+                            - generic [ref=e88]:
+                              - strong [ref=e90]: Listing products
+                              - generic [ref=e91]: Find out how to match or create listings
+                        - listitem [ref=e92]:
+                          - link "Pricing products Understand how to set competitive prices" [ref=e93] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/sell#price-products
+                            - img
+                            - generic [ref=e94]:
+                              - strong [ref=e96]: Pricing products
+                              - generic [ref=e97]: Understand how to set competitive prices
+                        - listitem [ref=e98]:
+                          - link "Fulfilling customer orders Decide on a fulfillment method" [ref=e99] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/sell#fulfillment-method
+                            - img
+                            - generic [ref=e100]:
+                              - strong [ref=e102]: Fulfilling customer orders
+                              - generic [ref=e103]: Decide on a fulfillment method
+                        - listitem [ref=e104]:
+                          - link "Promoting and advertising Drive discovery with promotions and ads" [ref=e105] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/blog/seller-promotions
+                            - img
+                            - generic [ref=e106]:
+                              - strong [ref=e108]: Promoting and advertising
+                              - generic [ref=e109]: Drive discovery with promotions and ads
+                    - generic [ref=e110]:
+                      - heading "Get the New Seller Guide" [level=3] [ref=e112]
+                      - list [ref=e114]:
+                        - listitem [ref=e115]:
+                          - link "New Explore the guide Generate 6x more first-year sales" [ref=e116] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/grow
+                            - img
+                            - generic [ref=e117]:
+                              - generic [ref=e118]:
+                                - strong [ref=e121]: New
+                                - strong [ref=e122]: Explore the guide
+                              - generic [ref=e123]: Generate 6x more first-year sales
+                        - listitem [ref=e124]:
+                          - link "Brand Registry Protect and build your brand" [ref=e125] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/brand-registry
+                            - img
+                            - generic [ref=e126]:
+                              - strong [ref=e128]: Brand Registry
+                              - generic [ref=e129]: Protect and build your brand
+                        - listitem [ref=e130]:
+                          - link "A+ Content Increase sales with better listings" [ref=e131] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/tools/a-content
+                            - img
+                            - generic [ref=e132]:
+                              - strong [ref=e134]: A+ Content
+                              - generic [ref=e135]: Increase sales with better listings
+                        - listitem [ref=e136]:
+                          - link "Fulfillment by Amazon Outsource shipping, returns, and customer service" [ref=e137] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/fulfillment-by-amazon
+                            - img
+                            - generic [ref=e138]:
+                              - strong [ref=e140]: Fulfillment by Amazon
+                              - generic [ref=e141]: Outsource shipping, returns, and customer service
+                        - listitem [ref=e142]:
+                          - link "New Seller Incentives Unlock $50,000 using the guide" [ref=e143] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/grow#nsi
+                            - img
+                            - generic [ref=e144]:
+                              - strong [ref=e146]: New Seller Incentives
+                              - generic [ref=e147]: Unlock $50,000 using the guide
+                    - generic [ref=e148]:
+                      - generic:
+                        - heading [level=3]
+                      - link "Watch overview Introducing the New Seller Guide Sellers who use the New Seller Guide during their first 90 days generate approximately 6x more first-year sales on average." [ref=e150] [cursor=pointer]:
+                        - /url: https://sell.amazon.com/grow?lang=&v=FX8M9XK8oH8
+                        - generic [ref=e151]:
+                          - img [ref=e152]
+                          - generic [ref=e153]:
+                            - strong [ref=e156]: Watch overview
+                            - heading "Introducing the New Seller Guide" [level=3] [ref=e157]
+                            - generic [ref=e158]: Sellers who use the New Seller Guide during their first 90 days generate approximately 6x more first-year sales on average.
+                  - generic [ref=e160]:
+                    - link "Not sure where to start? Take our business quiz" [ref=e161] [cursor=pointer]:
+                      - /url: https://sell.amazon.com/quiz?q=1
+                      - img [ref=e162]
+                      - strong [ref=e167]: Not sure where to start? Take our business quiz
+                    - link "Review our FAQ" [ref=e168] [cursor=pointer]:
+                      - /url: https://sell.amazon.com/learn/faq
+                      - img [ref=e169]
+                      - strong [ref=e174]: Review our FAQ
+            - listitem [ref=e175]:
+              - generic [ref=e176] [cursor=pointer]:
+                - strong [ref=e177]: Grow
+                - img [ref=e178]
+              - generic:
+                - generic:
+                  - generic [ref=e181]:
+                    - generic [ref=e182]:
+                      - heading "Optimize your operations" [level=3] [ref=e184]
+                      - list [ref=e186]:
+                        - listitem [ref=e187]:
+                          - link "Outsource your supply chain Get help with shipping, distribution, storage, and fulfillment" [ref=e188] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/programs/supply-chain
+                            - img
+                            - generic [ref=e189]:
+                              - strong [ref=e191]: Outsource your supply chain
+                              - generic [ref=e192]: Get help with shipping, distribution, storage, and fulfillment
+                        - listitem [ref=e193]:
+                          - link "Fulfill orders from your own warehouse Get faster, cheaper, and more accurate deliveries" [ref=e194] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/programs/fulfilled-by-merchant
+                            - img
+                            - generic [ref=e195]:
+                              - strong [ref=e197]: Fulfill orders from your own warehouse
+                              - generic [ref=e198]: Get faster, cheaper, and more accurate deliveries
+                        - listitem [ref=e199]:
+                          - link "Launch your brand Build customer loyalty with brand tools" [ref=e200] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/brand-registry
+                            - img
+                            - generic [ref=e201]:
+                              - strong [ref=e203]: Launch your brand
+                              - generic [ref=e204]: Build customer loyalty with brand tools
+                    - generic [ref=e205]:
+                      - heading "Reach more customers" [level=3] [ref=e207]
+                      - list [ref=e209]:
+                        - listitem [ref=e210]:
+                          - link "Advertise with Amazon Advertise in and beyond the Amazon store" [ref=e211] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/advertising
+                            - img
+                            - generic [ref=e212]:
+                              - strong [ref=e214]: Advertise with Amazon
+                              - generic [ref=e215]: Advertise in and beyond the Amazon store
+                        - listitem [ref=e216]:
+                          - link "Sell B2B Connect with business customers" [ref=e217] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/programs/amazon-business
+                            - img
+                            - generic [ref=e218]:
+                              - strong [ref=e220]: Sell B2B
+                              - generic [ref=e221]: Connect with business customers
+                        - listitem [ref=e222]:
+                          - link "Sell globally Sell to Amazon customers worldwide" [ref=e223] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/global-selling
+                            - img
+                            - generic [ref=e224]:
+                              - strong [ref=e226]: Sell globally
+                              - generic [ref=e227]: Sell to Amazon customers worldwide
+                    - generic [ref=e228]:
+                      - generic:
+                        - heading [level=3]
+                      - link "Outsource your supply chain Get end-to-end supply chain management for multiple sales channels." [ref=e230] [cursor=pointer]:
+                        - /url: https://sell.amazon.com/programs/supply-chain
+                        - generic [ref=e231]:
+                          - img [ref=e232]
+                          - generic [ref=e233]:
+                            - heading "Outsource your supply chain" [level=3] [ref=e234]
+                            - generic [ref=e235]: Get end-to-end supply chain management for multiple sales channels.
+                  - generic [ref=e237]:
+                    - link "Not sure where to start? Take our business quiz" [ref=e238] [cursor=pointer]:
+                      - /url: https://sell.amazon.com/quiz?q=1
+                      - img [ref=e239]
+                      - strong [ref=e244]: Not sure where to start? Take our business quiz
+                    - link "Review our FAQ" [ref=e245] [cursor=pointer]:
+                      - /url: https://sell.amazon.com/learn/faq
+                      - img [ref=e246]
+                      - strong [ref=e251]: Review our FAQ
+            - listitem [ref=e252]:
+              - generic [ref=e253] [cursor=pointer]:
+                - strong [ref=e254]: Services
+                - img [ref=e255]
+              - generic:
+                - generic:
+                  - generic [ref=e258]:
+                    - generic [ref=e259]:
+                      - heading "Tools" [level=3] [ref=e261]
+                      - list [ref=e263]:
+                        - listitem [ref=e264]:
+                          - link "Find apps and service providers Find software and service providers" [ref=e265] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/tools#apps-services
+                            - img
+                            - generic [ref=e266]:
+                              - strong [ref=e268]: Find apps and service providers
+                              - generic [ref=e269]: Find software and service providers
+                        - listitem [ref=e270]:
+                          - link "Build your brand Try Amazon tools to grow brand loyalty" [ref=e271] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/tools#brands
+                            - img
+                            - generic [ref=e272]:
+                              - strong [ref=e274]: Build your brand
+                              - generic [ref=e275]: Try Amazon tools to grow brand loyalty
+                        - listitem [ref=e276]:
+                          - link "Get feedback and insights Review customer traffic, sales, and ratings" [ref=e277] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/tools#feedback
+                            - img
+                            - generic [ref=e278]:
+                              - strong [ref=e280]: Get feedback and insights
+                              - generic [ref=e281]: Review customer traffic, sales, and ratings
+                        - listitem [ref=e282]:
+                          - link "View all tools" [ref=e283] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/tools
+                            - strong [ref=e286]: View all tools
+                    - generic [ref=e287]:
+                      - heading "Programs" [level=3] [ref=e289]
+                      - list [ref=e291]:
+                        - listitem [ref=e292]:
+                          - link "Simplify your supply chain Get help with shipping, storage, and fulfillment" [ref=e293] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/programs#supply-chain
+                            - img
+                            - generic [ref=e294]:
+                              - strong [ref=e296]: Simplify your supply chain
+                              - generic [ref=e297]: Get help with shipping, storage, and fulfillment
+                        - listitem [ref=e298]:
+                          - link "Engage with customers Advertise, promote, and connect with customers" [ref=e299] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/programs#engage
+                            - img
+                            - generic [ref=e300]:
+                              - strong [ref=e302]: Engage with customers
+                              - generic [ref=e303]: Advertise, promote, and connect with customers
+                        - listitem [ref=e304]:
+                          - link "Sell specialty products Offer handmade, pre-owned, or customized items" [ref=e305] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/programs#specialty-products
+                            - img
+                            - generic [ref=e306]:
+                              - strong [ref=e308]: Sell specialty products
+                              - generic [ref=e309]: Offer handmade, pre-owned, or customized items
+                        - listitem [ref=e310]:
+                          - link "View all programs" [ref=e311] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/programs
+                            - strong [ref=e314]: View all programs
+                    - generic [ref=e315]:
+                      - generic:
+                        - heading [level=3]
+                      - link "Amazon Brand Registry Enroll your brand with Amazon to access a suite of brand-building tools and protection benefits." [ref=e317] [cursor=pointer]:
+                        - /url: https://sell.amazon.com/brand-registry
+                        - generic [ref=e318]:
+                          - img [ref=e319]
+                          - generic [ref=e320]:
+                            - heading "Amazon Brand Registry" [level=3] [ref=e321]
+                            - generic [ref=e322]: Enroll your brand with Amazon to access a suite of brand-building tools and protection benefits.
+                  - generic [ref=e324]:
+                    - link "Not sure where to start? Take our business quiz" [ref=e325] [cursor=pointer]:
+                      - /url: https://sell.amazon.com/quiz?q=1
+                      - img [ref=e326]
+                      - strong [ref=e331]: Not sure where to start? Take our business quiz
+                    - link "Review our FAQ" [ref=e332] [cursor=pointer]:
+                      - /url: https://sell.amazon.com/learn/faq
+                      - img [ref=e333]
+                      - strong [ref=e338]: Review our FAQ
+            - listitem [ref=e339]:
+              - generic [ref=e340] [cursor=pointer]:
+                - strong [ref=e341]: Resources
+                - img [ref=e342]
+              - generic:
+                - generic:
+                  - generic [ref=e345]:
+                    - generic [ref=e346]:
+                      - heading "Learning" [level=3] [ref=e348]
+                      - list [ref=e350]:
+                        - listitem [ref=e351]:
+                          - link "Seller University Learn how to sell with Amazon" [ref=e352] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/learn/seller-university
+                            - img
+                            - generic [ref=e353]:
+                              - strong [ref=e355]: Seller University
+                              - generic [ref=e356]: Learn how to sell with Amazon
+                        - listitem [ref=e357]:
+                          - link "Blog Get ecommerce tips and info" [ref=e358] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/blog
+                            - img
+                            - generic [ref=e359]:
+                              - strong [ref=e361]: Blog
+                              - generic [ref=e362]: Get ecommerce tips and info
+                        - listitem [ref=e363]:
+                          - link "Case studies Read seller success stories" [ref=e364] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/case-studies
+                            - img
+                            - generic [ref=e365]:
+                              - strong [ref=e367]: Case studies
+                              - generic [ref=e368]: Read seller success stories
+                        - listitem [ref=e369]:
+                          - link "Announcements Stay up date on events and services" [ref=e370] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/blog/announcements
+                            - img
+                            - generic [ref=e371]:
+                              - strong [ref=e373]: Announcements
+                              - generic [ref=e374]: Stay up date on events and services
+                        - listitem [ref=e375]:
+                          - link "View all resources" [ref=e376] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/learn
+                            - strong [ref=e379]: View all resources
+                    - generic [ref=e380]:
+                      - heading "Guides" [level=3] [ref=e382]
+                      - generic [ref=e383]:
+                        - list [ref=e384]:
+                          - listitem [ref=e385]:
+                            - link "How to sell online Get an overview for running an ecommerce business" [ref=e386] [cursor=pointer]:
+                              - /url: https://sell.amazon.com/sell-online
+                              - img
+                              - generic [ref=e387]:
+                                - strong [ref=e389]: How to sell online
+                                - generic [ref=e390]: Get an overview for running an ecommerce business
+                          - listitem [ref=e391]:
+                            - link "What is ecommerce? Understand how to launch an online sales channel" [ref=e392] [cursor=pointer]:
+                              - /url: https://sell.amazon.com/learn/what-is-ecommerce
+                              - img
+                              - generic [ref=e393]:
+                                - strong [ref=e395]: What is ecommerce?
+                                - generic [ref=e396]: Understand how to launch an online sales channel
+                          - listitem [ref=e397]:
+                            - link "Inventory management best practices Discover how to manage and track your inventory" [ref=e398] [cursor=pointer]:
+                              - /url: https://sell.amazon.com/learn/inventory-management
+                              - img
+                              - generic [ref=e399]:
+                                - strong [ref=e401]: Inventory management best practices
+                                - generic [ref=e402]: Discover how to manage and track your inventory
+                        - list [ref=e403]:
+                          - listitem [ref=e404]:
+                            - link "What is dropshipping? Find out how to outsource handling and delivery" [ref=e405] [cursor=pointer]:
+                              - /url: https://sell.amazon.com/learn/what-is-dropshipping
+                              - img
+                              - generic [ref=e406]:
+                                - strong [ref=e408]: What is dropshipping?
+                                - generic [ref=e409]: Find out how to outsource handling and delivery
+                          - listitem [ref=e410]:
+                            - link "How to sell books Learn how to sell books online" [ref=e411] [cursor=pointer]:
+                              - /url: https://sell.amazon.com/learn/how-to-sell-books
+                              - img
+                              - generic [ref=e412]:
+                                - strong [ref=e414]: How to sell books
+                                - generic [ref=e415]: Learn how to sell books online
+                          - listitem [ref=e416]:
+                            - link "How to build an online store Get tips for setting up an ecommerce storefront" [ref=e417] [cursor=pointer]:
+                              - /url: https://sell.amazon.com/build-an-online-store
+                              - img [ref=e418]
+                              - generic [ref=e419]:
+                                - strong [ref=e421]: How to build an online store
+                                - generic [ref=e422]: Get tips for setting up an ecommerce storefront
+                    - generic [ref=e423]:
+                      - generic:
+                        - heading [level=3]
+                      - link "Take the quiz Recommendations for your business Answer three questions and we’ll suggest the right resources for your business." [ref=e425] [cursor=pointer]:
+                        - /url: https://sell.amazon.com/quiz?q=1
+                        - generic [ref=e426]:
+                          - img [ref=e427]
+                          - generic [ref=e428]:
+                            - strong [ref=e431]: Take the quiz
+                            - heading "Recommendations for your business" [level=3] [ref=e432]
+                            - generic [ref=e433]: Answer three questions and we’ll suggest the right resources for your business.
+                  - generic [ref=e435]:
+                    - link "Not sure where to start? Take our business quiz" [ref=e436] [cursor=pointer]:
+                      - /url: https://sell.amazon.com/quiz?q=1
+                      - img [ref=e437]
+                      - strong [ref=e442]: Not sure where to start? Take our business quiz
+                    - link "Review our FAQ" [ref=e443] [cursor=pointer]:
+                      - /url: https://sell.amazon.com/learn/faq
+                      - img [ref=e444]
+                      - strong [ref=e449]: Review our FAQ
+            - listitem [ref=e450]:
+              - generic [ref=e451] [cursor=pointer]:
+                - strong [ref=e452]: Pricing
+                - img [ref=e453]
+              - generic:
+                - generic:
+                  - generic [ref=e456]:
+                    - generic [ref=e457]:
+                      - heading "Review fees and costs" [level=3] [ref=e459]
+                      - list [ref=e461]:
+                        - listitem [ref=e462]:
+                          - link "Standard selling fees Review selling plan and referral fees" [ref=e463] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/pricing
+                            - img
+                            - generic [ref=e464]:
+                              - strong [ref=e466]: Standard selling fees
+                              - generic [ref=e467]: Review selling plan and referral fees
+                        - listitem [ref=e468]:
+                          - link "Costs for optional services Understand costs for optional Amazon services" [ref=e469] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/pricing/optional-costs
+                            - img [ref=e470]
+                            - generic [ref=e471]:
+                              - strong [ref=e473]: Costs for optional services
+                              - generic [ref=e474]: Understand costs for optional Amazon services
+                        - listitem [ref=e475]:
+                          - link "Costs for Fulfillment by Amazon (FBA) Get a breakdown of costs for this popular program" [ref=e476] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/fulfillment-by-amazon#fba-costs
+                            - img
+                            - generic [ref=e477]:
+                              - strong [ref=e479]: Costs for Fulfillment by Amazon (FBA)
+                              - generic [ref=e480]: Get a breakdown of costs for this popular program
+                    - generic [ref=e481]:
+                      - heading "Estimate fees and costs" [level=3] [ref=e483]
+                      - list [ref=e485]:
+                        - listitem [ref=e486]:
+                          - link "Get an estimate for a product Preview selling fees, fulfillment costs, and revenue" [ref=e487] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/pricing/estimate#products
+                            - img
+                            - generic [ref=e488]:
+                              - strong [ref=e490]: Get an estimate for a product
+                              - generic [ref=e491]: Preview selling fees, fulfillment costs, and revenue
+                        - listitem [ref=e492]:
+                          - link "Compare estimates by fulfillment method Compare FBA with other fulfillment methods" [ref=e493] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/pricing/estimate#fulfillment
+                            - img
+                            - generic [ref=e494]:
+                              - strong [ref=e496]: Compare estimates by fulfillment method
+                              - generic [ref=e497]: Compare FBA with other fulfillment methods
+                        - listitem [ref=e498]:
+                          - link "Get an estimate for your FBA inventory Preview selling fees and costs for your FBA products" [ref=e499] [cursor=pointer]:
+                            - /url: https://sell.amazon.com/pricing/estimate#fba
+                            - img
+                            - generic [ref=e500]:
+                              - strong [ref=e502]: Get an estimate for your FBA inventory
+                              - generic [ref=e503]: Preview selling fees and costs for your FBA products
+                    - generic [ref=e504]:
+                      - generic:
+                        - heading [level=3]
+                      - link "Revenue Calculator Calculate fees and costs for a product, comparing fulfillment methods." [ref=e506] [cursor=pointer]:
+                        - /url: https://sell.amazon.com/pricing/estimate#fulfillment
+                        - generic [ref=e507]:
+                          - img [ref=e508]
+                          - generic [ref=e509]:
+                            - heading "Revenue Calculator" [level=3] [ref=e510]
+                            - generic [ref=e511]: Calculate fees and costs for a product, comparing fulfillment methods.
+                  - generic [ref=e513]:
+                    - link "Not sure where to start? Take our business quiz" [ref=e514] [cursor=pointer]:
+                      - /url: https://sell.amazon.com/quiz?q=1
+                      - img [ref=e515]
+                      - strong [ref=e520]: Not sure where to start? Take our business quiz
+                    - link "Review our FAQ" [ref=e521] [cursor=pointer]:
+                      - /url: https://sell.amazon.com/learn/faq
+                      - img [ref=e522]
+                      - strong [ref=e527]: Review our FAQ
+          - list [ref=e528]:
+            - listitem [ref=e529]:
+              - link "Log in" [ref=e530] [cursor=pointer]:
+                - /url: https://sellercentral.amazon.com/signin?ref_=sdus_soa_gn_sc-login_pn&initialSessionID=146-7105735-3703103&ld=SDUSSOADirect_SDLI_N_MM&pageName=US%3ASD%3ASOA-custom
+                - img [ref=e531]
+                - strong [ref=e534]: Log in
+            - listitem [ref=e535]:
+              - link "Sign up" [ref=e536] [cursor=pointer]:
+                - /url: https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=ATVPDKIKX0DER&passthrough%2FsuperSource=OAR&ref_=sdus_soa_sell_rp_n_mm&passthrough%2FinitialSessionID=146-7105735-3703103&passthrough%2Fld=SDUSSOADirect_SDRP_N_MM&passthrough%2FpageName=US%3ASD%3ASOA-custom
+                - strong [ref=e537]: Sign up
+  - generic [ref=e540]:
+    - generic [ref=e545]:
+      - generic [ref=e547]: Amazon Custom
+      - heading "Meet customers’ unique needs with customizable products" [level=1] [ref=e549]
+      - heading "Amazon Custom lets you offer customers exactly what they want. Customize, personalize, or configure your products to customers’ specifications on demand." [level=3] [ref=e551]
+      - generic [ref=e553]:
+        - generic [ref=e554]:
+          - paragraph [ref=e555]: New to Amazon?
+          - link "Sign up*" [ref=e556] [cursor=pointer]:
+            - /url: https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=ATVPDKIKX0DER&passthrough%2FsuperSource=OAR&ref_=sdus_prog_custom_rp_h&passthrough%2FinitialSessionID=146-7105735-3703103&passthrough%2Fld=SDUSSOADirect&passthrough%2FpageName=US%3ASD%3ASOA-custom
+          - paragraph [ref=e557]
+        - generic [ref=e558]:
+          - paragraph [ref=e559]: Already selling with Amazon?
+          - link "Register for Amazon Custom" [ref=e560] [cursor=pointer]:
+            - /url: https://sellercentral.amazon.com/customization/manageCustomRegistration?ref=sdus_soa_custom_register_h&initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+          - paragraph [ref=e561]
+    - generic [ref=e568]:
+      - heading "Why Amazon Custom?" [level=2] [ref=e570]
+      - generic [ref=e572]: Amazon Custom lets customers tailor your products from a list of options or with their own text, images, or logos. Once registered, you can access free Custom features on your listings that let you decide which customizations to offer. Engrave, embroider, bundle, and more to create unique products customers will love.
+    - generic [ref=e575]:
+      - generic [ref=e576]:
+        - img "A person with a diamond representing account management" [ref=e579]
+        - generic [ref=e580]:
+          - heading "Stand out from the crowd" [level=3] [ref=e582]
+          - generic [ref=e584]:
+            - text: Each seller creates a unique listing for their customizable product. Products appear in applicable Amazon departments and the
+            - link "Amazon Custom store" [ref=e585] [cursor=pointer]:
+              - /url: https://www.amazon.com/Amazon-Custom/b?ie=UTF8&node=11032013011&initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+            - text: ", where shoppers go to discover customizable offerings."
+      - generic [ref=e586]:
+        - img "A computer monitor representing Amazon Stores" [ref=e589]
+        - generic [ref=e590]:
+          - heading "Tailor the shopping experience" [level=3] [ref=e592]
+          - generic [ref=e594]: Offer one or more customization types on a single product, then further tailor your offering with font choices, color selections, and other options.
+      - generic [ref=e595]:
+        - img "A round stopwatch measuring elapsed time" [ref=e598]
+        - generic [ref=e599]:
+          - heading "Set your own timelines" [level=3] [ref=e601]
+          - generic [ref=e603]: Customers understand customization takes time. Strengthen your performance metrics by clearly stating your production and delivery times.
+    - generic [ref=e605]:
+      - generic [ref=e606]:
+        - img "A hand holding a floating dollar symbol" [ref=e609]
+        - generic [ref=e610]:
+          - heading "Turn your passion into profit" [level=3] [ref=e612]
+          - generic [ref=e614]: Grow your sales while helping customers commemorate important moments or meet specific needs. Set your own prices, and get paid doing what you love.
+      - generic [ref=e615]:
+        - img "People with an arrow graph pointing up" [ref=e618]
+        - generic [ref=e619]:
+          - heading "Scale your customer reach" [level=3] [ref=e621]
+          - generic [ref=e623]: In addition to customizing products for individual customers, you can also help businesses create branded products or company swag using their logos.
+    - generic [ref=e631]:
+      - heading "Ready to get started?" [level=3] [ref=e635]
+      - generic [ref=e636]:
+        - heading "Step 1" [level=3] [ref=e638]
+        - generic [ref=e639]:
+          - heading "Register for Amazon Custom" [level=3] [ref=e641]
+          - generic [ref=e643]:
+            - link "Sign up" [ref=e644] [cursor=pointer]:
+              - /url: https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=ATVPDKIKX0DER&passthrough%2FsuperSource=OAR&ref_=sdus_prog_custom_rp_i&passthrough%2FinitialSessionID=146-7105735-3703103&passthrough%2Fld=SDUSSOADirect&passthrough%2FpageName=US%3ASD%3ASOA-custom
+            - text: as a Professional seller to unlock the registration option for Amazon Custom, then
+            - link "log in" [ref=e645] [cursor=pointer]:
+              - /url: https://sellercentral.amazon.com/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fsellercentral.amazon.com%2Fhome&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=sc_na_amazon_v2&openid.mode=checkid_setup&language=en_US&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&pageId=sc_na_amazon_v2&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&ssoResponse=eyJ6aXAiOiJERUYiLCJlbmMiOiJBMjU2R0NNIiwiYWxnIjoiQTI1NktXIn0.9fMgp5tFzG1UtiEKQo9oe7jBGYxDALnj-zoqLlXWz6uAShbb6teE9A.Sru5-HL1syM6Popx.lnUUZnr5jfKOAkVaj5IZ5tKz68dlht0DAiupX-oyHofpaXJ_RD8INnm9hktML3sTNZ6x1s62vtbqgYGGhR8X-RepNYB_-SxxCmmmCskaFcv0XQ5VmAZBbqc4xmbCjk9r6lhv-JMdwuxKRR4J1vdsYTaasRUoFzF2lhNGNqCOKWtqsWzzMZVu9JNyQnLoYQmBfRe18gXqqhKUUU3suXjhuDrBHV9N2ks76VYUerSVfoCcaeciLLtK_FlY62aftw.4P2T9APsfiTBFh9oN8V-UQ&ldStackingCodes=NSGoogle%3ESEUSHNDHYD%7C1486540050%7C64546603088%7Ckwd-353766050127%7C294309872780%7Cc%3EELUSHND-www.amazon.com%3ENSGoogle%3EELUSHND-www.amazon.com&initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+            - text: to your Seller Central account.
+            - link "Register" [ref=e646] [cursor=pointer]:
+              - /url: https://sellercentral.amazon.com/customization/manageCustomRegistration?ref=sdus_soa_custom_register_i&initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+            - text: to request access to the Custom feature set. Approvals are typically emailed within an hour of registration.
+      - generic [ref=e647]:
+        - heading "Step 2" [level=3] [ref=e649]
+        - generic [ref=e650]:
+          - heading "Configure your customizations" [level=3] [ref=e652]
+          - generic [ref=e654]:
+            - text: Once your registration is approved, you'll gain access to customization listing tools.
+            - text: Use
+            - link "Add Products" [ref=e655] [cursor=pointer]:
+              - /url: https://sellercentral.amazon.com/product-search?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+            - text: to create a new listing, or to add customizations to any active listing where you’re the only seller. You can also edit customizations in bulk once you’ve created a
+            - link "base ASIN" [ref=e656] [cursor=pointer]:
+              - /url: "#faq-4"
+            - text: .
+            - text: For each product, you can use all customization types, customize up to five surfaces with 15 customizations per surface, and include up to 100 options.
+      - generic [ref=e657]:
+        - heading "Step 3" [level=3] [ref=e659]
+        - generic [ref=e660]:
+          - heading "Fine tune your listings" [level=3] [ref=e662]
+          - generic [ref=e664]:
+            - text: Custom listings must be compliant with standard
+            - link "Amazon product listing guidelines" [ref=e665] [cursor=pointer]:
+              - /url: https://sellercentral.amazon.com/help/hub/reference/external/G200316110?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+            - text: ", as well as the"
+            - link "program terms" [ref=e666] [cursor=pointer]:
+              - /url: https://sellercentral.amazon.com/help/hub/reference/external/201823150?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+            - text: .
+            - text: Make sure your products are sold in new condition, and be clear about when you expect products to ship once a customer submits an order.
+            - text: Help shoppers find and decide to purchase your products by including
+            - link "relevant keywords" [ref=e667] [cursor=pointer]:
+              - /url: https://sell.amazon.com/blog/amazon-keyword-research
+            - text: like “customizable” or “personalized.” Also include images that accurately show what products look like after customization.
+      - generic [ref=e668]:
+        - heading "Step 4" [level=3] [ref=e670]
+        - generic [ref=e671]:
+          - heading "Fulfill customized orders" [level=3] [ref=e673]
+          - generic [ref=e675]:
+            - text: Once an order is placed, you can access the customization details in
+            - link "Manage Orders" [ref=e676] [cursor=pointer]:
+              - /url: https://sellercentral.amazon.com/orders-v3?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+            - text: or
+            - link "Order Reports" [ref=e677] [cursor=pointer]:
+              - /url: https://sellercentral.amazon.com/order-reports-and-feeds/reports?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+            - text: .
+            - text: Customize the product according to the customer’s requirements, then ship the finished product.
+            - text: Customized products must be fulfilled by you using
+            - link "Fulfilled by Merchant" [ref=e678] [cursor=pointer]:
+              - /url: https://sell.amazon.com/programs/fulfilled-by-merchant
+            - text: tools and services.
+          - link "Register for Amazon Custom" [ref=e681] [cursor=pointer]:
+            - /url: https://sellercentral.amazon.com/customization/manageCustomRegistration?ref=sdus_soa_custom_register_h&initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+    - heading "Frequently Asked Questions" [level=3] [ref=e691]
+    - generic [ref=e697] [cursor=pointer]: What types of customizations are possible with Amazon Custom?
+    - generic [ref=e704] [cursor=pointer]: Can I join Amazon Custom without being a Professional seller?
+    - generic [ref=e711] [cursor=pointer]: Can I use Fulfillment by Amazon (FBA) to fulfill my custom orders?
+    - generic [ref=e718] [cursor=pointer]: How can I update my custom listings in bulk?
+    - generic [ref=e725] [cursor=pointer]: Can I list custom products in any category?
+    - generic [ref=e732] [cursor=pointer]: What does Amazon Custom cost?
+    - generic [ref=e739] [cursor=pointer]: What is the return policy for customized products?
+    - generic [ref=e746] [cursor=pointer]: Where can I learn more about the Amazon Custom experience?
+    - generic [ref=e751]:
+      - heading "Sell customized products" [level=2] [ref=e753]
+      - heading "Delight customers by customizing, personalizing, or configuring your products to fit their unique needs." [level=3] [ref=e755]
+      - generic [ref=e757]:
+        - generic [ref=e758]:
+          - paragraph [ref=e759]: New to Amazon?
+          - link "Sign up*" [ref=e760] [cursor=pointer]:
+            - /url: https://sellercentral.amazon.com/gp/on-board/workflow/Registration/login.html?passthrough%2Faccount=fba_soa&passthrough%2FmarketplaceID=ATVPDKIKX0DER&passthrough%2FsuperSource=OAR&ref_=sdus_prog_custom_rp_pf&passthrough%2FinitialSessionID=146-7105735-3703103&passthrough%2Fld=SDUSSOADirect&passthrough%2FpageName=US%3ASD%3ASOA-custom
+          - paragraph [ref=e761]
+        - generic [ref=e762]:
+          - paragraph [ref=e763]: Already selling with Amazon?
+          - link "Register for Amazon Custom" [ref=e764] [cursor=pointer]:
+            - /url: https://sellercentral.amazon.com/customization/manageCustomRegistration?ref=sdus_soa_custom_register_h&initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+          - paragraph [ref=e765]
+    - generic [ref=e770]:
+      - text: "*A Professional selling account is $39.99/month + selling fees."
+      - link "Learn more" [ref=e771] [cursor=pointer]:
+        - /url: https://sell.amazon.com/pricing#selling-plans
+    - generic [ref=e773]:
+      - link "Home" [ref=e775] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e777]: Home
+      - link "Programs" [ref=e781] [cursor=pointer]:
+        - /url: /programs
+        - generic [ref=e783]: Programs
+      - generic [ref=e787]: Amazon Custom
+  - generic [ref=e790]:
+    - navigation [ref=e793]:
+      - generic [ref=e794]:
+        - article
+        - article [ref=e795]:
+          - button "English" [ref=e796] [cursor=pointer]
+          - button "United States" [ref=e797] [cursor=pointer]
+          - button "Feedback" [ref=e798] [cursor=pointer]
+      - list [ref=e800]:
+        - listitem [ref=e801]:
+          - generic [ref=e802]: Sell with Amazon
+          - list [ref=e803]:
+            - listitem [ref=e804]:
+              - link "Sell online" [ref=e805] [cursor=pointer]:
+                - /url: https://sell.amazon.com/sell-online
+            - listitem [ref=e806]:
+              - link "How to sell on Amazon" [ref=e807] [cursor=pointer]:
+                - /url: https://sell.amazon.com/sell
+            - listitem [ref=e808]:
+              - link "How much does it cost?" [ref=e809] [cursor=pointer]:
+                - /url: https://sell.amazon.com/pricing
+            - listitem [ref=e810]:
+              - link "Inventory management" [ref=e811] [cursor=pointer]:
+                - /url: https://sell.amazon.com/learn/inventory-management
+            - listitem [ref=e812]:
+              - link "What is dropshipping?" [ref=e813] [cursor=pointer]:
+                - /url: https://sell.amazon.com/learn/what-is-dropshipping
+            - listitem [ref=e814]:
+              - link "Sell books online" [ref=e815] [cursor=pointer]:
+                - /url: https://sell.amazon.com/learn/how-to-sell-books
+        - listitem [ref=e816]:
+          - generic [ref=e817]: Selling programs
+          - list [ref=e818]:
+            - listitem [ref=e819]:
+              - link "Fulfillment by Amazon" [ref=e820] [cursor=pointer]:
+                - /url: https://sell.amazon.com/fulfillment-by-amazon
+            - listitem [ref=e821]:
+              - link "Amazon Ads" [ref=e822] [cursor=pointer]:
+                - /url: https://sell.amazon.com/advertising
+            - listitem [ref=e823]:
+              - link "Global Selling" [ref=e824] [cursor=pointer]:
+                - /url: https://sell.amazon.com/global-selling
+            - listitem [ref=e825]:
+              - link "Amazon Business" [ref=e826] [cursor=pointer]:
+                - /url: https://sell.amazon.com/programs/amazon-business
+            - listitem [ref=e827]:
+              - link "Strategic Account Services" [ref=e828] [cursor=pointer]:
+                - /url: https://sell.amazon.com/programs/paid-services
+            - listitem [ref=e829]:
+              - link "More programs" [ref=e830] [cursor=pointer]:
+                - /url: https://sell.amazon.com/programs
+        - listitem [ref=e831]:
+          - generic [ref=e832]: Amazon for brands
+          - list [ref=e833]:
+            - listitem [ref=e834]:
+              - link "Online store builder" [ref=e835] [cursor=pointer]:
+                - /url: https://sell.amazon.com/build-an-online-store
+            - listitem [ref=e836]:
+              - link "Amazon Brand Registry" [ref=e837] [cursor=pointer]:
+                - /url: https://sell.amazon.com/brand-registry
+            - listitem [ref=e838]:
+              - link "Amazon Transparency" [ref=e839] [cursor=pointer]:
+                - /url: https://sell.amazon.com/brand-registry/transparency
+            - listitem [ref=e840]:
+              - link "Customer Reviews" [ref=e841] [cursor=pointer]:
+                - /url: https://sell.amazon.com/tools/customer-reviews
+            - listitem [ref=e842]:
+              - link "Amazon Brand Analytics" [ref=e843] [cursor=pointer]:
+                - /url: https://sell.amazon.com/tools/amazon-brand-analytics
+            - listitem [ref=e844]:
+              - link "A+ Content" [ref=e845] [cursor=pointer]:
+                - /url: https://sell.amazon.com/tools/a-content
+        - listitem [ref=e846]:
+          - generic [ref=e847]: Resources
+          - list [ref=e848]:
+            - listitem [ref=e849]:
+              - link "Selling Partner Blog" [ref=e850] [cursor=pointer]:
+                - /url: https://sell.amazon.com/blog
+            - listitem [ref=e851]:
+              - link "Seller University" [ref=e852] [cursor=pointer]:
+                - /url: https://sell.amazon.com/learn/seller-university
+            - listitem [ref=e853]:
+              - link "Seller Central Help" [ref=e854] [cursor=pointer]:
+                - /url: https://sellercentral.amazon.com/help/hub/reference/external/?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+            - listitem [ref=e855]:
+              - link "Accelerate Seller Event" [ref=e856] [cursor=pointer]:
+                - /url: https://sell.amazon.com/events
+            - listitem [ref=e857]:
+              - link "Seller FAQs" [ref=e858] [cursor=pointer]:
+                - /url: https://sell.amazon.com/learn/faq
+            - listitem [ref=e859]:
+              - link "More ways to make money" [ref=e860] [cursor=pointer]:
+                - /url: https://www.amazon.com/make-money-with-amazon/b?ie=UTF8&node=13605942011&initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+        - listitem [ref=e861]:
+          - generic [ref=e862]: Tools
+          - list [ref=e863]:
+            - listitem [ref=e864]:
+              - link "Login to your selling account" [ref=e865] [cursor=pointer]:
+                - /url: https://sellercentral.amazon.com/gp/homepage.html?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+            - listitem [ref=e866]:
+              - link "Seller Central" [ref=e867] [cursor=pointer]:
+                - /url: https://sell.amazon.com/tools/seller-central
+            - listitem [ref=e868]:
+              - link "Amazon Seller App" [ref=e869] [cursor=pointer]:
+                - /url: https://sell.amazon.com/tools/amazon-seller-app
+            - listitem [ref=e870]:
+              - link "Selling Partner Appstore" [ref=e871] [cursor=pointer]:
+                - /url: https://sell.amazon.com/tools/selling-partner-appstore
+            - listitem [ref=e872]:
+              - link "Find products to sell" [ref=e873] [cursor=pointer]:
+                - /url: https://sell.amazon.com/tools/product-opportunity-explorer
+            - listitem [ref=e874]:
+              - link "Revenue calculator" [ref=e875] [cursor=pointer]:
+                - /url: https://sell.amazon.com/fulfillment-by-amazon#rev-calculator
+    - generic [ref=e877]:
+      - link "Amazon logo" [ref=e879] [cursor=pointer]:
+        - /url: /?ref_=sdus_soa_home_f
+        - img "Amazon logo" [ref=e882]
+      - generic [ref=e883]:
+        - generic [ref=e884]:
+          - link "Terms of Service" [ref=e887] [cursor=pointer]:
+            - /url: https://sellercentral.amazon.com/gp/help/external/201824360?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+          - link "Privacy Policy" [ref=e890] [cursor=pointer]:
+            - /url: /privacy
+        - generic [ref=e892]: © 2026, Amazon.com Services LLC.
+      - generic [ref=e893]:
+        - link "Facebook logo" [ref=e895] [cursor=pointer]:
+          - /url: https://www.facebook.com/SellonAmazon?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+          - img "Facebook logo" [ref=e898]
+        - link "Twitter logo" [ref=e900] [cursor=pointer]:
+          - /url: https://twitter.com/Sell_on_Amazon?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+          - img "Twitter logo" [ref=e903]
+        - link "LinkedIn logo" [ref=e905] [cursor=pointer]:
+          - /url: https://www.linkedin.com/showcase/1009933?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+          - img "LinkedIn logo" [ref=e908]
+        - link "YouTube logo" [ref=e910] [cursor=pointer]:
+          - /url: https://www.youtube.com/channel/UC4B8ywA2Cz_K95w2oeWxizg?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+          - img "YouTube logo" [ref=e913]
+        - link "Instagram logo" [ref=e915] [cursor=pointer]:
+          - /url: https://www.instagram.com/sellonamazon/?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+          - img "Instagram logo" [ref=e918]
+        - link "TikTok logo" [ref=e920] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@sellonamazon?initialSessionID=146-7105735-3703103&ld=SDUSSOADirect&pageName=US%3ASD%3ASOA-custom
+          - img "TikTok logo" [ref=e923]

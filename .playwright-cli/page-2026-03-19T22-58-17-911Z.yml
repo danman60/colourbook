@@ -1,0 +1,335 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e9]:
+      - button "English" [ref=e11] [cursor=pointer]: English
+      - text: "|"
+      - link "Help" [ref=e13] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/help?ref_=kdp_kdp_TAC_TN_help
+      - text: "|"
+      - link "Sign in" [ref=e14] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin?ref_=kdp_kdp_TAC_TN_si
+      - text: "|"
+      - button "Give Feedback" [ref=e17] [cursor=pointer]: Give Feedback
+    - separator [ref=e19]
+    - generic [ref=e21]:
+      - link [ref=e23] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin
+      - generic [ref=e25]:
+        - link "Bookshelf" [ref=e26] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/bookshelf?ref_=kdp_kdp_TAC_TN_bs
+        - text: "|"
+        - link "Reports" [ref=e27] [cursor=pointer]:
+          - /url: https://kdpreports.amazon.com/
+        - text: "|"
+        - link "Community" [ref=e28] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+        - text: "|"
+        - link "Marketing" [ref=e29] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/marketing/manager?ref_=kdp_kdp_TAC_TN_mk
+  - generic [ref=e33]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - heading "Help Topics" [level=3] [ref=e39]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - generic [ref=e44]:
+              - text: Help
+              - list [ref=e45]:
+                - listitem [ref=e46]:
+                  - link "KDP Help Center Home" [ref=e48] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634280
+          - listitem [ref=e49]:
+            - generic [ref=e50]:
+              - text: Account & Taxes
+              - list [ref=e51]:
+                - listitem [ref=e52]:
+                  - link "Set up your KDP account" [ref=e54] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHASDBMPJDXLKXBC
+                - listitem [ref=e55]:
+                  - link "CreateSpace Account" [ref=e57] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GSJULX3WGP36HQ3R
+                - listitem [ref=e58]:
+                  - link "Tax Information" [ref=e60] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723290
+          - listitem [ref=e61]:
+            - generic [ref=e62]:
+              - text: Book Formatting
+              - list [ref=e63]:
+                - listitem [ref=e64]:
+                  - link "Format Your Paperback" [ref=e66] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201834190
+                - listitem [ref=e67]:
+                  - link "Format Your Hardcover" [ref=e69] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GKYZRXFBZH2LDXAK
+                - listitem [ref=e70]:
+                  - link "Format Your eBook" [ref=e72] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723130
+                - listitem [ref=e73]:
+                  - link "Tools and Resources" [ref=e75] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723100
+          - listitem [ref=e76]:
+            - generic [ref=e77]:
+              - text: KDP Publishing
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Start publishing with KDP" [ref=e81] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHKDSCW2KQ3K4UU4
+                - listitem [ref=e82]:
+                  - generic [ref=e83]:
+                    - link "Create a Book" [ref=e84] [cursor=pointer]:
+                      - /url: /en_US/help/topic/G202172740
+                    - list [ref=e85]:
+                      - listitem [ref=e86]:
+                        - link "Book Detail Resources" [ref=e88] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202105800
+                      - listitem [ref=e89]:
+                        - link "Release Date Options" [ref=e91] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GZUV7SNV728WT4QE
+                      - listitem [ref=e92]:
+                        - link "Upload Book Resources" [ref=e94] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202175860
+                      - listitem [ref=e95]:
+                        - generic [ref=e96]:
+                          - link "Pricing Resources" [ref=e97] [cursor=pointer]:
+                            - /url: /en_US/help/topic/G201723080
+                          - list [ref=e98]:
+                            - listitem [ref=e99]:
+                              - link "Price Your Book" [ref=e101] [cursor=pointer]:
+                                - /url: /en_US/help/topic/G200641280
+                            - listitem [ref=e102]:
+                              - link "Paperback Printing Cost" [ref=e104] [cursor=pointer]:
+                                - /url: /en_US/help/topic/G201834340
+                            - listitem [ref=e105]:
+                              - link "Hardcover Printing Cost" [ref=e107] [cursor=pointer]:
+                                - /url: /en_US/help/topic/GHT976ZKSKUXBB6H
+                            - listitem [ref=e108]:
+                              - link "RedirectA" [ref=e110] [cursor=pointer]:
+                                - /url: /en_US/help/topic/GPGVYM9KWTYLD2GD
+                            - listitem [ref=e111]:
+                              - link "Printing Cost & Royalty Calculator" [ref=e113] [cursor=pointer]:
+                                - /url: /en_US/help/topic/GSQF43YAMUPFTMSP
+                      - listitem [ref=e114]:
+                        - link "Timelines" [ref=e116] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202173620
+                      - listitem [ref=e117]:
+                        - link "Book Status" [ref=e119] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G200627450
+                      - listitem [ref=e120]:
+                        - link "Low-Content Books" [ref=e122] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GGE5T76TWKA85DJM
+                - listitem [ref=e123]:
+                  - link "Hardcover" [ref=e125] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GAVW3FZZAKA2KY3B
+                - listitem [ref=e126]:
+                  - link "Start a Book Series" [ref=e128] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GMFKBUS43QQ5AJ5A
+          - listitem [ref=e129]:
+            - generic [ref=e130]:
+              - text: Orders & Book Copies
+              - list [ref=e131]:
+                - listitem [ref=e132]:
+                  - link "Proof and Author Copies" [ref=e134] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G7BBN68RYX5UMDZF
+          - listitem [ref=e135]:
+            - generic [ref=e136]:
+              - text: Amazon Store & Detail Page
+              - list [ref=e137]:
+                - listitem [ref=e138]:
+                  - link "KDP Categories" [ref=e140] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652170
+                - listitem [ref=e141]:
+                  - link "Read Sample (Look Inside the Book)" [ref=e143] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644250
+                - listitem [ref=e144]:
+                  - link "Customer Reviews" [ref=e146] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202101910
+                - listitem [ref=e147]:
+                  - link "Search Results" [ref=e149] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GATLM5TG2NFRXQ89
+                - listitem [ref=e150]:
+                  - link "Link Your Books Together" [ref=e152] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652220
+                - listitem [ref=e153]:
+                  - link "Sales Ranking" [ref=e155] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201648140
+                - listitem [ref=e156]:
+                  - link "Book Trends Data" [ref=e158] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G3WC49TM63DUM4VW
+                - listitem [ref=e159]:
+                  - link "Recaps" [ref=e161] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHY9YRK5N6ZQJTNJ
+          - listitem [ref=e162]:
+            - generic [ref=e163]:
+              - text: Marketing & Distribution
+              - list [ref=e164]:
+                - listitem [ref=e165]:
+                  - link "Guidelines for use of the Available at Amazon Badge by KDP Publishers" [ref=e167] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G9WES4WJAC3GUVSV
+                - listitem [ref=e168]:
+                  - link "Ways to Promote Your Book" [ref=e170] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQSKV8L8EM6APYHN
+                - listitem [ref=e171]:
+                  - link "KDP Select" [ref=e173] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200798990
+                - listitem [ref=e174]:
+                  - link "Author Central" [ref=e176] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644310
+                - listitem [ref=e177]:
+                  - link "A+ Content" [ref=e179] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHL7P99B7AA543CN
+                - listitem [ref=e180]:
+                  - link "Advertising for KDP books" [ref=e182] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201499010
+                - listitem [ref=e183]:
+                  - link "Expanded Distribution" [ref=e185] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQTT4W3T5AYK7L45
+                - listitem [ref=e186]:
+                  - link "Merchandising Tips" [ref=e188] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200673650
+                - listitem [ref=e189]:
+                  - link "Nominate Your eBook for a Promotion (Beta)" [ref=e191] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHNKT7V426GVDM3G
+          - listitem [ref=e192]:
+            - generic [ref=e193]:
+              - text: Book Updates
+              - list [ref=e194]:
+                - listitem [ref=e195]:
+                  - link "Update Your Book" [ref=e197] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GBMC3A6JNGW9DU7X
+          - listitem [ref=e198]:
+            - generic [ref=e199]:
+              - text: Payments & Reports
+              - list [ref=e200]:
+                - listitem [ref=e201]:
+                  - link "Royalties" [ref=e203] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202181110
+                - listitem [ref=e204]:
+                  - link "KDP Reports" [ref=e206] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GVTTXHKHVPAPBEDQ
+                - listitem [ref=e207]:
+                  - link "KDP Payments" [ref=e209] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200641050
+          - listitem [ref=e210]:
+            - generic [ref=e211]:
+              - text: Legal & Content Guidelines
+              - list [ref=e212]:
+                - listitem [ref=e213]:
+                  - link "Kindle Direct Publishing Terms and Conditions" [ref=e215] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200627430
+                - listitem [ref=e216]:
+                  - link "Program Policies" [ref=e218] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634540
+          - listitem [ref=e219]:
+            - generic [ref=e220]:
+              - text: User Guides
+              - list [ref=e221]:
+                - listitem [ref=e222]:
+                  - link "Kindle Publishing Guidelines" [ref=e224] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GU72M65VRFPH43L6
+                - listitem [ref=e225]:
+                  - link "KDP Jumpstart" [ref=e227] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202187740
+                - listitem [ref=e228]:
+                  - link "KDP University" [ref=e230] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200783400
+      - generic [ref=e231]:
+        - heading "Contact Us" [level=3] [ref=e234]
+        - generic [ref=e236]:
+          - paragraph [ref=e237]: Have feedback? Can't find your answer in our Help pages?
+          - link "Contact Us" [ref=e240] [cursor=pointer]:
+            - /url: /en_US/contact-us
+    - generic [ref=e242]:
+      - generic [ref=e248]:
+        - searchbox "Topic or Keyword" [ref=e252]
+        - generic [ref=e256] [cursor=pointer]:
+          - button "Search Help" [ref=e257]
+          - generic [ref=e258]: Search Help
+      - generic [ref=e259]:
+        - text: KDP Publishing
+        - link "Create a Book" [ref=e261] [cursor=pointer]:
+          - /url: /en_US/help/topic/G202172740
+        - link "Pricing Resources" [ref=e263] [cursor=pointer]:
+          - /url: /en_US/help/topic/G201723080
+        - link "Printing Cost & Royalty Calculator" [ref=e265] [cursor=pointer]:
+          - /url: /en_US/help/topic/GSQF43YAMUPFTMSP
+      - generic [ref=e267]:
+        - heading "Printing Cost & Royalty Calculator" [level=2] [ref=e268]
+        - generic [ref=e269]:
+          - text: Use our Printing Cost and Royalty Calculator to view estimated printing costs and royalties for paperback and hardcover books.
+          - link "Open Calculator" [ref=e270] [cursor=pointer]:
+            - /url: /royalty-calculator
+            - generic [ref=e272]:
+              - button "Open Calculator" [ref=e273]
+              - generic [ref=e274]: Open Calculator
+          - text: "Note: This calculator doesn't include"
+          - link "Expanded Distribution" [ref=e275] [cursor=pointer]:
+            - /url: /help?topicId=GQTT4W3T5AYK7L45
+          - text: estimates. If your book is eligible and enrolled in Expanded Distribution, the minimum list price will be different.
+  - generic [ref=e276]:
+    - generic [ref=e278]:
+      - generic:
+        - generic [ref=e285]:
+          - paragraph [ref=e289]:
+            - generic [ref=e290]:
+              - text: Make more money and reach more readers through Kindle Unlimited.
+              - link "Learn More" [ref=e291] [cursor=pointer]:
+                - /url: https://kdp.amazon.com/en_US/select
+          - img "KDP Select logo" [ref=e292]
+        - generic [ref=e300]:
+          - paragraph [ref=e302]: Total KDP Select Author Earnings
+          - generic [ref=e304]:
+            - paragraph [ref=e306]: February 2026
+            - paragraph [ref=e308]: •
+            - paragraph [ref=e310]: $61.7 Million
+    - generic [ref=e311]:
+      - link "Amazon Kindle logo" [ref=e313] [cursor=pointer]:
+        - /url: http://www.amazon.com
+        - img "Amazon Kindle logo" [ref=e314]
+      - generic [ref=e315]:
+        - text: © 1996-2026, Amazon.com, Inc. or its affiliates. All Rights Reserved.
+        - text: Amazon and Kindle are trademarks of Amazon.com Inc. or its affiliates.
+      - link "Kindle Direct Publishing on Facebook, opens in a new window." [ref=e318] [cursor=pointer]:
+        - /url: https://www.facebook.com/KindleDirectPublishing
+      - link "Kindle Direct Publishing on X, opens in a new window." [ref=e321] [cursor=pointer]:
+        - /url: https://twitter.com/AmazonKDP
+      - link "Kindle Direct Publishing on Instagram, opens in a new window." [ref=e324] [cursor=pointer]:
+        - /url: https://www.instagram.com/amazonkdp?igsh=cmxubTlzbTAwdDl5
+      - generic [ref=e326]:
+        - link "KDP Select Earn more money and reach new readers" [ref=e328] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/select?ref_=kdp_kdp_TAC_FOOT_kdps
+          - generic [ref=e329]: KDP Select
+          - text: Earn more money and
+          - text: reach new readers
+        - link "KDP Community Connect with experts and fellow authors" [ref=e331] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+          - generic [ref=e332]: KDP Community
+          - text: Connect with experts
+          - text: and fellow authors
+        - link "CreateSpace Indie print publishing made easy" [ref=e334] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/createspace-transfer
+          - generic [ref=e335]: CreateSpace
+          - text: Indie print publishing
+          - text: made easy
+        - link "ACX Indie audiobook publishing made easy" [ref=e337] [cursor=pointer]:
+          - /url: https://www.acx.com/?utm_source=KDP&utm_medium=w&utm_campaign=home
+          - generic [ref=e338]: ACX
+          - text: Indie audiobook publishing
+          - text: made easy
+    - generic [ref=e340]:
+      - link "KDP Terms and Conditions" [ref=e341] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/terms-and-conditions?ref_=kdp_kdp_TAC_FOOT_tac
+      - text: "|"
+      - link "Privacy Notice" [ref=e342] [cursor=pointer]:
+        - /url: https://www.amazon.com/gp/help/customer/display.html?ie=UTF8&nodeId=468496
+      - text: "|"
+      - link "Conditions of Use" [ref=e343] [cursor=pointer]:
+        - /url: http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088
+      - text: "|"
+      - link "Contact Us" [ref=e344] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/contact-us?ref_=kdp_kdp_TAC_FOOT_cu
+      - text: "|"
+      - link "Join Our Team" [ref=e345] [cursor=pointer]:
+        - /url: https://www.amazon.jobs/en/teams/author-publisher-experience
+      - text: "|"
+      - link "kdp.amazon.co.jp" [ref=e346] [cursor=pointer]:
+        - /url: https://kdp.amazon.co.jp/

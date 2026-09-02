@@ -1,0 +1,334 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#page-body"
+  - banner [ref=e4]:
+    - link "Prodigi logo" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img "Prodigi logo" [ref=e6]
+    - generic [ref=e11]:
+      - img "Search icon" [ref=e12]
+      - searchbox "I want to print on..." [ref=e14]
+    - navigation [ref=e15]:
+      - list [ref=e16]:
+        - listitem [ref=e17]:
+          - link "Products" [ref=e18] [cursor=pointer]:
+            - /url: /products/
+        - listitem [ref=e19]:
+          - link "Solutions" [ref=e20] [cursor=pointer]:
+            - /url: /solutions/
+        - listitem [ref=e21]:
+          - link "About" [ref=e22] [cursor=pointer]:
+            - /url: /about/
+        - listitem [ref=e23]:
+          - link "Log in" [ref=e24] [cursor=pointer]:
+            - /url: https://dashboard.prodigi.com/login
+        - listitem [ref=e25]:
+          - link "Sign up" [ref=e26] [cursor=pointer]:
+            - /url: https://dashboard.prodigi.com/register
+  - main [ref=e27]:
+    - heading "Prodigi is the world's leading print on demand platform." [level=1] [ref=e31]
+    - generic [ref=e35]:
+      - img "Global print on demand labs" [ref=e37]
+      - generic [ref=e38]:
+        - heading "Mission" [level=2] [ref=e39]
+        - paragraph [ref=e40]: Our mission is to make global printing, local.
+        - generic [ref=e41]:
+          - paragraph [ref=e42]: Printing products closer to customers is greener, cheaper and faster.
+          - paragraph [ref=e43]: Our platform is designed to make your business simpler, more competitive, with greater scale and lower costs.
+    - generic [ref=e44]:
+      - heading "Leadership team" [level=2] [ref=e45]
+      - list [ref=e46]
+    - generic [ref=e48]:
+      - img "Our people" [ref=e49]
+      - heading "Our people" [level=2] [ref=e50]
+      - paragraph [ref=e51]: Over 100 Prodigies, across half a dozen locations, come together every day to help make your business simpler and more profitable. Our expertise is unique and deep, combining software and manufacturing teams to operate as one. We never stop collaborating, challenging or optimising. We obsess about quality, striving each day to make our services and solutions work harder for you.
+    - generic [ref=e54]:
+      - heading "Sustainably sourced" [level=2] [ref=e55]
+      - paragraph [ref=e56]: Environmental responsibility is our priority. From our mission to make global printing local, through to our supply chain and product development - sustainability flows through our entire global network.
+      - paragraph [ref=e57]:
+        - link "See our eco credentials" [ref=e58] [cursor=pointer]:
+          - /url: /sustainability/
+          - generic [ref=e59]: See our eco credentials
+          - img [ref=e61]
+    - generic [ref=e69]:
+      - generic [ref=e70]:
+        - heading "Contact" [level=2] [ref=e71]
+        - paragraph [ref=e72]: We have offices and labs across the UK, the US and Europe, with clients located all over the world.
+      - generic [ref=e73]:
+        - heading "Engineering" [level=3] [ref=e74]
+        - list [ref=e75]:
+          - listitem [ref=e76]:
+            - generic [ref=e77]:
+              - link "Harrogate Map pin icon" [ref=e79] [cursor=pointer]:
+                - /url: https://goo.gl/maps/rLtvGbPN5DBfxit49
+                - heading "Harrogate" [level=4] [ref=e80]
+                - img "Map pin icon" [ref=e82]
+              - generic [ref=e89]:
+                - text: 1st Floor
+                - text: 79 Station Parade
+                - text: Harrogate
+                - text: HG1 1ST
+                - text: UK
+          - listitem [ref=e90]:
+            - generic [ref=e91]:
+              - link "Amsterdam Map pin icon" [ref=e93] [cursor=pointer]:
+                - /url: https://maps.app.goo.gl/6wvhTgN6PWcAdzVC7
+                - heading "Amsterdam" [level=4] [ref=e94]
+                - img "Map pin icon" [ref=e96]
+              - generic [ref=e103]:
+                - text: Peecho
+                - text: Herengracht 340
+                - text: 1016 CG
+                - text: Amsterdam
+                - text: Netherlands
+      - generic [ref=e104]:
+        - heading "Manufacturing" [level=3] [ref=e105]
+        - list [ref=e106]:
+          - listitem [ref=e107]:
+            - generic [ref=e108]:
+              - link "Alton Map pin icon" [ref=e110] [cursor=pointer]:
+                - /url: https://goo.gl/maps/PemaLv693TY7vZsS8
+                - heading "Alton" [level=4] [ref=e111]
+                - img "Map pin icon" [ref=e113]
+              - generic [ref=e120]:
+                - text: Unit 20
+                - text: Caker Stream Road
+                - text: Alton
+                - text: Hampshire
+                - text: GU34 2QA
+                - text: UK
+          - listitem [ref=e121]:
+            - generic [ref=e122]:
+              - link "Charlotte Map pin icon" [ref=e124] [cursor=pointer]:
+                - /url: https://goo.gl/maps/JgcANUEWxKJUJQPv9
+                - heading "Charlotte" [level=4] [ref=e125]
+                - img "Map pin icon" [ref=e127]
+              - generic [ref=e134]:
+                - text: "6509 Northpark Blvd Suite #100"
+                - text: Charlotte
+                - text: NC 28216
+                - text: USA
+          - listitem [ref=e135]:
+            - generic [ref=e136]:
+              - link "Venlo Map pin icon" [ref=e138] [cursor=pointer]:
+                - /url: https://goo.gl/maps/voWjYgo1hERu12UR7
+                - heading "Venlo" [level=4] [ref=e139]
+                - img "Map pin icon" [ref=e141]
+              - generic [ref=e148]:
+                - text: Jan van Riebeeckweg 15
+                - text: 5928 LG
+                - text: Venlo
+                - text: Netherlands
+      - generic [ref=e149]:
+        - heading "Contact" [level=3] [ref=e150]
+        - list [ref=e151]:
+          - listitem [ref=e152]:
+            - generic [ref=e153]:
+              - heading "Sales" [level=4] [ref=e155]
+              - paragraph [ref=e156]:
+                - link "sales@prodigi.com" [ref=e157] [cursor=pointer]:
+                  - /url: mailto:sales@prodigi.com
+          - listitem [ref=e158]:
+            - generic [ref=e159]:
+              - heading "Support" [level=4] [ref=e161]
+              - paragraph [ref=e162]:
+                - link "support@prodigi.com" [ref=e163] [cursor=pointer]:
+                  - /url: mailto:support@prodigi.com
+  - contentinfo [ref=e164]:
+    - generic [ref=e166]:
+      - heading "Join the world's leading print on demand platform" [level=2] [ref=e167]
+      - link "Sign up for free" [ref=e168] [cursor=pointer]:
+        - /url: https://dashboard.prodigi.com/register
+    - generic [ref=e169]:
+      - generic [ref=e171]:
+        - list [ref=e173]:
+          - listitem [ref=e174]:
+            - link "English" [ref=e175] [cursor=pointer]:
+              - /url: /about/
+              - img "English" [ref=e176]
+          - listitem [ref=e177]:
+            - link "Deutsche" [ref=e178] [cursor=pointer]:
+              - /url: /de/about/
+              - img "Deutsche" [ref=e179]
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - heading "Prodigi Group" [level=3] [ref=e182]
+            - link "hi@prodigi.com" [ref=e183] [cursor=pointer]:
+              - /url: mailto:hi@prodigi.com
+          - list [ref=e184]:
+            - listitem [ref=e185]:
+              - link "Facebook" [ref=e186] [cursor=pointer]:
+                - /url: https://www.facebook.com/prodigiprintondemand/
+                - img "Facebook" [ref=e188]
+            - listitem [ref=e190]:
+              - link "LinkedIn logo" [ref=e191] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/prodigi-group
+                - img "LinkedIn logo" [ref=e193]
+            - listitem [ref=e199]:
+              - link "Instagram" [ref=e200] [cursor=pointer]:
+                - /url: https://www.instagram.com/prodigi_group/
+                - img "Instagram" [ref=e202]
+            - listitem [ref=e208]:
+              - link "YouTube" [ref=e209] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC21WpMRuC66lp9tfHoEjx4Q
+                - img "YouTube" [ref=e211]
+      - navigation [ref=e213]:
+        - generic [ref=e214]:
+          - heading "Try Prodigi" [level=3] [ref=e215]:
+            - link "Try Prodigi" [ref=e216] [cursor=pointer]:
+              - /url: /solutions/
+              - generic [ref=e217]: Try Prodigi
+          - list [ref=e218]:
+            - listitem [ref=e219]:
+              - link "Packaging inserts" [ref=e220] [cursor=pointer]:
+                - /url: /branded-packaging-inserts/
+            - listitem [ref=e221]:
+              - link "Prodigi Pro" [ref=e222] [cursor=pointer]:
+                - /url: /prodigi-pro/
+            - listitem [ref=e223]:
+              - link "Print API" [ref=e224] [cursor=pointer]:
+                - /url: /print-api/
+            - listitem [ref=e225]:
+              - link "Ecommerce integrations" [ref=e226] [cursor=pointer]:
+                - /url: /ecommerce-integrations/
+            - listitem [ref=e227]:
+              - link "Manual order form" [ref=e228] [cursor=pointer]:
+                - /url: /manual-order-form/
+            - listitem [ref=e229]:
+              - link "CSV importer" [ref=e230] [cursor=pointer]:
+                - /url: /csv-importer/
+        - generic [ref=e231]:
+          - heading "Products" [level=3] [ref=e232]:
+            - link "Products" [ref=e233] [cursor=pointer]:
+              - /url: /products/
+              - generic [ref=e234]: Products
+          - list [ref=e235]:
+            - listitem [ref=e236]:
+              - link "Get a sample pack" [ref=e237] [cursor=pointer]:
+                - /url: /sample-pack/
+            - listitem [ref=e238]:
+              - link "Prints & posters" [ref=e239] [cursor=pointer]:
+                - /url: /products/prints-and-posters/
+            - listitem [ref=e240]:
+              - link "Wall art" [ref=e241] [cursor=pointer]:
+                - /url: /products/wall-art/
+            - listitem [ref=e242]:
+              - link "Stickers" [ref=e243] [cursor=pointer]:
+                - /url: /products/stickers/
+            - listitem [ref=e244]:
+              - link "Technology" [ref=e245] [cursor=pointer]:
+                - /url: /products/technology/
+            - listitem [ref=e246]:
+              - link "Books & magazines" [ref=e247] [cursor=pointer]:
+                - /url: /products/books-and-magazines/
+            - listitem [ref=e248]:
+              - link "Home & living" [ref=e249] [cursor=pointer]:
+                - /url: /products/home-and-living/
+            - listitem [ref=e250]:
+              - link "Cards & stationery" [ref=e251] [cursor=pointer]:
+                - /url: /products/cards-and-stationery/
+            - listitem [ref=e252]:
+              - link "Sport & games" [ref=e253] [cursor=pointer]:
+                - /url: /products/sport-and-games/
+            - listitem [ref=e254]:
+              - link "Men's clothing" [ref=e255] [cursor=pointer]:
+                - /url: /products/mens-clothing/
+            - listitem [ref=e256]:
+              - link "Women's clothing" [ref=e257] [cursor=pointer]:
+                - /url: /products/womens-clothing/
+            - listitem [ref=e258]:
+              - link "Kids' clothing" [ref=e259] [cursor=pointer]:
+                - /url: /products/kids-clothing/
+            - listitem [ref=e260]:
+              - link "Accessories" [ref=e261] [cursor=pointer]:
+                - /url: /products/accessories/
+            - listitem [ref=e262]:
+              - link "Business & commercial" [ref=e263] [cursor=pointer]:
+                - /url: /products/business-and-commercial/
+        - generic [ref=e264]:
+          - heading "Company" [level=3] [ref=e265]:
+            - link "Company" [ref=e266] [cursor=pointer]:
+              - /url: /about/
+              - generic [ref=e267]: Company
+          - list [ref=e268]:
+            - listitem [ref=e269]:
+              - link "About" [ref=e270] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e271]:
+              - link "Contact" [ref=e272] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e273]:
+              - link "Blog" [ref=e274] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e275]:
+              - link "Clients" [ref=e276] [cursor=pointer]:
+                - /url: /clients/
+            - listitem [ref=e277]:
+              - link "Sustainability" [ref=e278] [cursor=pointer]:
+                - /url: /sustainability/
+            - listitem [ref=e279]:
+              - link "Global print network" [ref=e280] [cursor=pointer]:
+                - /url: /global-print-network/
+            - listitem [ref=e281]:
+              - link "Press" [ref=e282] [cursor=pointer]:
+                - /url: /blog/tags/news/
+            - listitem [ref=e283]:
+              - link "Jobs" [ref=e284] [cursor=pointer]:
+                - /url: https://prodigigroup.recruitee.com/
+        - generic [ref=e285]:
+          - heading "Help" [level=3] [ref=e286]:
+            - link "Help" [ref=e287] [cursor=pointer]:
+              - /url: /about/#contact
+              - generic [ref=e288]: Help
+          - list [ref=e289]:
+            - listitem [ref=e290]:
+              - link "Contact" [ref=e291] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e292]:
+              - link "Getting started" [ref=e293] [cursor=pointer]:
+                - /url: /getting-started/
+            - listitem [ref=e294]:
+              - link "Network status" [ref=e295] [cursor=pointer]:
+                - /url: /network-status/
+            - listitem [ref=e296]:
+              - link "FAQ" [ref=e297] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=e298]:
+              - link "API docs" [ref=e299] [cursor=pointer]:
+                - /url: /print-api/docs/
+            - listitem [ref=e300]:
+              - link "Downloads" [ref=e301] [cursor=pointer]:
+                - /url: /downloads/
+            - listitem [ref=e302]:
+              - link "Join our print network" [ref=e303] [cursor=pointer]:
+                - /url: /join-our-print-network/
+            - listitem [ref=e304]:
+              - link "Modern slavery policy" [ref=e305] [cursor=pointer]:
+                - /url: /download/private/prodigi-modern-slavery-policy.pdf
+            - listitem [ref=e306]:
+              - link "Legal" [ref=e307] [cursor=pointer]:
+                - /url: /terms-of-use/
+            - listitem [ref=e308]:
+              - link "Sitemap" [ref=e309] [cursor=pointer]:
+                - /url: /sitemap/
+  - alert:
+    - alert [ref=e311]:
+      - generic [ref=e312]:
+        - generic [ref=e314] [cursor=pointer]:
+          - img [ref=e317]
+          - generic:
+            - generic [ref=e321]:
+              - img "English" [ref=e323]
+              - generic [ref=e324]: English
+            - generic [ref=e325]:
+              - img "German" [ref=e327]
+              - generic [ref=e328]: German
+        - button "Close" [ref=e329] [cursor=pointer]: ×
+      - generic [ref=e330]: This website uses cookies
+      - generic [ref=e331]:
+        - text: This website uses cookies to improve user experience. By using our website you consent to all cookies in accordance with our Cookie Policy.
+        - link "Read more" [ref=e332] [cursor=pointer]:
+          - /url: /privacy-and-cookie-policy/
+      - generic [ref=e333]:
+        - button "Accept all" [ref=e334] [cursor=pointer]
+        - button "Decline all" [ref=e335] [cursor=pointer]

@@ -1,0 +1,158 @@
+- generic [active] [ref=e1]:
+  - dialog "Cookie banner" [ref=e2]:
+    - generic [ref=e3]:
+      - paragraph [ref=e6]:
+        - text: We use cookies to give you a better experience, improve performance, analyze traffic, and to personalize content. By clicking "Allow All Cookies," you agree to allow the storing of cookies in your browser. To learn more, read our
+        - link "cookie policy" [ref=e7] [cursor=pointer]:
+          - /url: https://www.ingramspark.com/privacy-policy
+        - text: .
+      - paragraph [ref=e8]: If you decline, your information won’t be tracked when you visit this website. A single cookie will be used in your browser to remember your preference not to be tracked.
+      - generic [ref=e10]:
+        - button "Cookies Preferences" [ref=e11] [cursor=pointer]
+        - generic [ref=e12]:
+          - button "Allow All Cookies" [ref=e13] [cursor=pointer]
+          - button "Reject All" [ref=e14] [cursor=pointer]
+  - generic [ref=e26]:
+    - generic [ref=e34]:
+      - link "IngramSpark - Self Publishing Simplified" [ref=e38] [cursor=pointer]:
+        - /url: /
+        - img "IngramSpark - Self Publishing Simplified" [ref=e39]
+      - navigation "Navigation Menu" [ref=e43]:
+        - menu [ref=e44]:
+          - menuitem "Create Account" [ref=e45] [cursor=pointer]
+          - menuitem "Log In" [ref=e46] [cursor=pointer]
+          - menuitem "Help" [ref=e47] [cursor=pointer]
+    - generic [ref=e55]:
+      - navigation "Navigation Menu" [ref=e59]:
+        - menu [ref=e60]:
+          - menuitem "Go to the homepage" [ref=e61] [cursor=pointer]:
+            - generic "Go to the homepage" [ref=e62]: 
+          - menuitem "Publish" [ref=e63] [cursor=pointer]
+          - menuitem "Promote" [ref=e64] [cursor=pointer]
+          - menuitem "Sell" [ref=e65] [cursor=pointer]
+          - menuitem "Print" [ref=e66] [cursor=pointer]
+          - menuitem "Pricing" [ref=e67] [cursor=pointer]
+          - menuitem "Resources" [ref=e68] [cursor=pointer]
+      - textbox "Search" [ref=e75]
+  - generic [ref=e88]:
+    - heading "Looks like we got lost somewhere along the way." [level=1] [ref=e89]
+    - paragraph [ref=e90]: The link you requested could not be found, but never fear! Continue your adventure in self-publishing by using the navigation menu above.
+  - generic [ref=e96]:
+    - generic [ref=e104]:
+      - iframe [ref=e107]:
+        - link "Read the IngramSpark blog" [ref=f56e13] [cursor=pointer]:
+          - /url: https://cta-service-cms2.hubspot.com/web-interactives/public/v1/track/click?encryptedPayload=AVxigLIRU5YnudSkgXBGgonQcJUli%2BhXo%2FvAkGeTc8p2rTzg4Rg55nqL2HJlgjNnfZ0rvxy78%2F1E4kHq6jc47Npq3aJCb2cpl8oBdmUTNq3IU5IQNz2d7i%2F1uswvRnBTi1yLoFgSnRg8EZoZK4X2LSMdvmliVNOr7GH42lIiV%2BrVOB3CNyC%2F&portalId=2313295&webInteractiveId=330938405496&webInteractiveContentId=167927027366&containerType=EMBEDDED&campaignId=d2c45791-e7c2-444c-b47b-826c349baddc&pageUrl=https%3A%2F%2Fwww.ingramspark.com%2Fprint-and-distribute&pageTitle=&referrer=&userAgent=Mozilla%2F5.0+%28X11%3B+Linux+x86_64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+HeadlessChrome%2F145.0.0.0+Safari%2F537.36&hutk=ecba9ff820ebc6eba7b16d10ae07edf1&hssc=243604698.1.1773960408152&hstc=243604698.ecba9ff820ebc6eba7b16d10ae07edf1.1773960408152.1773960408152.1773960408152.1&pageId=null&analyticsPageId=&hsfp=3d728198f9d4303c4eac1b0e1423c479&canonicalUrl=https%3A%2F%2Fwww.ingramspark.com%2F404&contentType=standard-page
+          - img "Read the IngramSpark blog" [ref=f56e14]
+      - iframe [ref=e110]:
+        - link "Sign up for a free online course from IngramSpark" [ref=f57e13] [cursor=pointer]:
+          - /url: https://cta-service-cms2.hubspot.com/web-interactives/public/v1/track/click?encryptedPayload=AVxigLKs%2B9EWNzJbhU5cUvI7HOhJpH1O6htaZ0omsDEQuQQ8fnXxaAPOF528fikbcPSqafPtdI5UCAIYo8OXQ6oHfzP%2FmkBEiA5kKRgmqizkBCPHHIMLOTxzh255ZEEy6uGgFaZ7ydZRqfWwsYcx4tbxyrRjzfiPM2tvK9PzXkxBfiVB4mCVtckhdYCjEmDce9wOAseBCK8kGw%3D%3D&portalId=2313295&webInteractiveId=330950603838&webInteractiveContentId=167928999187&containerType=EMBEDDED&campaignId=35a33550-b0e8-4bf4-87d5-14e4f11c9b9f&pageUrl=https%3A%2F%2Fwww.ingramspark.com%2Fprint-and-distribute&pageTitle=&referrer=&userAgent=Mozilla%2F5.0+%28X11%3B+Linux+x86_64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+HeadlessChrome%2F145.0.0.0+Safari%2F537.36&hutk=ecba9ff820ebc6eba7b16d10ae07edf1&hssc=243604698.1.1773960408152&hstc=243604698.ecba9ff820ebc6eba7b16d10ae07edf1.1773960408152.1773960408152.1773960408152.1&pageId=null&analyticsPageId=&hsfp=3d728198f9d4303c4eac1b0e1423c479&canonicalUrl=https%3A%2F%2Fwww.ingramspark.com%2F404&contentType=standard-page
+          - img "Sign up for a free online course from IngramSpark" [ref=f57e14]
+      - iframe [ref=e113]:
+        - link "Sell your book with IngramSpark Share & Sell links" [ref=f58e13] [cursor=pointer]:
+          - /url: https://cta-service-cms2.hubspot.com/web-interactives/public/v1/track/click?encryptedPayload=AVxigLJ%2F27xvYA8REk9%2B2DRkMrloA5rBiUDSa%2Bc%2BEJWO0Yd0XKatzfSAjf%2Bi8ethAzAzCdpsskRjvPMENBWaL2kUKqLQH6vbPtGWl%2FV29T0gPOXFtfHulQgREvC5Bcf7YbwHh2UusAqu8y1U1ja1gZsinOZXPOS4btkUJh1YRTL2uI%2BGxOKJAW0Q1cNkc0M%3D&portalId=2313295&webInteractiveId=330923684878&webInteractiveContentId=167923403392&containerType=EMBEDDED&campaignId=963d824c-7e9b-4a0e-91e9-7afd5e304165&pageUrl=https%3A%2F%2Fwww.ingramspark.com%2Fprint-and-distribute&pageTitle=&referrer=&userAgent=Mozilla%2F5.0+%28X11%3B+Linux+x86_64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+HeadlessChrome%2F145.0.0.0+Safari%2F537.36&hutk=ecba9ff820ebc6eba7b16d10ae07edf1&hssc=243604698.1.1773960408152&hstc=243604698.ecba9ff820ebc6eba7b16d10ae07edf1.1773960408152.1773960408152.1773960408152.1&pageId=null&analyticsPageId=&hsfp=3d728198f9d4303c4eac1b0e1423c479&canonicalUrl=https%3A%2F%2Fwww.ingramspark.com%2F404&contentType=standard-page
+          - img "Sell your book with IngramSpark Share & Sell links" [ref=f58e14]
+    - generic [ref=e119]:
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - generic [ref=e130]:
+            - heading "JOIN OUR MAILING LIST" [level=3] [ref=e131]
+            - generic [ref=e133]:
+              - group
+              - group
+              - group
+              - group [ref=e134]:
+                - textbox [ref=e137]:
+                  - /placeholder: First Name
+                - textbox [ref=e140]:
+                  - /placeholder: Last Name
+              - group [ref=e141]:
+                - textbox [ref=e144]:
+                  - /placeholder: Email address*
+              - group [ref=e145]:
+                - list [ref=e148]:
+                  - listitem [ref=e149]:
+                    - generic [ref=e150]:
+                      - checkbox "I agree to receive marketing messages from IngramSpark and consent to the IngramSpark's privacy policy and terms of use.*" [ref=e151]
+                      - generic [ref=e152]:
+                        - text: I agree to receive marketing messages from IngramSpark and consent to the IngramSpark's
+                        - link "privacy policy" [ref=e153] [cursor=pointer]:
+                          - /url: https://www.ingramcontent.com/page/privacy-policy
+                        - text: and
+                        - link "terms of use." [ref=e154] [cursor=pointer]:
+                          - /url: https://www.ingramspark.com/terms-of-use
+                        - text: "*"
+              - group [ref=e155]:
+                - paragraph [ref=e157]:
+                  - emphasis [ref=e158]:
+                    - text: This site is protected by reCAPTCHA and the Google
+                    - link "Privacy Policy" [ref=e159] [cursor=pointer]:
+                      - /url: https://policies.google.com/privacy
+                    - text: and
+                    - link "Terms of Service" [ref=e160] [cursor=pointer]:
+                      - /url: https://policies.google.com/terms
+                    - text: apply.
+              - button "Submit" [ref=e163] [cursor=pointer]
+          - paragraph [ref=e169]: By clicking the "submit" button, you are agreeing to receive future marketing e-mail messages from IngramSpark.
+        - generic [ref=e170]:
+          - heading "Quick Links" [level=3] [ref=e176]
+          - generic [ref=e178]:
+            - navigation "Navigation Menu" [ref=e182]:
+              - menu [ref=e183]:
+                - menuitem "Log In" [ref=e184] [cursor=pointer]
+                - menuitem "Create Account" [ref=e185] [cursor=pointer]
+                - menuitem "Privacy Notice" [ref=e186] [cursor=pointer]
+                - menuitem "Terms of Use" [ref=e187] [cursor=pointer]
+                - menuitem "Accessibility" [ref=e188] [cursor=pointer]
+                - menuitem "Do Not Sell/Share Request" [ref=e189] [cursor=pointer]
+            - navigation "Navigation Menu" [ref=e193]:
+              - menu [ref=e194]:
+                - menuitem "Events" [ref=e195] [cursor=pointer]
+                - menuitem "Blog" [ref=e196] [cursor=pointer]
+                - menuitem "FAQs" [ref=e197] [cursor=pointer]
+                - menuitem "Help" [ref=e198] [cursor=pointer]
+            - navigation "Navigation Menu" [ref=e202]:
+              - menu [ref=e203]:
+                - menuitem "Site Map" [ref=e204] [cursor=pointer]
+                - menuitem "Publishing Fraud Alert" [ref=e205] [cursor=pointer]
+                - menuitem "Environmental Policies" [ref=e206] [cursor=pointer]
+                - menuitem "Lightning Source LLC" [ref=e207] [cursor=pointer]
+                - menuitem "Ingram Content Group" [ref=e208] [cursor=pointer]
+                - menuitem "Contact Us" [ref=e209] [cursor=pointer]
+      - generic [ref=e214]:
+        - list [ref=e218]:
+          - listitem [ref=e219]:
+            - link "IngramSpark on Facebook" [ref=e220] [cursor=pointer]:
+              - /url: https://www.facebook.com/IngramSpark
+              - img "IngramSpark on Facebook" [ref=e221]
+          - listitem [ref=e222]:
+            - link "IngramSpark on YouTube" [ref=e223] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/IngramSpark
+              - img "IngramSpark on YouTube" [ref=e224]
+          - listitem [ref=e225]:
+            - link "IngramSpark on Instagram" [ref=e226] [cursor=pointer]:
+              - /url: https://www.instagram.com/ingramsparkbooks/
+              - img "IngramSpark on Instagram" [ref=e227]
+          - listitem [ref=e228]:
+            - link "IngramSpark on TikTok" [ref=e229] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@ingramsparkbooks
+              - img "IngramSpark on TikTok" [ref=e230]
+        - paragraph [ref=e234]: © Copyright 2025 Lightning Source LLC. All Rights Reserved.
+        - generic [ref=e235]:
+          - generic:
+            - generic:
+              - link "Ingram Spark":
+                - /url: /
+                - img "Ingram Spark" [ref=e236] [cursor=pointer]
+  - dialog [ref=e237]:
+    - iframe [ref=e238]:
+      - generic [ref=f62e2]:
+        - button "Close" [ref=f62e4] [cursor=pointer]:
+          - img [ref=f62e5]
+        - generic [ref=f62e18]:
+          - paragraph [ref=f62e19]: We have recently been made aware of bad actors fraudulently posing as our business through lookalike websites, emails, social media accounts, phone calls, and text messages. These individuals often request that the author pay them or provide sensitive banking information in exchange for publishing their book with IngramSpark.
+          - paragraph [ref=f62e20]
+          - paragraph [ref=f62e21]:
+            - strong [ref=f62e22]: These impersonators are not affiliated with IngramSpark. Visit
+            - link "https://www.ingramspark.com/fraudalert" [ref=f62e24] [cursor=pointer]:
+              - /url: https://cta-service-cms2.hubspot.com/web-interactives/public/v1/track/click?encryptedPayload=AVxigLLlRuYUPIIRQfCX94Y5tRun2mMkorg%2F2mklti2q%2BIadV87I2UEKdrKl5mOg1EXdlQKH1pPZiEDnBwfyq9YVBzofYYnaPH%2FjVy6u4KFwentpFVnBNyeLPot5yUiKqlEwWcDe6F7z5Q12k4e1USa49CdeGFz2INKEeV9QCkrmS0D3VSgbRhpLWMVq&portalId=2313295&webInteractiveId=446059214199&webInteractiveContentId=193192024487&containerType=SLIDE_IN&pageUrl=https%3A%2F%2Fwww.ingramspark.com%2Fprint-and-distribute&pageTitle=&referrer=&userAgent=Mozilla%2F5.0+%28X11%3B+Linux+x86_64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+HeadlessChrome%2F145.0.0.0+Safari%2F537.36&hutk=ecba9ff820ebc6eba7b16d10ae07edf1&hssc=243604698.1.1773960408152&hstc=243604698.ecba9ff820ebc6eba7b16d10ae07edf1.1773960408152.1773960408152.1773960408152.1&pageId=null&analyticsPageId=&hsfp=3d728198f9d4303c4eac1b0e1423c479&canonicalUrl=https%3A%2F%2Fwww.ingramspark.com%2F404&contentType=standard-page
+            - strong [ref=f62e25]: for more information

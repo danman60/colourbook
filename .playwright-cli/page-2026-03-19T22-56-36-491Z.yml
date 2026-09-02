@@ -1,0 +1,655 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e9]:
+      - button "English" [ref=e11] [cursor=pointer]: English
+      - text: "|"
+      - link "Help" [ref=e13] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/help?ref_=kdp_kdp_TAC_TN_help
+      - text: "|"
+      - link "Sign in" [ref=e14] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin?ref_=kdp_kdp_TAC_TN_si
+      - text: "|"
+      - button "Give Feedback" [ref=e17] [cursor=pointer]: Give Feedback
+    - separator [ref=e19]
+    - generic [ref=e21]:
+      - link [ref=e23] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin
+      - generic [ref=e25]:
+        - link "Bookshelf" [ref=e26] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/bookshelf?ref_=kdp_kdp_TAC_TN_bs
+        - text: "|"
+        - link "Reports" [ref=e27] [cursor=pointer]:
+          - /url: https://kdpreports.amazon.com/
+        - text: "|"
+        - link "Community" [ref=e28] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+        - text: "|"
+        - link "Marketing" [ref=e29] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/marketing/manager?ref_=kdp_kdp_TAC_TN_mk
+  - generic [ref=e33]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - heading "Help Topics" [level=3] [ref=e39]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - generic [ref=e44]:
+              - text: Help
+              - list [ref=e45]:
+                - listitem [ref=e46]:
+                  - link "KDP Help Center Home" [ref=e48] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634280
+          - listitem [ref=e49]:
+            - generic [ref=e50]:
+              - text: Account & Taxes
+              - list [ref=e51]:
+                - listitem [ref=e52]:
+                  - link "Set up your KDP account" [ref=e54] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHASDBMPJDXLKXBC
+                - listitem [ref=e55]:
+                  - link "CreateSpace Account" [ref=e57] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GSJULX3WGP36HQ3R
+                - listitem [ref=e58]:
+                  - link "Tax Information" [ref=e60] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723290
+          - listitem [ref=e61]:
+            - generic [ref=e62]:
+              - text: Book Formatting
+              - list [ref=e63]:
+                - listitem [ref=e64]:
+                  - link "Format Your Paperback" [ref=e66] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201834190
+                - listitem [ref=e67]:
+                  - link "Format Your Hardcover" [ref=e69] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GKYZRXFBZH2LDXAK
+                - listitem [ref=e70]:
+                  - link "Format Your eBook" [ref=e72] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723130
+                - listitem [ref=e73]:
+                  - link "Tools and Resources" [ref=e75] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723100
+          - listitem [ref=e76]:
+            - generic [ref=e77]:
+              - text: KDP Publishing
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Start publishing with KDP" [ref=e81] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHKDSCW2KQ3K4UU4
+                - listitem [ref=e82]:
+                  - link "Create a Book" [ref=e84] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202172740
+                - listitem [ref=e85]:
+                  - link "Hardcover" [ref=e87] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GAVW3FZZAKA2KY3B
+                - listitem [ref=e88]:
+                  - link "Start a Book Series" [ref=e90] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GMFKBUS43QQ5AJ5A
+          - listitem [ref=e91]:
+            - generic [ref=e92]:
+              - text: Orders & Book Copies
+              - list [ref=e93]:
+                - listitem [ref=e94]:
+                  - link "Proof and Author Copies" [ref=e96] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G7BBN68RYX5UMDZF
+          - listitem [ref=e97]:
+            - generic [ref=e98]:
+              - text: Amazon Store & Detail Page
+              - list [ref=e99]:
+                - listitem [ref=e100]:
+                  - link "KDP Categories" [ref=e102] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652170
+                - listitem [ref=e103]:
+                  - link "Read Sample (Look Inside the Book)" [ref=e105] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644250
+                - listitem [ref=e106]:
+                  - link "Customer Reviews" [ref=e108] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202101910
+                - listitem [ref=e109]:
+                  - link "Search Results" [ref=e111] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GATLM5TG2NFRXQ89
+                - listitem [ref=e112]:
+                  - link "Link Your Books Together" [ref=e114] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652220
+                - listitem [ref=e115]:
+                  - link "Sales Ranking" [ref=e117] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201648140
+                - listitem [ref=e118]:
+                  - link "Book Trends Data" [ref=e120] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G3WC49TM63DUM4VW
+                - listitem [ref=e121]:
+                  - link "Recaps" [ref=e123] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHY9YRK5N6ZQJTNJ
+          - listitem [ref=e124]:
+            - generic [ref=e125]:
+              - text: Marketing & Distribution
+              - list [ref=e126]:
+                - listitem [ref=e127]:
+                  - link "Guidelines for use of the Available at Amazon Badge by KDP Publishers" [ref=e129] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G9WES4WJAC3GUVSV
+                - listitem [ref=e130]:
+                  - link "Ways to Promote Your Book" [ref=e132] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQSKV8L8EM6APYHN
+                - listitem [ref=e133]:
+                  - link "KDP Select" [ref=e135] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200798990
+                - listitem [ref=e136]:
+                  - link "Author Central" [ref=e138] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644310
+                - listitem [ref=e139]:
+                  - link "A+ Content" [ref=e141] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHL7P99B7AA543CN
+                - listitem [ref=e142]:
+                  - link "Advertising for KDP books" [ref=e144] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201499010
+                - listitem [ref=e145]:
+                  - generic [ref=e146]:
+                    - link "Expanded Distribution" [ref=e147] [cursor=pointer]:
+                      - /url: /en_US/help/topic/GQTT4W3T5AYK7L45
+                    - list [ref=e148]:
+                      - listitem [ref=e149]:
+                        - link "eBook Distribution Rights" [ref=e151] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G200652410
+                      - listitem [ref=e152]:
+                        - link "Paperback and Hardcover Distribution Rights" [ref=e154] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G201834280
+                - listitem [ref=e155]:
+                  - link "Merchandising Tips" [ref=e157] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200673650
+                - listitem [ref=e158]:
+                  - link "Nominate Your eBook for a Promotion (Beta)" [ref=e160] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHNKT7V426GVDM3G
+          - listitem [ref=e161]:
+            - generic [ref=e162]:
+              - text: Book Updates
+              - list [ref=e163]:
+                - listitem [ref=e164]:
+                  - link "Update Your Book" [ref=e166] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GBMC3A6JNGW9DU7X
+          - listitem [ref=e167]:
+            - generic [ref=e168]:
+              - text: Payments & Reports
+              - list [ref=e169]:
+                - listitem [ref=e170]:
+                  - link "Royalties" [ref=e172] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202181110
+                - listitem [ref=e173]:
+                  - link "KDP Reports" [ref=e175] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GVTTXHKHVPAPBEDQ
+                - listitem [ref=e176]:
+                  - link "KDP Payments" [ref=e178] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200641050
+          - listitem [ref=e179]:
+            - generic [ref=e180]:
+              - text: Legal & Content Guidelines
+              - list [ref=e181]:
+                - listitem [ref=e182]:
+                  - link "Kindle Direct Publishing Terms and Conditions" [ref=e184] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200627430
+                - listitem [ref=e185]:
+                  - link "Program Policies" [ref=e187] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634540
+          - listitem [ref=e188]:
+            - generic [ref=e189]:
+              - text: User Guides
+              - list [ref=e190]:
+                - listitem [ref=e191]:
+                  - link "Kindle Publishing Guidelines" [ref=e193] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GU72M65VRFPH43L6
+                - listitem [ref=e194]:
+                  - link "KDP Jumpstart" [ref=e196] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202187740
+                - listitem [ref=e197]:
+                  - link "KDP University" [ref=e199] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200783400
+      - generic [ref=e200]:
+        - heading "Contact Us" [level=3] [ref=e203]
+        - generic [ref=e205]:
+          - paragraph [ref=e206]: Have feedback? Can't find your answer in our Help pages?
+          - link "Contact Us" [ref=e209] [cursor=pointer]:
+            - /url: /en_US/contact-us
+    - generic [ref=e211]:
+      - generic [ref=e217]:
+        - searchbox "Topic or Keyword" [ref=e221]
+        - generic [ref=e225] [cursor=pointer]:
+          - button "Search Help" [ref=e226]
+          - generic [ref=e227]: Search Help
+      - generic [ref=e228]:
+        - text: Marketing & Distribution
+        - link "Expanded Distribution" [ref=e230] [cursor=pointer]:
+          - /url: /en_US/help/topic/GQTT4W3T5AYK7L45
+      - generic [ref=e232]:
+        - heading "Expanded Distribution" [level=2] [ref=e233]
+        - generic [ref=e234]:
+          - text: Expanded Distribution can help you reach more readers through bookstores, online retailers, libraries, and academic institutions.
+          - text: "Note: Hardcover books are not eligible for Expanded Distribution."
+          - separator [ref=e235]
+          - generic [ref=e238]:
+            - heading "Contents" [level=3] [ref=e239]
+            - list [ref=e240]:
+              - listitem [ref=e241]:
+                - link "How it works" [ref=e242] [cursor=pointer]:
+                  - /url: "#how_it_works"
+              - listitem [ref=e243]:
+                - link "Requirements" [ref=e244] [cursor=pointer]:
+                  - /url: "#eligibility"
+              - listitem [ref=e245]:
+                - link "Royalties" [ref=e246] [cursor=pointer]:
+                  - /url: "#royalties"
+              - listitem [ref=e247]:
+                - link "Reporting and payment" [ref=e248] [cursor=pointer]:
+                  - /url: "#reporting"
+              - listitem [ref=e249]:
+                - link "Enroll/Unenroll your paperback" [ref=e250] [cursor=pointer]:
+                  - /url: "#enable"
+              - listitem [ref=e251]:
+                - link "Timelines" [ref=e252] [cursor=pointer]:
+                  - /url: "#timelines"
+              - listitem [ref=e253]:
+                - link "Manufacturing differences" [ref=e254] [cursor=pointer]:
+                  - /url: "#manufacturing"
+          - separator [ref=e255]
+          - heading "How it works" [level=3] [ref=e256]
+          - text: Booksellers and libraries purchase paperbacks from large distributors. If you enroll your paperback in Expanded Distribution, we'll make your book available to distributors so booksellers and libraries can find your book and order it.
+          - text: We currently work with distributors in the United States, and the United Kingdom, but booksellers and libraries around the world may purchase books from these distributors. It's free to enroll your paperback in Expanded Distribution, and it allows your book to be made broadly available outside of Amazon.
+          - text: Enrolling your paperback in Expanded Distribution doesn't guarantee it will be accepted by distributors or ordered by a particular bookseller or library. The decision to list your book lies with distributors and the decision to order your book lies solely with the individual booksellers and libraries. We can't provide details on which booksellers and libraries purchased your book.
+          - separator [ref=e257]
+          - heading "Requirements" [level=3] [ref=e258]
+          - text: Expanded Distribution is an option for all KDP publishers, regardless of where they live. To enroll your paperback in Expanded Distribution, it must be available on Amazon.com, or Amazon.co.uk, and meet the below requirements. If your book does not meet the requirements or our distributors don't accept your book into Expanded Distribution, we'll remove it from enrollment.
+          - text: Please note the below requirements are set by our distributors’ and not by KDP. If your book is not eligible for enrollment, or if it’s removed from Expanded Distribution, there will be no impact into your KDP account status or the availability of your book(s) on Amazon.
+          - list [ref=e259]:
+            - listitem [ref=e260]: "ISBN: The paperback can have an ISBN you bought or one assigned by KDP. Your book's ISBN must not have been submitted for distribution through another service."
+            - listitem [ref=e261]:
+              - text: "Content: Our distributors may not accept books according to their guidelines and policies. Content not currently accepted includes, but is not limited to:"
+              - list [ref=e262]:
+                - listitem [ref=e263]: Paperbacks containing frequent lined or blank pages, such as journals, notebooks, planners, calendars, agendas, organizers, or other similar works.
+                - listitem [ref=e264]: Paperbacks summarizing or providing insight into another published book without permission from the original author.
+                - listitem [ref=e265]: Paperbacks with interior pages that require a high concentration of ink to be printed.
+                - listitem [ref=e266]: Public domain content.
+                - listitem [ref=e267]: Coloring books
+                - listitem [ref=e268]: Content that is poorly translated.
+                - listitem [ref=e269]: Content that is rebranded or re-released with significant changes to the metadata, resulting in a confusing reader experience.
+                - listitem [ref=e270]:
+                  - text: Content that is excessively reused, recycled, or repeated within or across books.
+                  - table [ref=e271]:
+                    - rowgroup [ref=e272]:
+                      - row "Sport Cryptocurrency Cookbooks" [ref=e273]:
+                        - cell "Sport" [ref=e274]
+                        - cell "Cryptocurrency" [ref=e275]
+                        - cell "Cookbooks" [ref=e276]
+                      - row "Travel guide Bitcoin Keto" [ref=e277]:
+                        - cell "Travel guide" [ref=e278]
+                        - cell "Bitcoin" [ref=e279]
+                        - cell "Keto" [ref=e280]
+                      - row "Biographies Options trading Intermittent fasting" [ref=e281]:
+                        - cell "Biographies" [ref=e282]
+                        - cell "Options trading" [ref=e283]
+                        - cell "Intermittent fasting" [ref=e284]
+                      - row "Cryptography Python Plant-based" [ref=e285]:
+                        - cell "Cryptography" [ref=e286]
+                        - cell "Python" [ref=e287]
+                        - cell "Plant-based" [ref=e288]
+                      - row "Guided exercise NFTs Mediterranean" [ref=e289]:
+                        - cell "Guided exercise" [ref=e290]
+                        - cell "NFTs" [ref=e291]
+                        - cell "Mediterranean" [ref=e292]
+                      - row "Word scramble Workbooks Dark Psychology" [ref=e293]:
+                        - cell "Word scramble" [ref=e294]
+                        - cell "Workbooks" [ref=e295]
+                        - cell "Dark Psychology" [ref=e296]
+                      - row "Motivational quotations Handwriting practice Manipulation" [ref=e297]:
+                        - cell "Motivational quotations" [ref=e298]
+                        - cell "Handwriting practice" [ref=e299]
+                        - cell "Manipulation" [ref=e300]
+                      - row "Manifestation Scissor skills Mind control" [ref=e301]:
+                        - cell "Manifestation" [ref=e302]
+                        - cell "Scissor skills" [ref=e303]
+                        - cell "Mind control" [ref=e304]
+                      - row "Mindfulness Activity books Hypnosis" [ref=e305]:
+                        - cell "Mindfulness" [ref=e306]
+                        - cell "Activity books" [ref=e307]
+                        - cell "Hypnosis" [ref=e308]
+                      - row "Fitness & dieting Drawing books Narcissism" [ref=e309]:
+                        - cell "Fitness & dieting" [ref=e310]
+                        - cell "Drawing books" [ref=e311]
+                        - cell "Narcissism" [ref=e312]
+                      - row "chatGPT Puzzle books Crafting books" [ref=e313]:
+                        - cell "chatGPT" [ref=e314]
+                        - cell "Puzzle books" [ref=e315]
+                        - cell "Crafting books" [ref=e316]
+                      - row "Word search Trivia books Cricut" [ref=e317]:
+                        - cell "Word search" [ref=e318]
+                        - cell "Trivia books" [ref=e319]
+                        - cell "Cricut" [ref=e320]
+                      - row "Sudoku How-to books Knitting" [ref=e321]:
+                        - cell "Sudoku" [ref=e322]
+                        - cell "How-to books" [ref=e323]
+                        - cell "Knitting" [ref=e324]
+                      - row "Crossword Title count > 99 Crocheting" [ref=e325]:
+                        - cell "Crossword" [ref=e326]
+                        - cell "Title count > 99" [ref=e327]
+                        - cell "Crocheting" [ref=e328]
+                      - row "Maze Joke books Cross Stitch" [ref=e329]:
+                        - cell "Maze" [ref=e330]
+                        - cell "Joke books" [ref=e331]
+                        - cell "Cross Stitch" [ref=e332]
+            - listitem [ref=e333]: "Language: Paperbacks published in Hebrew, Yiddish and Japanese are not currently eligible for Expanded Distribution."
+            - listitem [ref=e334]: "Territories: You must have distribution rights in the US to enroll in Expanded Distribution US and you must have distribution rights in the UK to enroll in Expanded Distribution UK."
+            - listitem [ref=e335]:
+              - text: "Trim size: Trim size requirements depend on paper type. To find out which combinations of trim size, ink, and paper type are eligible for Expanded Distribution, see this chart:"
+              - table [ref=e336]:
+                - rowgroup [ref=e337]:
+                  - row "Trim Size Black ink and white paper Black ink and cream paper Premium color ink and white paper Standard color ink and white paper" [ref=e338]:
+                    - cell "Trim Size" [ref=e339]:
+                      - paragraph [ref=e340]:
+                        - strong [ref=e341]: Trim Size
+                    - cell "Black ink and white paper" [ref=e342]:
+                      - paragraph [ref=e343]:
+                        - strong [ref=e344]: Black ink and white paper
+                    - cell "Black ink and cream paper" [ref=e345]:
+                      - paragraph [ref=e346]:
+                        - strong [ref=e347]: Black ink and cream paper
+                    - cell "Premium color ink and white paper" [ref=e348]:
+                      - paragraph [ref=e349]:
+                        - strong [ref=e350]: Premium color ink and white paper
+                    - cell "Standard color ink and white paper" [ref=e351]:
+                      - paragraph [ref=e352]:
+                        - strong [ref=e353]: Standard color ink and white paper
+                  - row "5\" x 8\" (12.7 x 20.32 cm) Yes Yes No Yes" [ref=e354]:
+                    - cell "5\" x 8\" (12.7 x 20.32 cm)" [ref=e355]:
+                      - paragraph [ref=e356]: 5" x 8" (12.7 x 20.32 cm)
+                    - cell "Yes" [ref=e357]:
+                      - paragraph [ref=e358]: "Yes"
+                    - cell "Yes" [ref=e359]:
+                      - paragraph [ref=e360]: "Yes"
+                    - cell "No" [ref=e361]:
+                      - paragraph [ref=e362]: "No"
+                    - cell "Yes" [ref=e363]:
+                      - paragraph [ref=e364]: "Yes"
+                  - row "5.06\" x 7.81\" (12.85 x 19.84 cm) Yes No No Yes" [ref=e365]:
+                    - cell "5.06\" x 7.81\" (12.85 x 19.84 cm)" [ref=e366]:
+                      - paragraph [ref=e367]: 5.06" x 7.81" (12.85 x 19.84 cm)
+                    - cell "Yes" [ref=e368]:
+                      - paragraph [ref=e369]: "Yes"
+                    - cell "No" [ref=e370]:
+                      - paragraph [ref=e371]: "No"
+                    - cell "No" [ref=e372]:
+                      - paragraph [ref=e373]: "No"
+                    - cell "Yes" [ref=e374]:
+                      - paragraph [ref=e375]: "Yes"
+                  - row "5.25\" x 8\" (13.34 x 20.32 cm) Yes Yes No Yes" [ref=e376]:
+                    - cell "5.25\" x 8\" (13.34 x 20.32 cm)" [ref=e377]:
+                      - paragraph [ref=e378]: 5.25" x 8" (13.34 x 20.32 cm)
+                    - cell "Yes" [ref=e379]:
+                      - paragraph [ref=e380]: "Yes"
+                    - cell "Yes" [ref=e381]:
+                      - paragraph [ref=e382]: "Yes"
+                    - cell "No" [ref=e383]:
+                      - paragraph [ref=e384]: "No"
+                    - cell "Yes" [ref=e385]:
+                      - paragraph [ref=e386]: "Yes"
+                  - row "5.5\" x 8.5\" (13.97 x 21.59 cm) Yes Yes Yes Yes" [ref=e387]:
+                    - cell "5.5\" x 8.5\" (13.97 x 21.59 cm)" [ref=e388]:
+                      - paragraph [ref=e389]: 5.5" x 8.5" (13.97 x 21.59 cm)
+                    - cell "Yes" [ref=e390]:
+                      - paragraph [ref=e391]: "Yes"
+                    - cell "Yes" [ref=e392]:
+                      - paragraph [ref=e393]: "Yes"
+                    - cell "Yes" [ref=e394]:
+                      - paragraph [ref=e395]: "Yes"
+                    - cell "Yes" [ref=e396]:
+                      - paragraph [ref=e397]: "Yes"
+                  - row "6\" x 9\" (15.24 x 22.86 cm) Yes Yes Yes Yes" [ref=e398]:
+                    - cell "6\" x 9\" (15.24 x 22.86 cm)" [ref=e399]:
+                      - paragraph [ref=e400]: 6" x 9" (15.24 x 22.86 cm)
+                    - cell "Yes" [ref=e401]:
+                      - paragraph [ref=e402]: "Yes"
+                    - cell "Yes" [ref=e403]:
+                      - paragraph [ref=e404]: "Yes"
+                    - cell "Yes" [ref=e405]:
+                      - paragraph [ref=e406]: "Yes"
+                    - cell "Yes" [ref=e407]:
+                      - paragraph [ref=e408]: "Yes"
+                  - row "6.14\" x 9.21\" (15.6 x 23.39 cm) Yes No Yes Yes" [ref=e409]:
+                    - cell "6.14\" x 9.21\" (15.6 x 23.39 cm)" [ref=e410]:
+                      - paragraph [ref=e411]: 6.14" x 9.21" (15.6 x 23.39 cm)
+                    - cell "Yes" [ref=e412]:
+                      - paragraph [ref=e413]: "Yes"
+                    - cell "No" [ref=e414]:
+                      - paragraph [ref=e415]: "No"
+                    - cell "Yes" [ref=e416]:
+                      - paragraph [ref=e417]: "Yes"
+                    - cell "Yes" [ref=e418]:
+                      - paragraph [ref=e419]: "Yes"
+                  - row "6.69\" x 9.61\" (16.99 x 24.4 cm) Yes No No Yes" [ref=e420]:
+                    - cell "6.69\" x 9.61\" (16.99 x 24.4 cm)" [ref=e421]:
+                      - paragraph [ref=e422]: 6.69" x 9.61" (16.99 x 24.4 cm)
+                    - cell "Yes" [ref=e423]:
+                      - paragraph [ref=e424]: "Yes"
+                    - cell "No" [ref=e425]:
+                      - paragraph [ref=e426]: "No"
+                    - cell "No" [ref=e427]:
+                      - paragraph [ref=e428]: "No"
+                    - cell "Yes" [ref=e429]:
+                      - paragraph [ref=e430]: "Yes"
+                  - row "7\" x 10\" (17.78 x 25.4 cm) Yes No Yes Yes" [ref=e431]:
+                    - cell "7\" x 10\" (17.78 x 25.4 cm)" [ref=e432]:
+                      - paragraph [ref=e433]: 7" x 10" (17.78 x 25.4 cm)
+                    - cell "Yes" [ref=e434]:
+                      - paragraph [ref=e435]: "Yes"
+                    - cell "No" [ref=e436]:
+                      - paragraph [ref=e437]: "No"
+                    - cell "Yes" [ref=e438]:
+                      - paragraph [ref=e439]: "Yes"
+                    - cell "Yes" [ref=e440]:
+                      - paragraph [ref=e441]: "Yes"
+                  - row "7.44\" x 9.69\" (18.9 x 24.61 cm) Yes No No Yes" [ref=e442]:
+                    - cell "7.44\" x 9.69\" (18.9 x 24.61 cm)" [ref=e443]:
+                      - paragraph [ref=e444]: 7.44" x 9.69" (18.9 x 24.61 cm)
+                    - cell "Yes" [ref=e445]:
+                      - paragraph [ref=e446]: "Yes"
+                    - cell "No" [ref=e447]:
+                      - paragraph [ref=e448]: "No"
+                    - cell "No" [ref=e449]:
+                      - paragraph [ref=e450]: "No"
+                    - cell "Yes" [ref=e451]:
+                      - paragraph [ref=e452]: "Yes"
+                  - row "7.5\" x 9.25\" (19.05 x 23.5 cm) Yes No No Yes" [ref=e453]:
+                    - cell "7.5\" x 9.25\" (19.05 x 23.5 cm)" [ref=e454]:
+                      - paragraph [ref=e455]: 7.5" x 9.25" (19.05 x 23.5 cm)
+                    - cell "Yes" [ref=e456]:
+                      - paragraph [ref=e457]: "Yes"
+                    - cell "No" [ref=e458]:
+                      - paragraph [ref=e459]: "No"
+                    - cell "No" [ref=e460]:
+                      - paragraph [ref=e461]: "No"
+                    - cell "Yes" [ref=e462]:
+                      - paragraph [ref=e463]: "Yes"
+                  - row "8\" x 10\" (20.32 x 25.4 cm) Yes No Yes Yes" [ref=e464]:
+                    - cell "8\" x 10\" (20.32 x 25.4 cm)" [ref=e465]:
+                      - paragraph [ref=e466]: 8" x 10" (20.32 x 25.4 cm)
+                    - cell "Yes" [ref=e467]:
+                      - paragraph [ref=e468]: "Yes"
+                    - cell "No" [ref=e469]:
+                      - paragraph [ref=e470]: "No"
+                    - cell "Yes" [ref=e471]:
+                      - paragraph [ref=e472]: "Yes"
+                    - cell "Yes" [ref=e473]:
+                      - paragraph [ref=e474]: "Yes"
+                  - row "8.25\" x 6\" (20.96 x 15.24 cm) No No No No" [ref=e475]:
+                    - cell "8.25\" x 6\" (20.96 x 15.24 cm)" [ref=e476]:
+                      - paragraph [ref=e477]: 8.25" x 6" (20.96 x 15.24 cm)
+                    - cell "No" [ref=e478]:
+                      - paragraph [ref=e479]: "No"
+                    - cell "No" [ref=e480]:
+                      - paragraph [ref=e481]: "No"
+                    - cell "No" [ref=e482]:
+                      - paragraph [ref=e483]: "No"
+                    - cell "No" [ref=e484]:
+                      - paragraph [ref=e485]: "No"
+                  - row "8.25\" x 11\" (20.96 x 27.94 cm) No No No No" [ref=e486]:
+                    - cell "8.25\" x 11\" (20.96 x 27.94 cm)" [ref=e487]:
+                      - paragraph [ref=e488]: 8.25" x 11" (20.96 x 27.94 cm)
+                    - cell "No" [ref=e489]:
+                      - paragraph [ref=e490]: "No"
+                    - cell "No" [ref=e491]:
+                      - paragraph [ref=e492]: "No"
+                    - cell "No" [ref=e493]:
+                      - paragraph [ref=e494]: "No"
+                    - cell "No" [ref=e495]:
+                      - paragraph [ref=e496]: "No"
+                  - row "8.25\" x 8.25\" (20.96 x 20.96 cm) No No No No" [ref=e497]:
+                    - cell "8.25\" x 8.25\" (20.96 x 20.96 cm)" [ref=e498]:
+                      - paragraph [ref=e499]: 8.25" x 8.25" (20.96 x 20.96 cm)
+                    - cell "No" [ref=e500]:
+                      - paragraph [ref=e501]: "No"
+                    - cell "No" [ref=e502]:
+                      - paragraph [ref=e503]: "No"
+                    - cell "No" [ref=e504]:
+                      - paragraph [ref=e505]: "No"
+                    - cell "No" [ref=e506]:
+                      - paragraph [ref=e507]: "No"
+                  - row "8.5\" x 8.5\" (21.59 x 21.59 cm) No No Yes Yes" [ref=e508]:
+                    - cell "8.5\" x 8.5\" (21.59 x 21.59 cm)" [ref=e509]:
+                      - paragraph [ref=e510]: 8.5" x 8.5" (21.59 x 21.59 cm)
+                    - cell "No" [ref=e511]:
+                      - paragraph [ref=e512]: "No"
+                    - cell "No" [ref=e513]:
+                      - paragraph [ref=e514]: "No"
+                    - cell "Yes" [ref=e515]:
+                      - paragraph [ref=e516]: "Yes"
+                    - cell "Yes" [ref=e517]:
+                      - paragraph [ref=e518]: "Yes"
+                  - row "8.5\" x 11\" (21.59 x 27.94 cm) Yes No Yes Yes" [ref=e519]:
+                    - cell "8.5\" x 11\" (21.59 x 27.94 cm)" [ref=e520]:
+                      - paragraph [ref=e521]: 8.5" x 11" (21.59 x 27.94 cm)
+                    - cell "Yes" [ref=e522]:
+                      - paragraph [ref=e523]: "Yes"
+                    - cell "No" [ref=e524]:
+                      - paragraph [ref=e525]: "No"
+                    - cell "Yes" [ref=e526]:
+                      - paragraph [ref=e527]: "Yes"
+                    - cell "Yes" [ref=e528]:
+                      - paragraph [ref=e529]: "Yes"
+          - separator [ref=e530]
+          - heading "Royalties" [level=3] [ref=e531]
+          - text: If you enroll your paperback in Expanded Distribution, the royalty rate is 40% of the book's list price effective in the distribution channel at the time of purchase, minus printing costs, applicable taxes, and withholding.
+          - text: "To find out the estimated royalty for a paperback you've enrolled in Expanded Distribution:"
+          - list [ref=e532]:
+            - listitem [ref=e533]:
+              - text: Go to your
+              - link "Bookshelf" [ref=e534] [cursor=pointer]:
+                - /url: https://kdp.amazon.com/bookshelf
+              - text: .
+            - listitem [ref=e535]: Click the ellipsis button ("...") next to your book and choose Edit paperback rights & pricing. For published paperbacks, choose Edit print book pricing.
+            - listitem [ref=e536]: Choose the territories for which you hold distribution rights.
+            - listitem [ref=e537]: Enter a list price and see how the pricing grid automatically updates the printing cost and estimated royalty.
+          - paragraph
+          - text: Learn more about
+          - link "paperback royalties" [ref=e538] [cursor=pointer]:
+            - /url: /help?topicId=G201834330
+          - text: .
+          - separator [ref=e539]
+          - heading "Reporting and payment" [level=3] [ref=e540]
+          - text: Expanded Distribution sales update in
+          - link "KDP reports" [ref=e541] [cursor=pointer]:
+            - /url: https://kdp.amazon.com/reports
+          - text: as a separate line item by each available currency for each available marketplace. Royalties for Expanded Distribution units update approximately 30 days after the end of the month in which the sale occurred. Expanded Distribution royalties are paid approximately 60 days after the end of the month in which our distributors report their sales.
+          - separator [ref=e542]
+          - heading "Enroll/Unenroll your paperback" [level=3] [ref=e543]
+          - list [ref=e544]:
+            - listitem [ref=e545]:
+              - text: Go to your
+              - link "KDP Bookshelf" [ref=e546] [cursor=pointer]:
+                - /url: https://kdp.amazon.com/bookshelf
+              - text: .
+            - listitem [ref=e547]: Click the ellipsis button ("…") next to the book you want to enroll.
+            - listitem [ref=e548]: Choose Edit paperback rights & pricing. For published paperbacks, choose Edit print book pricing.
+            - listitem [ref=e549]: In the "Royalty and Pricing" section, check the Expanded Distribution box for each available marketplace. To unenroll your titles, uncheck these boxes as desired.
+            - listitem [ref=e550]: When you finish setting your price, click Publish Your Paperback Book to save your changes. Note that checking/uncheking the box alone won't save your changes.
+          - text: If you check the Expanded Distribution box but do not click on publish, the title has not yet been enrolled in Expanded Distribution. Once the publish button is selected, and the status updates to Live, the enrollment process has begun.
+          - text: Refer to the information below for timelines after enrolling.
+          - separator [ref=e551]
+          - heading "Timelines" [level=3] [ref=e552]
+          - text: After your paperback is accepted in Expanded Distribution, it can take up to eight weeks for the book to become available for booksellers and libraries to order. Enrolling your paperback in Expanded Distribution doesn't guarantee it will be accepted by distributors or ordered by a particular bookseller and library.
+          - text: If you change your book details, content, or pricing, it can take up to eight weeks for the information to update through Expanded Distribution. Your book will still be available, but it will have the previous information until the information is updated.
+          - text: Expanded Distribution doesn't reflect changes in real time. This is because distributors, booksellers, and libraries update their information at different times. You may see differences in your book details, content, and pricing on other websites until they update the information.
+          - separator [ref=e553]
+          - heading "Manufacturing differences" [level=3] [ref=e554]
+          - text: Paperbacks sold through the Expanded Distribution channels might be manufactured by third parties. There may be minor differences in manufacturing (e.g., paper thickness, color shade, etc.).
+          - generic [ref=e557]:
+            - separator [ref=e558]
+            - heading "Did this page answer your question? Yes | No" [level=3] [ref=e559]:
+              - text: Did this page answer your question?
+              - link "Yes" [ref=e560] [cursor=pointer]:
+                - /url: https://amazoninteu.qualtrics.com/jfe/form/SV_5BV2QL99y1sMFi6
+              - text: "|"
+              - link "No" [ref=e561] [cursor=pointer]:
+                - /url: https://amazoninteu.qualtrics.com/jfe/form/SV_cYDamgMbOeuGctw
+            - text: This survey is hosted by Qualtrics, so you'll visit their site to fill it out.
+  - generic [ref=e562]:
+    - generic [ref=e564]:
+      - generic:
+        - generic [ref=e571]:
+          - paragraph [ref=e575]:
+            - generic [ref=e576]:
+              - text: Make more money and reach more readers through Kindle Unlimited.
+              - link "Learn More" [ref=e577] [cursor=pointer]:
+                - /url: https://kdp.amazon.com/en_US/select
+          - img "KDP Select logo" [ref=e578]
+        - generic [ref=e586]:
+          - paragraph [ref=e588]: Total KDP Select Author Earnings
+          - generic [ref=e590]:
+            - paragraph [ref=e592]: February 2026
+            - paragraph [ref=e594]: •
+            - paragraph [ref=e596]: $61.7 Million
+    - generic [ref=e597]:
+      - link "Amazon Kindle logo" [ref=e599] [cursor=pointer]:
+        - /url: http://www.amazon.com
+        - img "Amazon Kindle logo" [ref=e600]
+      - generic [ref=e601]:
+        - text: © 1996-2026, Amazon.com, Inc. or its affiliates. All Rights Reserved.
+        - text: Amazon and Kindle are trademarks of Amazon.com Inc. or its affiliates.
+      - link "Kindle Direct Publishing on Facebook, opens in a new window." [ref=e604] [cursor=pointer]:
+        - /url: https://www.facebook.com/KindleDirectPublishing
+      - link "Kindle Direct Publishing on X, opens in a new window." [ref=e607] [cursor=pointer]:
+        - /url: https://twitter.com/AmazonKDP
+      - link "Kindle Direct Publishing on Instagram, opens in a new window." [ref=e610] [cursor=pointer]:
+        - /url: https://www.instagram.com/amazonkdp?igsh=cmxubTlzbTAwdDl5
+      - generic [ref=e612]:
+        - link "KDP Select Earn more money and reach new readers" [ref=e614] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/select?ref_=kdp_kdp_TAC_FOOT_kdps
+          - generic [ref=e615]: KDP Select
+          - text: Earn more money and
+          - text: reach new readers
+        - link "KDP Community Connect with experts and fellow authors" [ref=e617] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+          - generic [ref=e618]: KDP Community
+          - text: Connect with experts
+          - text: and fellow authors
+        - link "CreateSpace Indie print publishing made easy" [ref=e620] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/createspace-transfer
+          - generic [ref=e621]: CreateSpace
+          - text: Indie print publishing
+          - text: made easy
+        - link "ACX Indie audiobook publishing made easy" [ref=e623] [cursor=pointer]:
+          - /url: https://www.acx.com/?utm_source=KDP&utm_medium=w&utm_campaign=home
+          - generic [ref=e624]: ACX
+          - text: Indie audiobook publishing
+          - text: made easy
+    - generic [ref=e626]:
+      - link "KDP Terms and Conditions" [ref=e627] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/terms-and-conditions?ref_=kdp_kdp_TAC_FOOT_tac
+      - text: "|"
+      - link "Privacy Notice" [ref=e628] [cursor=pointer]:
+        - /url: https://www.amazon.com/gp/help/customer/display.html?ie=UTF8&nodeId=468496
+      - text: "|"
+      - link "Conditions of Use" [ref=e629] [cursor=pointer]:
+        - /url: http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088
+      - text: "|"
+      - link "Contact Us" [ref=e630] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/contact-us?ref_=kdp_kdp_TAC_FOOT_cu
+      - text: "|"
+      - link "Join Our Team" [ref=e631] [cursor=pointer]:
+        - /url: https://www.amazon.jobs/en/teams/author-publisher-experience
+      - text: "|"
+      - link "kdp.amazon.co.jp" [ref=e632] [cursor=pointer]:
+        - /url: https://kdp.amazon.co.jp/

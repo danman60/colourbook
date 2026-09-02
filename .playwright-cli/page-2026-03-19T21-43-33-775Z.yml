@@ -1,0 +1,52 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - button "Skip to content" [ref=e3] [cursor=pointer]:
+      - generic [ref=e5]: Skip to content
+    - generic [ref=e6]:
+      - link "Back to Bing search" [ref=e7] [cursor=pointer]:
+        - /url: /?FORM=Z9FD1
+        - heading "Back to Bing search" [level=1] [ref=e8]
+      - search [ref=e9]:
+        - button "Search" [ref=e12] [cursor=pointer]
+        - searchbox "Enter your search here - Search suggestions will show as you type" [ref=e13]: gelato print on demand coloring book pricing cost per book
+        - button "Search using an image" [ref=e16] [cursor=pointer]
+    - complementary "Account Rewards and Preferences" [ref=e18]:
+      - button "Microsoft Rewards"
+      - link "Sign in" [ref=e19] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - generic "Sign in" [ref=e20]
+    - navigation "Search Filter" [ref=e21]:
+      - list [ref=e22]:
+        - listitem [ref=e23]:
+          - link "All" [ref=e24] [cursor=pointer]:
+            - /url: /?scope=web&FORM=HDRSC1
+        - listitem [ref=e25]:
+          - link "Search" [ref=e26] [cursor=pointer]:
+            - /url: /copilotsearch?q=gelato+print+on+demand+coloring+book+pricing+cost+per+book&FORM=CSSCOP
+            - img [ref=e27]
+            - text: Search
+        - listitem [ref=e29]:
+          - link "Images" [ref=e30] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=17f926fb0ba5d441514753c4b4c4a940dfeb12df7b7298a4e8ae2b92eaa1a171JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3bfb9a58-b6a1-66d6-334b-8d79b7836719&u=a1L2ltYWdlcy9zZWFyY2g_cT1nZWxhdG8rcHJpbnQrb24rZGVtYW5kK2NvbG9yaW5nK2Jvb2srcHJpY2luZytjb3N0K3Blcitib29rJkZPUk09SERSU0My&ntb=1
+        - listitem [ref=e31]:
+          - link "Videos" [ref=e32] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=8d5730eac2691469de33f22a91b284467f4fca9a909f9b99cb8654d52f553c30JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3bfb9a58-b6a1-66d6-334b-8d79b7836719&u=a1L3ZpZGVvcy9zZWFyY2g_cT1nZWxhdG8rcHJpbnQrb24rZGVtYW5kK2NvbG9yaW5nK2Jvb2srcHJpY2luZytjb3N0K3Blcitib29rJkZPUk09SERSU0Mz&ntb=1
+        - listitem [ref=e33]:
+          - link "Maps" [ref=e34] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=71774e1fc82bbb5313a4ab72441084d4c0d40be4769695c526beea0bec03abd4JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3bfb9a58-b6a1-66d6-334b-8d79b7836719&u=a1L21hcHM_cT1nZWxhdG8rcHJpbnQrb24rZGVtYW5kK2NvbG9yaW5nK2Jvb2srcHJpY2luZytjb3N0K3Blcitib29rJkZPUk09SERSU0M0&ntb=1
+        - listitem [ref=e35]:
+          - link "News" [ref=e36] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=0ceea2ec995c6b69dc8daf21cf799a1444c27d0855adfc2c98ea311a60e1cc6dJmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3bfb9a58-b6a1-66d6-334b-8d79b7836719&u=a1L25ld3Mvc2VhcmNoP3E9Z2VsYXRvK3ByaW50K29uK2RlbWFuZCtjb2xvcmluZytib29rK3ByaWNpbmcrY29zdCtwZXIrYm9vayZGT1JNPUhEUlNDNg&ntb=1
+        - listitem [ref=e37]:
+          - button "More" [ref=e38] [cursor=pointer]:
+            - img [ref=e40]
+            - text: More
+  - contentinfo "Footer" [ref=e42]:
+    - generic [ref=e43]:
+      - list:
+        - listitem [ref=e44]:
+          - link "Privacy" [ref=e45] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=d2262242d110a713c9fc0e7c22c1ca9b0065507946a78966bd72dfb929721436JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3bfb9a58-b6a1-66d6-334b-8d79b7836719&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1
+        - listitem [ref=e46]:
+          - link "Terms" [ref=e47] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=6c7494c6fc14e1e5bde641987d338e37d1560dd5822964d63c343e52599b79b0JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3bfb9a58-b6a1-66d6-334b-8d79b7836719&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1

@@ -1,0 +1,695 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e9]:
+      - button "English" [ref=e11] [cursor=pointer]: English
+      - text: "|"
+      - link "Help" [ref=e13] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/help?ref_=kdp_kdp_TAC_TN_help
+      - text: "|"
+      - link "Sign in" [ref=e14] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin?ref_=kdp_kdp_TAC_TN_si
+      - text: "|"
+      - button "Give Feedback" [ref=e17] [cursor=pointer]: Give Feedback
+    - separator [ref=e19]
+    - generic [ref=e21]:
+      - link [ref=e23] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin
+      - generic [ref=e25]:
+        - link "Bookshelf" [ref=e26] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/bookshelf?ref_=kdp_kdp_TAC_TN_bs
+        - text: "|"
+        - link "Reports" [ref=e27] [cursor=pointer]:
+          - /url: https://kdpreports.amazon.com/
+        - text: "|"
+        - link "Community" [ref=e28] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+        - text: "|"
+        - link "Marketing" [ref=e29] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/marketing/manager?ref_=kdp_kdp_TAC_TN_mk
+  - generic [ref=e33]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - heading "Help Topics" [level=3] [ref=e39]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - generic [ref=e44]:
+              - text: Help
+              - list [ref=e45]:
+                - listitem [ref=e46]:
+                  - link "KDP Help Center Home" [ref=e48] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634280
+          - listitem [ref=e49]:
+            - generic [ref=e50]:
+              - text: Account & Taxes
+              - list [ref=e51]:
+                - listitem [ref=e52]:
+                  - link "Set up your KDP account" [ref=e54] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHASDBMPJDXLKXBC
+                - listitem [ref=e55]:
+                  - link "CreateSpace Account" [ref=e57] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GSJULX3WGP36HQ3R
+                - listitem [ref=e58]:
+                  - link "Tax Information" [ref=e60] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723290
+          - listitem [ref=e61]:
+            - generic [ref=e62]:
+              - text: Book Formatting
+              - list [ref=e63]:
+                - listitem [ref=e64]:
+                  - link "Format Your Paperback" [ref=e66] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201834190
+                - listitem [ref=e67]:
+                  - link "Format Your Hardcover" [ref=e69] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GKYZRXFBZH2LDXAK
+                - listitem [ref=e70]:
+                  - link "Format Your eBook" [ref=e72] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723130
+                - listitem [ref=e73]:
+                  - link "Tools and Resources" [ref=e75] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723100
+          - listitem [ref=e76]:
+            - generic [ref=e77]:
+              - text: KDP Publishing
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Start publishing with KDP" [ref=e81] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHKDSCW2KQ3K4UU4
+                - listitem [ref=e82]:
+                  - generic [ref=e83]:
+                    - link "Create a Book" [ref=e84] [cursor=pointer]:
+                      - /url: /en_US/help/topic/G202172740
+                    - list [ref=e85]:
+                      - listitem [ref=e86]:
+                        - link "Book Detail Resources" [ref=e88] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202105800
+                      - listitem [ref=e89]:
+                        - link "Release Date Options" [ref=e91] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GZUV7SNV728WT4QE
+                      - listitem [ref=e92]:
+                        - link "Upload Book Resources" [ref=e94] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202175860
+                      - listitem [ref=e95]:
+                        - link "Pricing Resources" [ref=e97] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G201723080
+                      - listitem [ref=e98]:
+                        - link "Timelines" [ref=e100] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202173620
+                      - listitem [ref=e101]:
+                        - link "Book Status" [ref=e103] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G200627450
+                      - listitem [ref=e104]:
+                        - link "Low-Content Books" [ref=e106] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GGE5T76TWKA85DJM
+                - listitem [ref=e107]:
+                  - link "Hardcover" [ref=e109] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GAVW3FZZAKA2KY3B
+                - listitem [ref=e110]:
+                  - link "Start a Book Series" [ref=e112] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GMFKBUS43QQ5AJ5A
+          - listitem [ref=e113]:
+            - generic [ref=e114]:
+              - text: Orders & Book Copies
+              - list [ref=e115]:
+                - listitem [ref=e116]:
+                  - link "Proof and Author Copies" [ref=e118] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G7BBN68RYX5UMDZF
+          - listitem [ref=e119]:
+            - generic [ref=e120]:
+              - text: Amazon Store & Detail Page
+              - list [ref=e121]:
+                - listitem [ref=e122]:
+                  - link "KDP Categories" [ref=e124] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652170
+                - listitem [ref=e125]:
+                  - link "Read Sample (Look Inside the Book)" [ref=e127] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644250
+                - listitem [ref=e128]:
+                  - link "Customer Reviews" [ref=e130] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202101910
+                - listitem [ref=e131]:
+                  - link "Search Results" [ref=e133] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GATLM5TG2NFRXQ89
+                - listitem [ref=e134]:
+                  - link "Link Your Books Together" [ref=e136] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652220
+                - listitem [ref=e137]:
+                  - link "Sales Ranking" [ref=e139] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201648140
+                - listitem [ref=e140]:
+                  - link "Book Trends Data" [ref=e142] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G3WC49TM63DUM4VW
+                - listitem [ref=e143]:
+                  - link "Recaps" [ref=e145] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHY9YRK5N6ZQJTNJ
+          - listitem [ref=e146]:
+            - generic [ref=e147]:
+              - text: Marketing & Distribution
+              - list [ref=e148]:
+                - listitem [ref=e149]:
+                  - link "Guidelines for use of the Available at Amazon Badge by KDP Publishers" [ref=e151] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G9WES4WJAC3GUVSV
+                - listitem [ref=e152]:
+                  - link "Ways to Promote Your Book" [ref=e154] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQSKV8L8EM6APYHN
+                - listitem [ref=e155]:
+                  - link "KDP Select" [ref=e157] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200798990
+                - listitem [ref=e158]:
+                  - link "Author Central" [ref=e160] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644310
+                - listitem [ref=e161]:
+                  - link "A+ Content" [ref=e163] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHL7P99B7AA543CN
+                - listitem [ref=e164]:
+                  - link "Advertising for KDP books" [ref=e166] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201499010
+                - listitem [ref=e167]:
+                  - link "Expanded Distribution" [ref=e169] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQTT4W3T5AYK7L45
+                - listitem [ref=e170]:
+                  - link "Merchandising Tips" [ref=e172] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200673650
+                - listitem [ref=e173]:
+                  - link "Nominate Your eBook for a Promotion (Beta)" [ref=e175] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHNKT7V426GVDM3G
+          - listitem [ref=e176]:
+            - generic [ref=e177]:
+              - text: Book Updates
+              - list [ref=e178]:
+                - listitem [ref=e179]:
+                  - link "Update Your Book" [ref=e181] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GBMC3A6JNGW9DU7X
+          - listitem [ref=e182]:
+            - generic [ref=e183]:
+              - text: Payments & Reports
+              - list [ref=e184]:
+                - listitem [ref=e185]:
+                  - link "Royalties" [ref=e187] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202181110
+                - listitem [ref=e188]:
+                  - link "KDP Reports" [ref=e190] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GVTTXHKHVPAPBEDQ
+                - listitem [ref=e191]:
+                  - link "KDP Payments" [ref=e193] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200641050
+          - listitem [ref=e194]:
+            - generic [ref=e195]:
+              - text: Legal & Content Guidelines
+              - list [ref=e196]:
+                - listitem [ref=e197]:
+                  - link "Kindle Direct Publishing Terms and Conditions" [ref=e199] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200627430
+                - listitem [ref=e200]:
+                  - link "Program Policies" [ref=e202] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634540
+          - listitem [ref=e203]:
+            - generic [ref=e204]:
+              - text: User Guides
+              - list [ref=e205]:
+                - listitem [ref=e206]:
+                  - link "Kindle Publishing Guidelines" [ref=e208] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GU72M65VRFPH43L6
+                - listitem [ref=e209]:
+                  - link "KDP Jumpstart" [ref=e211] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202187740
+                - listitem [ref=e212]:
+                  - link "KDP University" [ref=e214] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200783400
+      - generic [ref=e215]:
+        - heading "Contact Us" [level=3] [ref=e218]
+        - generic [ref=e220]:
+          - paragraph [ref=e221]: Have feedback? Can't find your answer in our Help pages?
+          - link "Contact Us" [ref=e224] [cursor=pointer]:
+            - /url: /en_US/contact-us
+    - generic [ref=e226]:
+      - generic [ref=e232]:
+        - searchbox "Topic or Keyword" [ref=e236]
+        - generic [ref=e240] [cursor=pointer]:
+          - button "Search Help" [ref=e241]
+          - generic [ref=e242]: Search Help
+      - generic [ref=e243]:
+        - text: KDP Publishing
+        - link "Create a Book" [ref=e245] [cursor=pointer]:
+          - /url: /en_US/help/topic/G202172740
+        - link "Timelines" [ref=e247] [cursor=pointer]:
+          - /url: /en_US/help/topic/G202173620
+      - generic [ref=e249]:
+        - heading "Timelines" [level=2] [ref=e250]
+        - generic [ref=e254]:
+          - text: Once you’ve submitted your book or update for publication, it takes 3 to 10 business days for your book or update to be Live on Amazon. The time it takes to publish depends on the book type.
+          - text: "Note: The timelines listed below are estimates only. Technical delays occasionally change the exact time by a few minutes to several hours, but in rare cases the difference may be longer."
+          - table [ref=e255]:
+            - rowgroup [ref=e256]:
+              - row "Contents eBooks New publications Updates to published books KDP Select Pre-orders Advertising Gifting Paperback and hardcover New publications Updates to published books Release Date Advertising Series" [ref=e257]:
+                - cell "Contents eBooks New publications Updates to published books KDP Select Pre-orders Advertising Gifting Paperback and hardcover New publications Updates to published books Release Date Advertising Series" [ref=e258]:
+                  - generic [ref=e261]:
+                    - heading "Contents" [level=3] [ref=e262]
+                    - separator [ref=e263]
+                    - list [ref=e264]:
+                      - listitem [ref=e265]:
+                        - link "eBooks" [ref=e266] [cursor=pointer]:
+                          - /url: "#ebooks"
+                        - list [ref=e267]:
+                          - listitem [ref=e268]:
+                            - link "New publications" [ref=e269] [cursor=pointer]:
+                              - /url: "#new_ebooks"
+                          - listitem [ref=e270]:
+                            - link "Updates to published books" [ref=e271] [cursor=pointer]:
+                              - /url: "#ebook_updates"
+                          - listitem [ref=e272]:
+                            - link "KDP Select" [ref=e273] [cursor=pointer]:
+                              - /url: "#select"
+                          - listitem [ref=e274]:
+                            - link "Pre-orders" [ref=e275] [cursor=pointer]:
+                              - /url: "#preorders"
+                          - listitem [ref=e276]:
+                            - link "Advertising" [ref=e277] [cursor=pointer]:
+                              - /url: "#ebook_ads"
+                          - listitem [ref=e278]:
+                            - link "Gifting" [ref=e279] [cursor=pointer]:
+                              - /url: "#gifting"
+                      - listitem [ref=e280]:
+                        - link "Paperback and hardcover" [ref=e281] [cursor=pointer]:
+                          - /url: "#paperbacks"
+                        - list [ref=e282]:
+                          - listitem [ref=e283]:
+                            - link "New publications" [ref=e284] [cursor=pointer]:
+                              - /url: "#new_paperbacks"
+                          - listitem [ref=e285]:
+                            - link "Updates to published books" [ref=e286] [cursor=pointer]:
+                              - /url: "#paperback_updates"
+                          - listitem [ref=e287]:
+                            - link "Release Date" [ref=e288] [cursor=pointer]:
+                              - /url: "#releasedate"
+                          - listitem [ref=e289]:
+                            - link "Advertising" [ref=e290] [cursor=pointer]:
+                              - /url: "#paperback_ads"
+                      - listitem [ref=e291]:
+                        - link "Series" [ref=e292] [cursor=pointer]:
+                          - /url: "#series"
+                - cell [ref=e293]
+          - separator [ref=e294]
+          - heading "eBooks" [level=3] [ref=e295]
+          - heading "New publications" [level=4] [ref=e296]: New publications
+          - table [ref=e297]:
+            - rowgroup [ref=e298]:
+              - row "When will... Timeline" [ref=e299]:
+                - columnheader "When will..." [ref=e300]:
+                  - strong [ref=e301]: When will...
+                - columnheader "Timeline" [ref=e302]:
+                  - strong [ref=e303]: Timeline
+            - rowgroup [ref=e304]:
+              - row "My eBook’s detail page appear? Up to 72 hours" [ref=e305]:
+                - cell "My eBook’s detail page appear?" [ref=e306]
+                - cell "Up to 72 hours" [ref=e307]
+              - row "My cover thumbnail appear on the detail page? Up to 72 hours" [ref=e308]:
+                - cell "My cover thumbnail appear on the detail page?" [ref=e309]
+                - cell "Up to 72 hours" [ref=e310]
+              - row "My eBook be linked to the paperback or hardcover edition? 48 hours to 1 week after each edition is live*" [ref=e311]:
+                - cell "My eBook be linked to the paperback or hardcover edition?" [ref=e312]
+                - cell "48 hours to 1 week after each edition is live*" [ref=e313]
+              - row "My eBook's \"Read Sample\" (Look Inside The Book) feature be available? 7–8 business days" [ref=e314]:
+                - cell "My eBook's \"Read Sample\" (Look Inside The Book) feature be available?" [ref=e315]
+                - cell "7–8 business days" [ref=e316]
+              - row "My book be displayed in search results? Up to 72 hours after your book is live" [ref=e317]:
+                - cell "My book be displayed in search results?" [ref=e318]
+                - cell "Up to 72 hours after your book is live" [ref=e319]
+          - paragraph [ref=e320]: "*It usually takes 3–5 days for customer reviews to be copied from the paperback or hardcover edition to the eBook edition."
+          - heading "Updates to published books" [level=4] [ref=e321]: Updates to published books
+          - table [ref=e322]:
+            - rowgroup [ref=e323]:
+              - row "When will... Timeline" [ref=e324]:
+                - columnheader "When will..." [ref=e325]:
+                  - strong [ref=e326]: When will...
+                - columnheader "Timeline" [ref=e327]:
+                  - strong [ref=e328]: Timeline
+            - rowgroup [ref=e329]:
+              - row "Updates to my author name (contributors), title, description, publisher, ISBN, keywords appear? 48 hours" [ref=e330]:
+                - cell "Updates to my author name (contributors), title, description, publisher, ISBN, keywords appear?" [ref=e331]
+                - cell "48 hours" [ref=e332]
+              - row "Updates to my categories appear? 72 hours*" [ref=e333]:
+                - cell "Updates to my categories appear?" [ref=e334]
+                - cell "72 hours*" [ref=e335]
+              - row "Updates to my eBook manuscript appear? 72 hours**" [ref=e336]:
+                - cell "Updates to my eBook manuscript appear?" [ref=e337]
+                - cell "72 hours**" [ref=e338]
+              - row "Updates to my eBook cover appear? 72 hours" [ref=e339]:
+                - cell "Updates to my eBook cover appear?" [ref=e340]
+                - cell "72 hours" [ref=e341]
+              - row "My eBook's \"Read Sample\" (Look Inside The Book) feature be updated? 7-8 business days" [ref=e342]:
+                - cell "My eBook's \"Read Sample\" (Look Inside The Book) feature be updated?" [ref=e343]
+                - cell "7-8 business days" [ref=e344]
+              - row "Updates to my list price appear? 24 hours" [ref=e345]:
+                - cell "Updates to my list price appear?" [ref=e346]
+                - cell "24 hours" [ref=e347]
+              - row "My unpublished eBook become unavailable for purchase? 24–72 hours" [ref=e348]:
+                - cell "My unpublished eBook become unavailable for purchase?" [ref=e349]
+                - cell "24–72 hours" [ref=e350]
+              - row "My unpublished eBook become unsearchable on Amazon? Minimum of one week" [ref=e351]:
+                - cell "My unpublished eBook become unsearchable on Amazon?" [ref=e352]
+                - cell "Minimum of one week" [ref=e353]
+              - row "My republished eBook be available for purchase? 12 hours for titles in English; 48 hours for titles in other languages" [ref=e354]:
+                - cell "My republished eBook be available for purchase?" [ref=e355]
+                - cell "12 hours for titles in English; 48 hours for titles in other languages" [ref=e356]
+              - row "Updates to sales rank appear? Rank is updated hourly but may take 24–48 hours to appear after the first completed sale.*" [ref=e357]:
+                - cell "Updates to sales rank appear?" [ref=e358]
+                - cell "Rank is updated hourly but may take 24–48 hours to appear after the first completed sale.*" [ref=e359]
+          - text: "*When categories are changed, sales rank updates can take up to 1 week to update on the website."
+          - text: "**Updated manuscript content will be available in the \"Read Sample\" (Look Inside The Book) feature within 7 business days after you make the changes."
+          - text: "***Due to Whispersync processing, eBooks with associated Audible audiobooks can take up to 7 days to go live."
+          - paragraph
+          - heading "KDP Select" [level=4] [ref=e360]: KDP Select
+          - table [ref=e361]:
+            - rowgroup [ref=e362]:
+              - row "When will... Timeline" [ref=e363]:
+                - columnheader "When will..." [ref=e364]:
+                  - strong [ref=e365]: When will...
+                - columnheader "Timeline" [ref=e366]:
+                  - strong [ref=e367]: Timeline
+            - rowgroup [ref=e368]:
+              - row "My free promotion start and end? Start and end dates are usually midnight Pacific Time.* For example, if you enter a start date of January 3 and an end date of January 7, your deal will begin at midnight on January 3 and run for four days (January 3, 4, 5 and 6) until it ends at midnight on January 7." [ref=e369]:
+                - cell "My free promotion start and end?" [ref=e370]
+                - cell "Start and end dates are usually midnight Pacific Time.* For example, if you enter a start date of January 3 and an end date of January 7, your deal will begin at midnight on January 3 and run for four days (January 3, 4, 5 and 6) until it ends at midnight on January 7." [ref=e371]
+              - row "My free promotion end? I stopped it. If you stop a free promotion in progress, the free promotion will generally end within a few minutes to few hours after you select Stop, but in some cases this period may be longer." [ref=e372]:
+                - cell "My free promotion end? I stopped it." [ref=e373]
+                - cell "If you stop a free promotion in progress, the free promotion will generally end within a few minutes to few hours after you select Stop, but in some cases this period may be longer." [ref=e374]
+              - row "I be able to schedule my free promotion? Promotions must be scheduled at least the day before your desired start date, but you can schedule them as far in advance as you would like. For example, if you want to begin a promotion on January 1, you can schedule it at any time up until December 31. If you schedule your promotion the day before you want it to begin, it may take up to four hours after the promotion is scheduled for it to begin. Any promotions scheduled before 8:00 p.m. Pacific Time the day before their scheduled start date will begin at approximately midnight. Anything scheduled after 8:00 p.m. Pacific time that day will begin within four hours of the time it was scheduled." [ref=e375]:
+                - cell "I be able to schedule my free promotion?" [ref=e376]
+                - cell "Promotions must be scheduled at least the day before your desired start date, but you can schedule them as far in advance as you would like. For example, if you want to begin a promotion on January 1, you can schedule it at any time up until December 31. If you schedule your promotion the day before you want it to begin, it may take up to four hours after the promotion is scheduled for it to begin. Any promotions scheduled before 8:00 p.m. Pacific Time the day before their scheduled start date will begin at approximately midnight. Anything scheduled after 8:00 p.m. Pacific time that day will begin within four hours of the time it was scheduled." [ref=e377]
+              - row "I be able to update a Live book scheduled for a free promotion? You can update your Live book at any time." [ref=e378]:
+                - cell "I be able to update a Live book scheduled for a free promotion?" [ref=e379]
+                - cell "You can update your Live book at any time." [ref=e380]
+              - row "My KDP Select–enrolled book be renewed? Every KDP Select–enrolled title will be automatically renewed every 90 days from the time you first enrolled it, unless you opt out through the KDP website before the next renewal." [ref=e381]:
+                - cell "My KDP Select–enrolled book be renewed?" [ref=e382]
+                - cell "Every KDP Select–enrolled title will be automatically renewed every 90 days from the time you first enrolled it, unless you opt out through the KDP website before the next renewal." [ref=e383]
+              - row "I be paid my share of the KDP Select Global Fund? There was no announcement. You will be paid your share, in full, within 60 days for the preceding month's activity." [ref=e384]:
+                - cell "I be paid my share of the KDP Select Global Fund? There was no announcement." [ref=e385]
+                - cell "You will be paid your share, in full, within 60 days for the preceding month's activity." [ref=e386]
+              - row "I be able to schedule my Kindle Countdown Deal? Kindle Countdown Deals must be scheduled 24 hours before your desired start date or as far in advance as you want. For example, to begin a promotion on January 10, you can schedule it any time before January 9." [ref=e387]:
+                - cell "I be able to schedule my Kindle Countdown Deal?" [ref=e388]
+                - cell "Kindle Countdown Deals must be scheduled 24 hours before your desired start date or as far in advance as you want. For example, to begin a promotion on January 10, you can schedule it any time before January 9." [ref=e389]
+          - paragraph [ref=e390]
+          - heading "Pre-orders" [level=4] [ref=e391]: Pre-orders
+          - table [ref=e392]:
+            - rowgroup [ref=e393]:
+              - row "When will... Timeline" [ref=e394]:
+                - columnheader "When will..." [ref=e395]:
+                  - strong [ref=e396]: When will...
+                - columnheader "Timeline" [ref=e397]:
+                  - strong [ref=e398]: Timeline
+            - rowgroup [ref=e399]:
+              - row "I need to submit the final manuscript for my pre-order book? You can upload your manuscript up to 72 hours before your release date. Note that you will not be able to make updates to your manuscript or book details within 72 hours of your release date. For the most accurate timeline, see the timer at the top of the title setup page in your Bookshelf." [ref=e400]:
+                - cell "I need to submit the final manuscript for my pre-order book?" [ref=e401]
+                - cell "You can upload your manuscript up to 72 hours before your release date. Note that you will not be able to make updates to your manuscript or book details within 72 hours of your release date. For the most accurate timeline, see the timer at the top of the title setup page in your Bookshelf." [ref=e402]
+              - row "My pre-order book release? We will release your book on the date that your choose when setting up your book. To confirm this date, you can check your book‘s setup page in your Bookshelf." [ref=e403]:
+                - cell "My pre-order book release?" [ref=e404]
+                - cell "We will release your book on the date that your choose when setting up your book. To confirm this date, you can check your book‘s setup page in your Bookshelf." [ref=e405]
+              - row "I be paid for royalties for my pre-order book? Approximately 60 days after the end of the month once you meet the monthly minimum sales threshold." [ref=e406]:
+                - cell "I be paid for royalties for my pre-order book?" [ref=e407]
+                - cell "Approximately 60 days after the end of the month once you meet the monthly minimum sales threshold." [ref=e408]
+              - row "The review of my eBook be complete? Titles are typically reviewed and published within 24 to 72 hours." [ref=e409]:
+                - cell "The review of my eBook be complete?" [ref=e410]
+                - cell "Titles are typically reviewed and published within 24 to 72 hours." [ref=e411]
+              - row "My pre-order book that's under review become available for editing again? This depends on when you upload your manuscript. If it's uploaded weeks prior to the release date, then your book should be editable after we complete the review. If your manuscript is uploaded close to your submission deadline, then your book will be editable after its release. Refer to the question above for how long it takes to review an eBook." [ref=e412]:
+                - cell "My pre-order book that's under review become available for editing again?" [ref=e413]
+                - cell "This depends on when you upload your manuscript. If it's uploaded weeks prior to the release date, then your book should be editable after we complete the review. If your manuscript is uploaded close to your submission deadline, then your book will be editable after its release. Refer to the question above for how long it takes to review an eBook." [ref=e414]:
+                  - text: This depends on when you upload your manuscript. If it's uploaded weeks prior to the release date, then your book should be editable after we complete the review.
+                  - text: If your manuscript is uploaded close to your submission deadline, then your book will be editable after its release.
+                  - text: Refer to the question above for how long it takes to review an eBook.
+          - text: For more information on how to check the status of your pre-order book, visit our
+          - link "pre-order" [ref=e415] [cursor=pointer]:
+            - /url: https://kdp.amazon.com/help/topic/G201499380#status
+          - text: page.
+          - heading "Advertising" [level=4] [ref=e416]: Advertising
+          - table [ref=e417]:
+            - rowgroup [ref=e418]:
+              - row "When will... Timeline" [ref=e419]:
+                - columnheader "When will..." [ref=e420]:
+                  - strong [ref=e421]: When will...
+                - columnheader "Timeline" [ref=e422]:
+                  - strong [ref=e423]: Timeline
+            - rowgroup [ref=e424]:
+              - row "My campaign data be updated? Campaign metrics may take up to 14 days to appear and do not include Kindle Unlimited or Kindle Owner Lending Library royalties generated by the ad." [ref=e425]:
+                - cell "My campaign data be updated?" [ref=e426]
+                - cell "Campaign metrics may take up to 14 days to appear and do not include Kindle Unlimited or Kindle Owner Lending Library royalties generated by the ad." [ref=e427]
+              - row "My Amazon Advertising account be closed? 3 business days" [ref=e428]:
+                - cell "My Amazon Advertising account be closed?" [ref=e429]
+                - cell "3 business days" [ref=e430]
+              - row "I stop accruing clicks and charges when I stop or pause a campaign? You may continue to accrue clicks and charges for an additional 24 hours.*" [ref=e431]:
+                - cell "I stop accruing clicks and charges when I stop or pause a campaign?" [ref=e432]
+                - cell "You may continue to accrue clicks and charges for an additional 24 hours.*" [ref=e433]
+              - row "The review of my ad be done? Up to 3 days after submission" [ref=e434]:
+                - cell "The review of my ad be done?" [ref=e435]
+                - cell "Up to 3 days after submission" [ref=e436]
+              - row "My ad restart? I had a billing issue and had to update my credit card details. 1 hour to 3 business days" [ref=e437]:
+                - cell "My ad restart? I had a billing issue and had to update my credit card details." [ref=e438]
+                - cell "1 hour to 3 business days" [ref=e439]
+              - row "The changes I made to my book details or price show up? Up to 3 days" [ref=e440]:
+                - cell "The changes I made to my book details or price show up?" [ref=e441]
+                - cell "Up to 3 days" [ref=e442]
+              - row "Sales resulting from my ad appear? Up to 14 days" [ref=e443]:
+                - cell "Sales resulting from my ad appear?" [ref=e444]
+                - cell "Up to 14 days" [ref=e445]
+              - row "When will ad data (e.g., clicks, impressions, sales) show in my reports after I edit my ad? Your new campaign will update immediately. However, ad data may take 3 to 14 days to show in your reports." [ref=e446]:
+                - cell "When will ad data (e.g., clicks, impressions, sales) show in my reports after I edit my ad?" [ref=e447]
+                - cell "Your new campaign will update immediately. However, ad data may take 3 to 14 days to show in your reports." [ref=e448]
+          - paragraph
+          - text: "*Kindle E-readers track impressions, clicks, and sales made offline. When customers connect to the Internet, charges can accrue for up to 10 days after your campaign has ended. These charges are legitimate, but their reporting was delayed. Your final charges will never be more than your campaign budget."
+          - heading "Gifting" [level=4] [ref=e449]: Gifting
+          - table [ref=e450]:
+            - rowgroup [ref=e451]:
+              - row "When will... Timeline" [ref=e452]:
+                - columnheader "When will..." [ref=e453]:
+                  - strong [ref=e454]: When will...
+                - columnheader "Timeline" [ref=e455]:
+                  - strong [ref=e456]: Timeline
+            - rowgroup [ref=e457]:
+              - row "The book I gifted show up as a sale in my reports? When a Kindle book is gifted, it will show up as a sale only when the recipient redeems the gift. Recipients can redeem their codes at any time - there is no time limit on redemption. However, a gift sale counts toward sales rank only if the gift is redeemed within 24 hours." [ref=e458]:
+                - cell "The book I gifted show up as a sale in my reports?" [ref=e459]
+                - cell "When a Kindle book is gifted, it will show up as a sale only when the recipient redeems the gift. Recipients can redeem their codes at any time - there is no time limit on redemption. However, a gift sale counts toward sales rank only if the gift is redeemed within 24 hours." [ref=e460]
+              - row "Gift recipients no longer be able to return the gift? 7 days after downloading" [ref=e461]:
+                - cell "Gift recipients no longer be able to return the gift?" [ref=e462]
+                - cell "7 days after downloading" [ref=e463]
+          - separator [ref=e464]
+          - heading "Paperback and hardcover" [level=3] [ref=e465]: Paperback and hardcover
+          - heading "New publications" [level=4] [ref=e466]: New publications
+          - table [ref=e467]:
+            - rowgroup [ref=e468]:
+              - row "When will... Timeline" [ref=e469]:
+                - columnheader "When will..." [ref=e470]:
+                  - strong [ref=e471]: When will...
+                - columnheader "Timeline" [ref=e472]:
+                  - strong [ref=e473]: Timeline
+            - rowgroup [ref=e474]:
+              - row "My paperback or hardcover book’s detail page appear? Up to 72 hours for Amazon.com; up to 5 days for other marketplaces* For low-content books, it can take up to 10 business days." [ref=e475]:
+                - cell "My paperback or hardcover book’s detail page appear?" [ref=e476]
+                - cell "Up to 72 hours for Amazon.com; up to 5 days for other marketplaces* For low-content books, it can take up to 10 business days." [ref=e477]:
+                  - text: Up to 72 hours for Amazon.com; up to 5 days for other marketplaces*
+                  - text: For low-content books, it can take up to 10 business days.
+              - row "My cover thumbnail appear on the detail page? Up to 72 hours" [ref=e478]:
+                - cell "My cover thumbnail appear on the detail page?" [ref=e479]
+                - cell "Up to 72 hours" [ref=e480]
+              - row "My paperback or hardcover be linked to the eBook edition? 48 hours to 1 week after each version is live**" [ref=e481]:
+                - cell "My paperback or hardcover be linked to the eBook edition?" [ref=e482]
+                - cell "48 hours to 1 week after each version is live**" [ref=e483]
+              - row "My paperback or hardcover show as \"in stock\"? Up to 72 hours for Amazon.com; up to 5 days for other marketplaces" [ref=e484]:
+                - cell "My paperback or hardcover show as \"in stock\"?" [ref=e485]
+                - cell "Up to 72 hours for Amazon.com; up to 5 days for other marketplaces" [ref=e486]
+              - row "My paperback or hardcover's \"Read Sample\" (Look Inside The Book) feature be available? 9–10 business days***" [ref=e487]:
+                - cell "My paperback or hardcover's \"Read Sample\" (Look Inside The Book) feature be available?" [ref=e488]
+                - cell "9–10 business days***" [ref=e489]
+          - paragraph [ref=e490]:
+            - text: "*It can take up to 30 days for the detail page to appear on Amazon.ca."
+            - text: "**Editions link automatically if the metadata for both editions exactly match. However, this can take several days after your books' Amazon detail pages are created."
+            - text: "***The \"Read Sample\" (Look Inside The Book) feature is not supported for low-content books published without an ISBN. Learn more about"
+            - link "low-content books" [ref=e491] [cursor=pointer]:
+              - /url: /help?topicId=GGE5T76TWKA85DJM
+            - text: .
+          - heading "Updates to published books" [level=4] [ref=e492]: Updates to published books
+          - table [ref=e493]:
+            - rowgroup [ref=e494]:
+              - row "When will... Timeline" [ref=e495]:
+                - columnheader "When will..." [ref=e496]:
+                  - strong [ref=e497]: When will...
+                - columnheader "Timeline" [ref=e498]:
+                  - strong [ref=e499]: Timeline
+            - rowgroup [ref=e500]:
+              - row "Updates to my paperback or hardcover manuscript appear? Up to 72 hours For low-content books, it can take up to 10 business days." [ref=e501]:
+                - cell "Updates to my paperback or hardcover manuscript appear?" [ref=e502]
+                - cell "Up to 72 hours For low-content books, it can take up to 10 business days." [ref=e503]:
+                  - text: Up to 72 hours
+                  - text: For low-content books, it can take up to 10 business days.
+              - row "Updates to my paperback or hardcover cover appear? Up to 72 hours" [ref=e504]:
+                - cell "Updates to my paperback or hardcover cover appear?" [ref=e505]
+                - cell "Up to 72 hours" [ref=e506]
+              - row "My paperback or hardcover's \"Read Sample\" (Look Inside The Book) feature be updated? 9-10 business days" [ref=e507]:
+                - cell "My paperback or hardcover's \"Read Sample\" (Look Inside The Book) feature be updated?" [ref=e508]
+                - cell "9-10 business days" [ref=e509]
+              - 'row "Updates to my list price appear? 72 hours to 5 business days depending on the significance of the change. Note: Until your list price updates on the website and in our systems, the royalty earned on any retail orders will be based on your previous list price and its corresponding royalty rate." [ref=e510]':
+                - cell "Updates to my list price appear?" [ref=e511]
+                - 'cell "72 hours to 5 business days depending on the significance of the change. Note: Until your list price updates on the website and in our systems, the royalty earned on any retail orders will be based on your previous list price and its corresponding royalty rate." [ref=e512]':
+                  - text: 72 hours to 5 business days depending on the significance of the change.
+                  - paragraph [ref=e513]: "Note: Until your list price updates on the website and in our systems, the royalty earned on any retail orders will be based on your previous list price and its corresponding royalty rate."
+              - row "My unpublished paperback or hardcover become unavailable to buy? 24–72 hours" [ref=e514]:
+                - cell "My unpublished paperback or hardcover become unavailable to buy?" [ref=e515]
+                - cell "24–72 hours" [ref=e516]
+              - row "My republished paperback or hardcover be available for purchase? Up to 72 hours for Amazon.com; up to 5 days for other marketplaces. For low-content books, it can take up to 10 business days." [ref=e517]:
+                - cell "My republished paperback or hardcover be available for purchase?" [ref=e518]
+                - cell "Up to 72 hours for Amazon.com; up to 5 days for other marketplaces. For low-content books, it can take up to 10 business days." [ref=e519]:
+                  - text: Up to 72 hours for Amazon.com; up to 5 days for other marketplaces.
+                  - text: For low-content books, it can take up to 10 business days.
+              - row "Updates to sales rank appear? Rank is updated hourly but may take 24–48 hours to appear after the first completed sale*" [ref=e520]:
+                - cell "Updates to sales rank appear?" [ref=e521]
+                - cell "Rank is updated hourly but may take 24–48 hours to appear after the first completed sale*" [ref=e522]
+          - paragraph [ref=e523]: "**When categories are changed, sales rank updates can take up to 1 week to update on the website."
+          - heading "Release Date" [level=4] [ref=e524]: Release Date
+          - table [ref=e525]:
+            - rowgroup [ref=e526]:
+              - row "When will... Timeline" [ref=e527]:
+                - columnheader "When will..." [ref=e528]:
+                  - strong [ref=e529]: When will...
+                - columnheader "Timeline" [ref=e530]:
+                  - strong [ref=e531]: Timeline
+            - rowgroup [ref=e532]:
+              - row "I need to submit the final manuscript for my release date? You will need to submit the final manuscript of your book with at least five days prior the scheduled release date. After you schedule your book's release, you'll see a timer on top of your book's setup pages that keeps track of your deadline." [ref=e533]:
+                - cell "I need to submit the final manuscript for my release date?" [ref=e534]
+                - cell "You will need to submit the final manuscript of your book with at least five days prior the scheduled release date. After you schedule your book's release, you'll see a timer on top of your book's setup pages that keeps track of your deadline." [ref=e535]:
+                  - text: You will need to submit the final manuscript of your book with at least five days prior the scheduled release date.
+                  - text: After you schedule your book's release, you'll see a timer on top of your book's setup pages that keeps track of your deadline.
+              - row "My book release? We will release your book on the date that you choose when setting up your book. To confirm this date, you can check your book‘s setup page in your Bookshelf." [ref=e536]:
+                - cell "My book release?" [ref=e537]
+                - cell "We will release your book on the date that you choose when setting up your book. To confirm this date, you can check your book‘s setup page in your Bookshelf." [ref=e538]
+              - row "I be paid for royalties for my book? Approximately 60 days after the end of the month once you meet the monthly minimum sales threshold." [ref=e539]:
+                - cell "I be paid for royalties for my book?" [ref=e540]
+                - cell "Approximately 60 days after the end of the month once you meet the monthly minimum sales threshold." [ref=e541]
+              - row "The review of my book be complete? Up to 72 hours." [ref=e542]:
+                - cell "The review of my book be complete?" [ref=e543]
+                - cell "Up to 72 hours." [ref=e544]
+              - row "My release date book that's under review become available for editing again? This depends on the status of your release date book. For more information, visit our Release Date page." [ref=e545]:
+                - cell "My release date book that's under review become available for editing again?" [ref=e546]
+                - cell "This depends on the status of your release date book. For more information, visit our Release Date page." [ref=e547]:
+                  - text: This depends on the status of your release date book. For more information, visit our
+                  - link "Release Date" [ref=e548] [cursor=pointer]:
+                    - /url: /help?topicId=GDTMGBCWHAY35NK4
+                  - text: page.
+          - heading "Advertising" [level=4] [ref=e549]: Advertising
+          - table [ref=e550]:
+            - rowgroup [ref=e551]:
+              - row "When will... Timeline" [ref=e552]:
+                - columnheader "When will..." [ref=e553]:
+                  - strong [ref=e554]: When will...
+                - columnheader "Timeline" [ref=e555]:
+                  - strong [ref=e556]: Timeline
+            - rowgroup [ref=e557]:
+              - row "My campaign data be updated? Campaign metrics may take up to 14 days to appear and do not include Kindle Unlimited or Kindle Owner Lending Library royalties generated by the ad." [ref=e558]:
+                - cell "My campaign data be updated?" [ref=e559]
+                - cell "Campaign metrics may take up to 14 days to appear and do not include Kindle Unlimited or Kindle Owner Lending Library royalties generated by the ad." [ref=e560]
+              - row "My Amazon Advertising account be closed? 3 business days" [ref=e561]:
+                - cell "My Amazon Advertising account be closed?" [ref=e562]
+                - cell "3 business days" [ref=e563]
+              - row "I stop accruing clicks and charges when I stop or pause a campaign? You may continue to accrue clicks and charges for an additional 24 hours.*" [ref=e564]:
+                - cell "I stop accruing clicks and charges when I stop or pause a campaign?" [ref=e565]
+                - cell "You may continue to accrue clicks and charges for an additional 24 hours.*" [ref=e566]
+              - row "The review of my ad be done? Up to 3 days after submission" [ref=e567]:
+                - cell "The review of my ad be done?" [ref=e568]
+                - cell "Up to 3 days after submission" [ref=e569]
+              - row "My ad restart? I had a billing issue and had to update my credit card details. 1 hour to 3 business days" [ref=e570]:
+                - cell "My ad restart? I had a billing issue and had to update my credit card details." [ref=e571]
+                - cell "1 hour to 3 business days" [ref=e572]
+              - row "The changes I made to my book details or price show up? Up to 3 days" [ref=e573]:
+                - cell "The changes I made to my book details or price show up?" [ref=e574]
+                - cell "Up to 3 days" [ref=e575]
+              - row "Sales resulting from my ad appear? Up to 14 days" [ref=e576]:
+                - cell "Sales resulting from my ad appear?" [ref=e577]
+                - cell "Up to 14 days" [ref=e578]
+              - row "When will ad data (e.g., clicks, impressions, sales) show in my reports after I edit my ad? Your new campaign will update immediately. However, ad data may take 3 to 14 days to show in your reports." [ref=e579]:
+                - cell "When will ad data (e.g., clicks, impressions, sales) show in my reports after I edit my ad?" [ref=e580]
+                - cell "Your new campaign will update immediately. However, ad data may take 3 to 14 days to show in your reports." [ref=e581]
+          - separator [ref=e582]
+          - heading "Series" [level=3] [ref=e583]
+          - table [ref=e584]:
+            - rowgroup [ref=e585]:
+              - row "When will... Timeline" [ref=e586]:
+                - columnheader "When will..." [ref=e587]:
+                  - strong [ref=e588]: When will...
+                - columnheader "Timeline" [ref=e589]:
+                  - strong [ref=e590]: Timeline
+            - rowgroup [ref=e591]:
+              - row "My series page appear? Up to 72 hours" [ref=e592]:
+                - cell "My series page appear?" [ref=e593]
+                - cell "Up to 72 hours" [ref=e594]
+              - row "The new title I added to my series show up on my series page? Up to 72 hours" [ref=e595]:
+                - cell "The new title I added to my series show up on my series page?" [ref=e596]
+                - cell "Up to 72 hours" [ref=e597]
+              - row "Updates to my series page appear on my series page? Up to 72 hours" [ref=e598]:
+                - cell "Updates to my series page appear on my series page?" [ref=e599]
+                - cell "Up to 72 hours" [ref=e600]
+          - separator [ref=e601]
+  - generic [ref=e602]:
+    - generic [ref=e604]:
+      - generic:
+        - generic [ref=e611]:
+          - paragraph [ref=e615]:
+            - generic [ref=e616]:
+              - text: Make more money and reach more readers through Kindle Unlimited.
+              - link "Learn More" [ref=e617] [cursor=pointer]:
+                - /url: https://kdp.amazon.com/en_US/select
+          - img "KDP Select logo" [ref=e618]
+        - generic [ref=e626]:
+          - paragraph [ref=e628]: Total KDP Select Author Earnings
+          - generic [ref=e630]:
+            - paragraph [ref=e632]: February 2026
+            - paragraph [ref=e634]: •
+            - paragraph [ref=e636]: $61.7 Million
+    - generic [ref=e637]:
+      - link "Amazon Kindle logo" [ref=e639] [cursor=pointer]:
+        - /url: http://www.amazon.com
+        - img "Amazon Kindle logo" [ref=e640]
+      - generic [ref=e641]:
+        - text: © 1996-2026, Amazon.com, Inc. or its affiliates. All Rights Reserved.
+        - text: Amazon and Kindle are trademarks of Amazon.com Inc. or its affiliates.
+      - link "Kindle Direct Publishing on Facebook, opens in a new window." [ref=e644] [cursor=pointer]:
+        - /url: https://www.facebook.com/KindleDirectPublishing
+      - link "Kindle Direct Publishing on X, opens in a new window." [ref=e647] [cursor=pointer]:
+        - /url: https://twitter.com/AmazonKDP
+      - link "Kindle Direct Publishing on Instagram, opens in a new window." [ref=e650] [cursor=pointer]:
+        - /url: https://www.instagram.com/amazonkdp?igsh=cmxubTlzbTAwdDl5
+      - generic [ref=e652]:
+        - link "KDP Select Earn more money and reach new readers" [ref=e654] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/select?ref_=kdp_kdp_TAC_FOOT_kdps
+          - generic [ref=e655]: KDP Select
+          - text: Earn more money and
+          - text: reach new readers
+        - link "KDP Community Connect with experts and fellow authors" [ref=e657] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+          - generic [ref=e658]: KDP Community
+          - text: Connect with experts
+          - text: and fellow authors
+        - link "CreateSpace Indie print publishing made easy" [ref=e660] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/createspace-transfer
+          - generic [ref=e661]: CreateSpace
+          - text: Indie print publishing
+          - text: made easy
+        - link "ACX Indie audiobook publishing made easy" [ref=e663] [cursor=pointer]:
+          - /url: https://www.acx.com/?utm_source=KDP&utm_medium=w&utm_campaign=home
+          - generic [ref=e664]: ACX
+          - text: Indie audiobook publishing
+          - text: made easy
+    - generic [ref=e666]:
+      - link "KDP Terms and Conditions" [ref=e667] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/terms-and-conditions?ref_=kdp_kdp_TAC_FOOT_tac
+      - text: "|"
+      - link "Privacy Notice" [ref=e668] [cursor=pointer]:
+        - /url: https://www.amazon.com/gp/help/customer/display.html?ie=UTF8&nodeId=468496
+      - text: "|"
+      - link "Conditions of Use" [ref=e669] [cursor=pointer]:
+        - /url: http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088
+      - text: "|"
+      - link "Contact Us" [ref=e670] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/contact-us?ref_=kdp_kdp_TAC_FOOT_cu
+      - text: "|"
+      - link "Join Our Team" [ref=e671] [cursor=pointer]:
+        - /url: https://www.amazon.jobs/en/teams/author-publisher-experience
+      - text: "|"
+      - link "kdp.amazon.co.jp" [ref=e672] [cursor=pointer]:
+        - /url: https://kdp.amazon.co.jp/

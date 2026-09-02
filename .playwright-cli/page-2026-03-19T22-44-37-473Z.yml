@@ -1,0 +1,76 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - navigation [ref=e5]:
+      - link "Lulu API Logo" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Lulu API Logo" [ref=e7]
+      - generic [ref=e9]:
+        - link "Products" [ref=e10] [cursor=pointer]:
+          - /url: https://www.lulu.com/print-api/products
+        - link "Price Calculator" [ref=e11] [cursor=pointer]:
+          - /url: /price-calculator
+        - link "Documentation" [ref=e12] [cursor=pointer]:
+          - /url: https://api.lulu.com/docs/
+        - generic [ref=e13] [cursor=pointer]:
+          - generic [ref=e14]: 
+          - text: Profile
+          - generic [ref=e15]: 
+    - text: 
+  - generic [ref=e18]:
+    - generic [ref=e19]:
+      - generic [ref=e21]:
+        - heading "Pricing Calculator" [level=1] [ref=e22]
+        - paragraph [ref=e23]: View print costs, shipping estimates, and download custom design templates.
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - img "Small book illustration"
+        - generic [ref=e26]:
+          - paragraph [ref=e27]: For complete product specs, download the Product Sheet.
+          - link:
+            - /url: https://assets.lulu.com/media/specs/lulu-print-api-spec-sheet.xlsx
+    - generic [ref=e28]:
+      - text: 
+      - generic [ref=e29]:
+        - generic [ref=e30]: Choose a product type
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - button "Print Book Print Book":
+              - generic:
+                - img "Print Book"
+              - heading "Print Book" [level=4]
+          - button "Photo Book Photo Book" [ref=e34] [cursor=pointer]:
+            - img "Photo Book" [ref=e36]
+            - heading "Photo Book" [level=4] [ref=e37]
+          - button "Comic Book Comic Book" [ref=e39] [cursor=pointer]:
+            - img "Comic Book" [ref=e41]
+            - heading "Comic Book" [level=4] [ref=e42]
+          - button "Magazine Magazine" [ref=e44] [cursor=pointer]:
+            - img "Magazine" [ref=e46]
+            - heading "Magazine" [level=4] [ref=e47]
+          - button "Yearbook Yearbook" [ref=e49] [cursor=pointer]:
+            - img "Yearbook" [ref=e51]
+            - heading "Yearbook" [level=4] [ref=e52]
+          - button "Calendar Calendar" [ref=e54] [cursor=pointer]:
+            - img "Calendar" [ref=e56]
+            - heading "Calendar" [level=4] [ref=e57]
+      - text: 
+    - progressbar [ref=e60]
+  - contentinfo [ref=e66]:
+    - textbox "Your Email" [ref=e73]:
+      - /placeholder: Email
+    - generic [ref=e75]:
+      - generic [ref=e76]:
+        - link [ref=e77] [cursor=pointer]:
+          - /url: https://www.lulu.com/
+          - img [ref=e78]
+        - link [ref=e80] [cursor=pointer]:
+          - /url: https://www.lulu.com/sell/sell-on-your-site/print-api
+          - img [ref=e81]
+        - link [ref=e83] [cursor=pointer]:
+          - /url: https://www.lulujr.com/
+          - img [ref=e84]
+      - generic [ref=e88]:
+        - generic [ref=e90]: Copyright © 2026 undefined
+        - link [ref=e91] [cursor=pointer]:
+          - /url: https://bcorporation.net/en-us/find-a-b-corp/company/lulu-press-inc
+          - img [ref=e92]

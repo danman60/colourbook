@@ -1,0 +1,382 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#page-body"
+  - banner [ref=e4]:
+    - link "Prodigi logo" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img "Prodigi logo" [ref=e6]
+    - generic [ref=e11]:
+      - img "Search icon" [ref=e12]
+      - searchbox "I want to print on..." [ref=e14]
+    - navigation [ref=e15]:
+      - list [ref=e16]:
+        - listitem [ref=e17]:
+          - link "Products" [ref=e18] [cursor=pointer]:
+            - /url: /products/
+        - listitem [ref=e19]:
+          - link "Solutions" [ref=e20] [cursor=pointer]:
+            - /url: /solutions/
+        - listitem [ref=e21]:
+          - link "About" [ref=e22] [cursor=pointer]:
+            - /url: /about/
+        - listitem [ref=e23]:
+          - link "Log in" [ref=e24] [cursor=pointer]:
+            - /url: https://dashboard.prodigi.com/login
+        - listitem [ref=e25]:
+          - link "Sign up" [ref=e26] [cursor=pointer]:
+            - /url: https://dashboard.prodigi.com/register
+  - navigation [ref=e27]:
+    - list [ref=e28]:
+      - listitem [ref=e29]:
+        - link "Home" [ref=e30] [cursor=pointer]:
+          - /url: /
+        - text: ">"
+      - listitem [ref=e31]:
+        - link "Products" [ref=e32] [cursor=pointer]:
+          - /url: /products/
+        - text: ">"
+      - listitem [ref=e33]: Books & magazines
+  - main [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - heading "Books & magazines" [level=1] [ref=e37]
+        - generic [ref=e38]:
+          - heading "Print on demand books and magazines for creators and publishers." [level=2] [ref=e39]
+          - generic [ref=e40]:
+            - paragraph [ref=e41]:
+              - text: Whether you’re designing
+              - link "photo books" [ref=e42] [cursor=pointer]:
+                - /url: https://www.prodigi.com/start/photo-books/
+              - text: to sell in your store, a publisher looking for flexible print runs, or a creator wanting to
+              - link "print a magazine" [ref=e43] [cursor=pointer]:
+                - /url: https://www.prodigi.com/products/books-and-magazines/magazines/
+              - text: on demand, our platform makes it simple. Order a single copy or a thousand – no minimums or inventory required.
+            - paragraph [ref=e44]:
+              - text: From
+              - link "hardcover" [ref=e45] [cursor=pointer]:
+                - /url: https://www.prodigi.com/products/books-and-magazines/hardcover-photo-book/
+              - text: ","
+              - link "softcover" [ref=e46] [cursor=pointer]:
+                - /url: https://www.prodigi.com/products/books-and-magazines/softcover-photo-book/
+              - text: and
+              - link "layflat photo books" [ref=e47] [cursor=pointer]:
+                - /url: https://www.prodigi.com/products/books-and-magazines/layflat-photo-book/
+              - text: to professional
+              - link "magazine printing" [ref=e48] [cursor=pointer]:
+                - /url: https://www.prodigi.com/products/books-and-magazines/magazines/
+              - text: ", bring your vision to life with high-quality, on-demand print."
+        - list [ref=e49]:
+          - listitem [ref=e50]:
+            - generic [ref=e51]:
+              - link "Trending Fully custom Hardcover photo book Global product Prodigi Shopify app Custom hardcover books with PUR binding" [ref=e52] [cursor=pointer]:
+                - /url: /products/books-and-magazines/hardcover-photo-book/
+                - generic [ref=e53]:
+                  - generic [ref=e55]: Trending
+                  - generic [ref=e57]: Fully custom
+                - generic [ref=e58]:
+                  - heading "Hardcover photo book" [level=2] [ref=e59]
+                  - list [ref=e60]:
+                    - listitem "Global manufacturing" [ref=e61]:
+                      - img "Global product" [ref=e62]
+                    - listitem "Available on our Shopify app" [ref=e67]:
+                      - img "Prodigi Shopify app" [ref=e68]
+                - paragraph [ref=e76]: Custom hardcover books with PUR binding
+              - paragraph [ref=e78]: Ships from EU, US, AU, UK, CA, SE, MX
+          - listitem [ref=e79]:
+            - generic [ref=e80]:
+              - link "Trending Fully custom Softcover photo book Global product Prodigi Shopify app Custom softcover books with PUR binding" [ref=e81] [cursor=pointer]:
+                - /url: /products/books-and-magazines/softcover-photo-book/
+                - generic [ref=e82]:
+                  - generic [ref=e84]: Trending
+                  - generic [ref=e86]: Fully custom
+                - generic [ref=e87]:
+                  - heading "Softcover photo book" [level=2] [ref=e88]
+                  - list [ref=e89]:
+                    - listitem "Global manufacturing" [ref=e90]:
+                      - img "Global product" [ref=e91]
+                    - listitem "Available on our Shopify app" [ref=e96]:
+                      - img "Prodigi Shopify app" [ref=e97]
+                - paragraph [ref=e105]: Custom softcover books with PUR binding
+              - paragraph [ref=e107]: Ships from EU, US, AU, UK, CA
+          - listitem [ref=e108]:
+            - generic [ref=e109]:
+              - link "Trending Fully custom Layflat photo book Prodigi Shopify app Custom hardcover books with layflat binding" [ref=e110] [cursor=pointer]:
+                - /url: /products/books-and-magazines/layflat-photo-book/
+                - generic [ref=e111]:
+                  - generic [ref=e113]: Trending
+                  - generic [ref=e115]: Fully custom
+                - generic [ref=e116]:
+                  - heading "Layflat photo book" [level=2] [ref=e117]
+                  - list [ref=e118]:
+                    - listitem "Available on our Shopify app" [ref=e119]:
+                      - img "Prodigi Shopify app" [ref=e120]
+                - paragraph [ref=e128]: Custom hardcover books with layflat binding
+              - paragraph [ref=e130]: Ships from EU, US
+          - listitem [ref=e131]:
+            - generic [ref=e132]:
+              - link "New Trending Fully custom Magazines Global product Prodigi Shopify app Professional print on demand magazines with a matte or gloss-laminated cover" [ref=e133] [cursor=pointer]:
+                - /url: /products/books-and-magazines/magazines/
+                - generic [ref=e134]:
+                  - generic [ref=e135]:
+                    - generic [ref=e136]: New
+                    - generic [ref=e137]: Trending
+                  - generic [ref=e139]: Fully custom
+                - generic [ref=e140]:
+                  - heading "Magazines" [level=2] [ref=e141]
+                  - list [ref=e142]:
+                    - listitem "Global manufacturing" [ref=e143]:
+                      - img "Global product" [ref=e144]
+                    - listitem "Available on our Shopify app" [ref=e149]:
+                      - img "Prodigi Shopify app" [ref=e150]
+                - paragraph [ref=e158]: Professional print on demand magazines with a matte or gloss-laminated cover
+              - paragraph [ref=e160]: Ships from UK, EU, US, CA, AU
+      - navigation [ref=e161]:
+        - list [ref=e162]:
+          - listitem [ref=e163]:
+            - link "Prints & posters" [ref=e164] [cursor=pointer]:
+              - /url: /products/prints-and-posters/
+          - listitem [ref=e165]:
+            - link "Wall art" [ref=e166] [cursor=pointer]:
+              - /url: /products/wall-art/
+          - listitem [ref=e167]:
+            - link "Stickers" [ref=e168] [cursor=pointer]:
+              - /url: /products/stickers/
+          - listitem [ref=e169]:
+            - link "Technology" [ref=e170] [cursor=pointer]:
+              - /url: /products/technology/
+          - listitem [ref=e171]:
+            - link "Books & magazines" [ref=e172] [cursor=pointer]:
+              - /url: /products/books-and-magazines/
+          - listitem [ref=e173]:
+            - link "Home & living" [ref=e174] [cursor=pointer]:
+              - /url: /products/home-and-living/
+          - listitem [ref=e175]:
+            - link "Cards & stationery" [ref=e176] [cursor=pointer]:
+              - /url: /products/cards-and-stationery/
+          - listitem [ref=e177]:
+            - link "Sport & games" [ref=e178] [cursor=pointer]:
+              - /url: /products/sport-and-games/
+          - listitem [ref=e179]:
+            - link "Men's clothing" [ref=e180] [cursor=pointer]:
+              - /url: /products/mens-clothing/
+          - listitem [ref=e181]:
+            - link "Women's clothing" [ref=e182] [cursor=pointer]:
+              - /url: /products/womens-clothing/
+          - listitem [ref=e183]:
+            - link "Kids' clothing" [ref=e184] [cursor=pointer]:
+              - /url: /products/kids-clothing/
+          - listitem [ref=e185]:
+            - link "Accessories" [ref=e186] [cursor=pointer]:
+              - /url: /products/accessories/
+          - listitem [ref=e187]:
+            - link "Business & commercial" [ref=e188] [cursor=pointer]:
+              - /url: /products/business-and-commercial/
+        - separator [ref=e189]
+        - list [ref=e190]:
+          - listitem [ref=e191]:
+            - link "Global products" [ref=e192] [cursor=pointer]:
+              - /url: /products/global/
+          - listitem [ref=e193]:
+            - link "Fulfilment regions" [ref=e194] [cursor=pointer]:
+              - /url: /products/regions/
+          - listitem [ref=e195]:
+            - link "Recently added" [ref=e196] [cursor=pointer]:
+              - /url: /products/new/
+  - contentinfo [ref=e197]:
+    - generic [ref=e199]:
+      - heading "Join the world's leading print on demand platform" [level=2] [ref=e200]
+      - link "Sign up for free" [ref=e201] [cursor=pointer]:
+        - /url: https://dashboard.prodigi.com/register
+    - generic [ref=e202]:
+      - generic [ref=e204]:
+        - list [ref=e206]:
+          - listitem [ref=e207]:
+            - link "English" [ref=e208] [cursor=pointer]:
+              - /url: /products/books-and-magazines/
+              - img "English" [ref=e209]
+          - listitem [ref=e210]:
+            - link "Deutsche" [ref=e211] [cursor=pointer]:
+              - /url: /de/products/books-and-magazines/
+              - img "Deutsche" [ref=e212]
+        - generic [ref=e213]:
+          - generic [ref=e214]:
+            - heading "Prodigi Group" [level=3] [ref=e215]
+            - link "hi@prodigi.com" [ref=e216] [cursor=pointer]:
+              - /url: mailto:hi@prodigi.com
+          - list [ref=e217]:
+            - listitem [ref=e218]:
+              - link "Facebook" [ref=e219] [cursor=pointer]:
+                - /url: https://www.facebook.com/prodigiprintondemand/
+                - img "Facebook" [ref=e221]
+            - listitem [ref=e223]:
+              - link "LinkedIn logo" [ref=e224] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/prodigi-group
+                - img "LinkedIn logo" [ref=e226]
+            - listitem [ref=e232]:
+              - link "Instagram" [ref=e233] [cursor=pointer]:
+                - /url: https://www.instagram.com/prodigi_group/
+                - img "Instagram" [ref=e235]
+            - listitem [ref=e241]:
+              - link "YouTube" [ref=e242] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC21WpMRuC66lp9tfHoEjx4Q
+                - img "YouTube" [ref=e244]
+      - navigation [ref=e246]:
+        - generic [ref=e247]:
+          - heading "Try Prodigi" [level=3] [ref=e248]:
+            - link "Try Prodigi" [ref=e249] [cursor=pointer]:
+              - /url: /solutions/
+              - generic [ref=e250]: Try Prodigi
+          - list [ref=e251]:
+            - listitem [ref=e252]:
+              - link "Packaging inserts" [ref=e253] [cursor=pointer]:
+                - /url: /branded-packaging-inserts/
+            - listitem [ref=e254]:
+              - link "Prodigi Pro" [ref=e255] [cursor=pointer]:
+                - /url: /prodigi-pro/
+            - listitem [ref=e256]:
+              - link "Print API" [ref=e257] [cursor=pointer]:
+                - /url: /print-api/
+            - listitem [ref=e258]:
+              - link "Ecommerce integrations" [ref=e259] [cursor=pointer]:
+                - /url: /ecommerce-integrations/
+            - listitem [ref=e260]:
+              - link "Manual order form" [ref=e261] [cursor=pointer]:
+                - /url: /manual-order-form/
+            - listitem [ref=e262]:
+              - link "CSV importer" [ref=e263] [cursor=pointer]:
+                - /url: /csv-importer/
+        - generic [ref=e264]:
+          - heading "Products" [level=3] [ref=e265]:
+            - link "Products" [ref=e266] [cursor=pointer]:
+              - /url: /products/
+              - generic [ref=e267]: Products
+          - list [ref=e268]:
+            - listitem [ref=e269]:
+              - link "Get a sample pack" [ref=e270] [cursor=pointer]:
+                - /url: /sample-pack/
+            - listitem [ref=e271]:
+              - link "Prints & posters" [ref=e272] [cursor=pointer]:
+                - /url: /products/prints-and-posters/
+            - listitem [ref=e273]:
+              - link "Wall art" [ref=e274] [cursor=pointer]:
+                - /url: /products/wall-art/
+            - listitem [ref=e275]:
+              - link "Stickers" [ref=e276] [cursor=pointer]:
+                - /url: /products/stickers/
+            - listitem [ref=e277]:
+              - link "Technology" [ref=e278] [cursor=pointer]:
+                - /url: /products/technology/
+            - listitem [ref=e279]:
+              - link "Books & magazines" [ref=e280] [cursor=pointer]:
+                - /url: /products/books-and-magazines/
+            - listitem [ref=e281]:
+              - link "Home & living" [ref=e282] [cursor=pointer]:
+                - /url: /products/home-and-living/
+            - listitem [ref=e283]:
+              - link "Cards & stationery" [ref=e284] [cursor=pointer]:
+                - /url: /products/cards-and-stationery/
+            - listitem [ref=e285]:
+              - link "Sport & games" [ref=e286] [cursor=pointer]:
+                - /url: /products/sport-and-games/
+            - listitem [ref=e287]:
+              - link "Men's clothing" [ref=e288] [cursor=pointer]:
+                - /url: /products/mens-clothing/
+            - listitem [ref=e289]:
+              - link "Women's clothing" [ref=e290] [cursor=pointer]:
+                - /url: /products/womens-clothing/
+            - listitem [ref=e291]:
+              - link "Kids' clothing" [ref=e292] [cursor=pointer]:
+                - /url: /products/kids-clothing/
+            - listitem [ref=e293]:
+              - link "Accessories" [ref=e294] [cursor=pointer]:
+                - /url: /products/accessories/
+            - listitem [ref=e295]:
+              - link "Business & commercial" [ref=e296] [cursor=pointer]:
+                - /url: /products/business-and-commercial/
+        - generic [ref=e297]:
+          - heading "Company" [level=3] [ref=e298]:
+            - link "Company" [ref=e299] [cursor=pointer]:
+              - /url: /about/
+              - generic [ref=e300]: Company
+          - list [ref=e301]:
+            - listitem [ref=e302]:
+              - link "About" [ref=e303] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e304]:
+              - link "Contact" [ref=e305] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e306]:
+              - link "Blog" [ref=e307] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e308]:
+              - link "Clients" [ref=e309] [cursor=pointer]:
+                - /url: /clients/
+            - listitem [ref=e310]:
+              - link "Sustainability" [ref=e311] [cursor=pointer]:
+                - /url: /sustainability/
+            - listitem [ref=e312]:
+              - link "Global print network" [ref=e313] [cursor=pointer]:
+                - /url: /global-print-network/
+            - listitem [ref=e314]:
+              - link "Press" [ref=e315] [cursor=pointer]:
+                - /url: /blog/tags/news/
+            - listitem [ref=e316]:
+              - link "Jobs" [ref=e317] [cursor=pointer]:
+                - /url: https://prodigigroup.recruitee.com/
+        - generic [ref=e318]:
+          - heading "Help" [level=3] [ref=e319]:
+            - link "Help" [ref=e320] [cursor=pointer]:
+              - /url: /about/#contact
+              - generic [ref=e321]: Help
+          - list [ref=e322]:
+            - listitem [ref=e323]:
+              - link "Contact" [ref=e324] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e325]:
+              - link "Getting started" [ref=e326] [cursor=pointer]:
+                - /url: /getting-started/
+            - listitem [ref=e327]:
+              - link "Network status" [ref=e328] [cursor=pointer]:
+                - /url: /network-status/
+            - listitem [ref=e329]:
+              - link "FAQ" [ref=e330] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=e331]:
+              - link "API docs" [ref=e332] [cursor=pointer]:
+                - /url: /print-api/docs/
+            - listitem [ref=e333]:
+              - link "Downloads" [ref=e334] [cursor=pointer]:
+                - /url: /downloads/
+            - listitem [ref=e335]:
+              - link "Join our print network" [ref=e336] [cursor=pointer]:
+                - /url: /join-our-print-network/
+            - listitem [ref=e337]:
+              - link "Modern slavery policy" [ref=e338] [cursor=pointer]:
+                - /url: /download/private/prodigi-modern-slavery-policy.pdf
+            - listitem [ref=e339]:
+              - link "Legal" [ref=e340] [cursor=pointer]:
+                - /url: /terms-of-use/
+            - listitem [ref=e341]:
+              - link "Sitemap" [ref=e342] [cursor=pointer]:
+                - /url: /sitemap/
+  - alert:
+    - alert [ref=e344]:
+      - generic [ref=e345]:
+        - generic [ref=e347] [cursor=pointer]:
+          - img [ref=e350]
+          - generic:
+            - generic [ref=e354]:
+              - img "English" [ref=e356]
+              - generic [ref=e357]: English
+            - generic [ref=e358]:
+              - img "German" [ref=e360]
+              - generic [ref=e361]: German
+        - button "Close" [ref=e362] [cursor=pointer]: ×
+      - generic [ref=e363]: This website uses cookies
+      - generic [ref=e364]:
+        - text: This website uses cookies to improve user experience. By using our website you consent to all cookies in accordance with our Cookie Policy.
+        - link "Read more" [ref=e365] [cursor=pointer]:
+          - /url: /privacy-and-cookie-policy/
+      - generic [ref=e366]:
+        - button "Accept all" [ref=e367] [cursor=pointer]
+        - button "Decline all" [ref=e368] [cursor=pointer]

@@ -1,0 +1,408 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e9]:
+      - button "English" [ref=e11] [cursor=pointer]: English
+      - text: "|"
+      - link "Help" [ref=e13] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/help?ref_=kdp_kdp_TAC_TN_help
+      - text: "|"
+      - link "Sign in" [ref=e14] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin?ref_=kdp_kdp_TAC_TN_si
+      - text: "|"
+      - button "Give Feedback" [ref=e17] [cursor=pointer]: Give Feedback
+    - separator [ref=e19]
+    - generic [ref=e21]:
+      - link [ref=e23] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin
+      - generic [ref=e25]:
+        - link "Bookshelf" [ref=e26] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/bookshelf?ref_=kdp_kdp_TAC_TN_bs
+        - text: "|"
+        - link "Reports" [ref=e27] [cursor=pointer]:
+          - /url: https://kdpreports.amazon.com/
+        - text: "|"
+        - link "Community" [ref=e28] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+        - text: "|"
+        - link "Marketing" [ref=e29] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/marketing/manager?ref_=kdp_kdp_TAC_TN_mk
+  - generic [ref=e33]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - heading "Help Topics" [level=3] [ref=e39]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - generic [ref=e44]:
+              - text: Help
+              - list [ref=e45]:
+                - listitem [ref=e46]:
+                  - link "KDP Help Center Home" [ref=e48] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634280
+          - listitem [ref=e49]:
+            - generic [ref=e50]:
+              - text: Account & Taxes
+              - list [ref=e51]:
+                - listitem [ref=e52]:
+                  - link "Set up your KDP account" [ref=e54] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHASDBMPJDXLKXBC
+                - listitem [ref=e55]:
+                  - link "CreateSpace Account" [ref=e57] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GSJULX3WGP36HQ3R
+                - listitem [ref=e58]:
+                  - link "Tax Information" [ref=e60] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723290
+          - listitem [ref=e61]:
+            - generic [ref=e62]:
+              - text: Book Formatting
+              - list [ref=e63]:
+                - listitem [ref=e64]:
+                  - link "Format Your Paperback" [ref=e66] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201834190
+                - listitem [ref=e67]:
+                  - link "Format Your Hardcover" [ref=e69] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GKYZRXFBZH2LDXAK
+                - listitem [ref=e70]:
+                  - link "Format Your eBook" [ref=e72] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723130
+                - listitem [ref=e73]:
+                  - link "Tools and Resources" [ref=e75] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723100
+          - listitem [ref=e76]:
+            - generic [ref=e77]:
+              - text: KDP Publishing
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Start publishing with KDP" [ref=e81] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHKDSCW2KQ3K4UU4
+                - listitem [ref=e82]:
+                  - link "Create a Book" [ref=e84] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202172740
+                - listitem [ref=e85]:
+                  - link "Hardcover" [ref=e87] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GAVW3FZZAKA2KY3B
+                - listitem [ref=e88]:
+                  - link "Start a Book Series" [ref=e90] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GMFKBUS43QQ5AJ5A
+          - listitem [ref=e91]:
+            - generic [ref=e92]:
+              - text: Orders & Book Copies
+              - list [ref=e93]:
+                - listitem [ref=e94]:
+                  - generic [ref=e95]:
+                    - link "Proof and Author Copies" [ref=e96] [cursor=pointer]:
+                      - /url: /en_US/help/topic/G7BBN68RYX5UMDZF
+                    - list [ref=e97]:
+                      - listitem [ref=e98]:
+                        - link "How do I order a proof or author copy?" [ref=e100] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GVEG4YA9G2T7N6DR
+                      - listitem [ref=e101]:
+                        - link "How much do proof or author copies cost?" [ref=e103] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G2MYNEKHT443C2H2
+                      - listitem [ref=e104]:
+                        - link "What is the cost to ship my proof or author copy?" [ref=e106] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GG6GRS7TKXVG6AGW
+                      - listitem [ref=e107]:
+                        - link "When will my proof or author copy arrive?" [ref=e109] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GL9S534PE857E2CN
+                      - listitem [ref=e110]:
+                        - link "I’m getting an error ordering my author copy" [ref=e112] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G7YLXK7MAGCQFGBK
+                      - listitem [ref=e113]:
+                        - link "I’m getting an error ordering my proof copy" [ref=e115] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GYJLDRTEXRQQA9BY
+                      - listitem [ref=e116]:
+                        - link "My proof or author copy came damaged" [ref=e118] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GGTUGK894PSSL9K9
+                      - listitem [ref=e119]:
+                        - link "My proof or author copy didn’t arrive on time" [ref=e121] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GNMWU4A5K45MUNZA
+                      - listitem [ref=e122]:
+                        - link "My proof or author copy has printing errors" [ref=e124] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GUU6HFZG3BZ5GRTY
+          - listitem [ref=e125]:
+            - generic [ref=e126]:
+              - text: Amazon Store & Detail Page
+              - list [ref=e127]:
+                - listitem [ref=e128]:
+                  - link "KDP Categories" [ref=e130] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652170
+                - listitem [ref=e131]:
+                  - link "Read Sample (Look Inside the Book)" [ref=e133] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644250
+                - listitem [ref=e134]:
+                  - link "Customer Reviews" [ref=e136] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202101910
+                - listitem [ref=e137]:
+                  - link "Search Results" [ref=e139] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GATLM5TG2NFRXQ89
+                - listitem [ref=e140]:
+                  - link "Link Your Books Together" [ref=e142] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652220
+                - listitem [ref=e143]:
+                  - link "Sales Ranking" [ref=e145] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201648140
+                - listitem [ref=e146]:
+                  - link "Book Trends Data" [ref=e148] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G3WC49TM63DUM4VW
+                - listitem [ref=e149]:
+                  - link "Recaps" [ref=e151] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHY9YRK5N6ZQJTNJ
+          - listitem [ref=e152]:
+            - generic [ref=e153]:
+              - text: Marketing & Distribution
+              - list [ref=e154]:
+                - listitem [ref=e155]:
+                  - link "Guidelines for use of the Available at Amazon Badge by KDP Publishers" [ref=e157] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G9WES4WJAC3GUVSV
+                - listitem [ref=e158]:
+                  - link "Ways to Promote Your Book" [ref=e160] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQSKV8L8EM6APYHN
+                - listitem [ref=e161]:
+                  - link "KDP Select" [ref=e163] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200798990
+                - listitem [ref=e164]:
+                  - link "Author Central" [ref=e166] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644310
+                - listitem [ref=e167]:
+                  - link "A+ Content" [ref=e169] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHL7P99B7AA543CN
+                - listitem [ref=e170]:
+                  - link "Advertising for KDP books" [ref=e172] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201499010
+                - listitem [ref=e173]:
+                  - link "Expanded Distribution" [ref=e175] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQTT4W3T5AYK7L45
+                - listitem [ref=e176]:
+                  - link "Merchandising Tips" [ref=e178] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200673650
+                - listitem [ref=e179]:
+                  - link "Nominate Your eBook for a Promotion (Beta)" [ref=e181] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHNKT7V426GVDM3G
+          - listitem [ref=e182]:
+            - generic [ref=e183]:
+              - text: Book Updates
+              - list [ref=e184]:
+                - listitem [ref=e185]:
+                  - link "Update Your Book" [ref=e187] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GBMC3A6JNGW9DU7X
+          - listitem [ref=e188]:
+            - generic [ref=e189]:
+              - text: Payments & Reports
+              - list [ref=e190]:
+                - listitem [ref=e191]:
+                  - link "Royalties" [ref=e193] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202181110
+                - listitem [ref=e194]:
+                  - link "KDP Reports" [ref=e196] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GVTTXHKHVPAPBEDQ
+                - listitem [ref=e197]:
+                  - link "KDP Payments" [ref=e199] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200641050
+          - listitem [ref=e200]:
+            - generic [ref=e201]:
+              - text: Legal & Content Guidelines
+              - list [ref=e202]:
+                - listitem [ref=e203]:
+                  - link "Kindle Direct Publishing Terms and Conditions" [ref=e205] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200627430
+                - listitem [ref=e206]:
+                  - link "Program Policies" [ref=e208] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634540
+          - listitem [ref=e209]:
+            - generic [ref=e210]:
+              - text: User Guides
+              - list [ref=e211]:
+                - listitem [ref=e212]:
+                  - link "Kindle Publishing Guidelines" [ref=e214] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GU72M65VRFPH43L6
+                - listitem [ref=e215]:
+                  - link "KDP Jumpstart" [ref=e217] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202187740
+                - listitem [ref=e218]:
+                  - link "KDP University" [ref=e220] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200783400
+      - generic [ref=e221]:
+        - heading "Contact Us" [level=3] [ref=e224]
+        - generic [ref=e226]:
+          - paragraph [ref=e227]: Have feedback? Can't find your answer in our Help pages?
+          - link "Contact Us" [ref=e230] [cursor=pointer]:
+            - /url: /en_US/contact-us
+    - generic [ref=e232]:
+      - generic [ref=e238]:
+        - searchbox "Topic or Keyword" [ref=e242]
+        - generic [ref=e246] [cursor=pointer]:
+          - button "Search Help" [ref=e247]
+          - generic [ref=e248]: Search Help
+      - generic [ref=e249]:
+        - text: Orders & Book Copies
+        - link "Proof and Author Copies" [ref=e251] [cursor=pointer]:
+          - /url: /en_US/help/topic/G7BBN68RYX5UMDZF
+      - generic [ref=e253]:
+        - heading "Proof and Author Copies" [level=2] [ref=e254]
+        - generic [ref=e255]:
+          - text: Proof and author copies differ from copies that are purchased directly from the Amazon website.
+          - text: Proof copies feature a “Not for Resale” watermark and unique barcode with no ISBN. Proofs are intended as a test copy for you to review prior to submitting for publication.
+          - text: Author copies are prints of your live book offered to you at print cost. Author copies don’t include unpublished (draft) changes you’ve made on KDP. You are welcome to resell or give away author copies you ordered from KDP.
+          - text: You won’t receive any royalties for the purchase or resale of a proof or author copy, and proof or author copy orders won’t appear in your KDP Reports. You’ll be able to view any past orders in your Amazon order history.
+          - separator [ref=e256]
+          - table [ref=e257]:
+            - rowgroup [ref=e258]:
+              - row "ORDER COPIES Learn more about how to place an order for a proof or author copy, how to calculate proof and author copy prices, available shipping options and costs, and how to schedule a Release Date. ORDER ISSUES For problems placing your order, check our resources for proof copies or author copies to resolve common issues. ORDER STATUS AND TRACKING Learn how to find order status and tracking information about an order you already placed." [ref=e259]:
+                - cell "ORDER COPIES Learn more about how to place an order for a proof or author copy, how to calculate proof and author copy prices, available shipping options and costs, and how to schedule a Release Date." [ref=e260]:
+                  - generic [ref=e263]:
+                    - heading "ORDER COPIES" [level=3] [ref=e264]
+                    - separator [ref=e265]
+                    - paragraph [ref=e266]:
+                      - text: Learn more about
+                      - link "how to place an order" [ref=e267] [cursor=pointer]:
+                        - /url: /help?topicId=GVEG4YA9G2T7N6DR
+                      - text: for a proof or author copy,
+                      - link "how to calculate" [ref=e268] [cursor=pointer]:
+                        - /url: /help?topicId=G2MYNEKHT443C2H2
+                      - text: proof and author copy prices, available
+                      - link "shipping options and costs" [ref=e269] [cursor=pointer]:
+                        - /url: /help?topicId=GG6GRS7TKXVG6AGW
+                      - text: ", and how to schedule a"
+                      - link "Release Date" [ref=e270] [cursor=pointer]:
+                        - /url: /help?topicId=GDTMGBCWHAY35NK4
+                      - text: .
+                - cell "ORDER ISSUES For problems placing your order, check our resources for proof copies or author copies to resolve common issues." [ref=e271]:
+                  - generic [ref=e274]:
+                    - heading "ORDER ISSUES" [level=3] [ref=e275]
+                    - separator [ref=e276]
+                    - paragraph [ref=e277]:
+                      - text: For problems placing your order, check our resources for
+                      - link "proof copies" [ref=e278] [cursor=pointer]:
+                        - /url: /help?topicId=GYJLDRTEXRQQA9BY
+                      - text: or
+                      - link "author copies" [ref=e279] [cursor=pointer]:
+                        - /url: /help?topicId=G7YLXK7MAGCQFGBK
+                      - text: to resolve common issues.
+                - cell "ORDER STATUS AND TRACKING Learn how to find order status and tracking information about an order you already placed." [ref=e280]:
+                  - generic [ref=e282]:
+                    - heading "ORDER STATUS AND TRACKING" [level=3] [ref=e283]
+                    - separator [ref=e284]
+                    - paragraph [ref=e285]:
+                      - text: Learn how to
+                      - link "find order status and tracking information" [ref=e286] [cursor=pointer]:
+                        - /url: /help?topicId=GL9S534PE857E2CN
+                      - text: about an order you already placed.
+          - separator [ref=e287]
+          - table [ref=e288]:
+            - rowgroup [ref=e289]:
+              - row "DEFECTIVE ORDERS If you received a copy you believe has printing errors, visit My proof or author copy has printing errors. DAMAGED ORDERS Learn what to do if you received a damaged copy, or would like to give packaging feedback. DELAYED ORDERS Learn what to do if you've tracked your order and it didn't arrive by the delivery estimate." [ref=e290]:
+                - cell "DEFECTIVE ORDERS If you received a copy you believe has printing errors, visit My proof or author copy has printing errors." [ref=e291]:
+                  - generic [ref=e294]:
+                    - heading "DEFECTIVE ORDERS" [level=3] [ref=e295]
+                    - separator [ref=e296]
+                    - paragraph [ref=e297]:
+                      - text: If you received a copy you believe has printing errors, visit
+                      - link "My proof or author copy has printing errors" [ref=e298] [cursor=pointer]:
+                        - /url: /help?topicId=GUU6HFZG3BZ5GRTY
+                      - text: .
+                - cell "DAMAGED ORDERS Learn what to do if you received a damaged copy, or would like to give packaging feedback." [ref=e299]:
+                  - generic [ref=e302]:
+                    - heading "DAMAGED ORDERS" [level=3] [ref=e303]
+                    - separator [ref=e304]
+                    - paragraph [ref=e305]:
+                      - text: Learn
+                      - link "what to do if you received a damaged copy" [ref=e306] [cursor=pointer]:
+                        - /url: /help?topicId=GGTUGK894PSSL9K9
+                      - text: ", or would like to give packaging feedback."
+                - cell "DELAYED ORDERS Learn what to do if you've tracked your order and it didn't arrive by the delivery estimate." [ref=e307]:
+                  - generic [ref=e309]:
+                    - heading "DELAYED ORDERS" [level=3] [ref=e310]
+                    - separator [ref=e311]
+                    - paragraph [ref=e312]:
+                      - text: Learn
+                      - link "what to do" [ref=e313] [cursor=pointer]:
+                        - /url: /help?topicId=GNMWU4A5K45MUNZA
+                      - text: if you've tracked your order and it didn't arrive by the delivery estimate.
+          - separator [ref=e314]
+          - generic [ref=e315]:
+            - paragraph [ref=e316]:
+              - text: To learn more about ordering
+              - link "Proof" [ref=e317] [cursor=pointer]:
+                - /url: https://youtu.be/eZUv_IQwt3U
+              - text: and
+              - link "Author" [ref=e318] [cursor=pointer]:
+                - /url: https://youtu.be/knF6JaqkzVs
+              - text: "copies, check out our videos below on YouTube:"
+            - table [ref=e319]:
+              - rowgroup [ref=e320]:
+                - row [ref=e321]:
+                  - cell [ref=e322]:
+                    - link [ref=e323] [cursor=pointer]:
+                      - /url: https://youtu.be/eZUv_IQwt3U
+                      - img [ref=e324]
+                  - cell [ref=e325]:
+                    - link [ref=e326] [cursor=pointer]:
+                      - /url: https://youtu.be/knF6JaqkzVs
+  - generic [ref=e327]:
+    - generic [ref=e329]:
+      - generic:
+        - generic [ref=e336]:
+          - paragraph [ref=e340]:
+            - generic [ref=e341]:
+              - text: Make more money and reach more readers through Kindle Unlimited.
+              - link "Learn More" [ref=e342] [cursor=pointer]:
+                - /url: https://kdp.amazon.com/en_US/select
+          - img "KDP Select logo" [ref=e343]
+        - generic [ref=e351]:
+          - paragraph [ref=e353]: Total KDP Select Author Earnings
+          - generic [ref=e355]:
+            - paragraph [ref=e357]: February 2026
+            - paragraph [ref=e359]: •
+            - paragraph [ref=e361]: $61.7 Million
+    - generic [ref=e362]:
+      - link "Amazon Kindle logo" [ref=e364] [cursor=pointer]:
+        - /url: http://www.amazon.com
+        - img "Amazon Kindle logo" [ref=e365]
+      - generic [ref=e366]:
+        - text: © 1996-2026, Amazon.com, Inc. or its affiliates. All Rights Reserved.
+        - text: Amazon and Kindle are trademarks of Amazon.com Inc. or its affiliates.
+      - link "Kindle Direct Publishing on Facebook, opens in a new window." [ref=e369] [cursor=pointer]:
+        - /url: https://www.facebook.com/KindleDirectPublishing
+      - link "Kindle Direct Publishing on X, opens in a new window." [ref=e372] [cursor=pointer]:
+        - /url: https://twitter.com/AmazonKDP
+      - link "Kindle Direct Publishing on Instagram, opens in a new window." [ref=e375] [cursor=pointer]:
+        - /url: https://www.instagram.com/amazonkdp?igsh=cmxubTlzbTAwdDl5
+      - generic [ref=e377]:
+        - link "KDP Select Earn more money and reach new readers" [ref=e379] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/select?ref_=kdp_kdp_TAC_FOOT_kdps
+          - generic [ref=e380]: KDP Select
+          - text: Earn more money and
+          - text: reach new readers
+        - link "KDP Community Connect with experts and fellow authors" [ref=e382] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+          - generic [ref=e383]: KDP Community
+          - text: Connect with experts
+          - text: and fellow authors
+        - link "CreateSpace Indie print publishing made easy" [ref=e385] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/createspace-transfer
+          - generic [ref=e386]: CreateSpace
+          - text: Indie print publishing
+          - text: made easy
+        - link "ACX Indie audiobook publishing made easy" [ref=e388] [cursor=pointer]:
+          - /url: https://www.acx.com/?utm_source=KDP&utm_medium=w&utm_campaign=home
+          - generic [ref=e389]: ACX
+          - text: Indie audiobook publishing
+          - text: made easy
+    - generic [ref=e391]:
+      - link "KDP Terms and Conditions" [ref=e392] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/terms-and-conditions?ref_=kdp_kdp_TAC_FOOT_tac
+      - text: "|"
+      - link "Privacy Notice" [ref=e393] [cursor=pointer]:
+        - /url: https://www.amazon.com/gp/help/customer/display.html?ie=UTF8&nodeId=468496
+      - text: "|"
+      - link "Conditions of Use" [ref=e394] [cursor=pointer]:
+        - /url: http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088
+      - text: "|"
+      - link "Contact Us" [ref=e395] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/contact-us?ref_=kdp_kdp_TAC_FOOT_cu
+      - text: "|"
+      - link "Join Our Team" [ref=e396] [cursor=pointer]:
+        - /url: https://www.amazon.jobs/en/teams/author-publisher-experience
+      - text: "|"
+      - link "kdp.amazon.co.jp" [ref=e397] [cursor=pointer]:
+        - /url: https://kdp.amazon.co.jp/

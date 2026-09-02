@@ -1,0 +1,1007 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e9]:
+      - button "English" [ref=e11] [cursor=pointer]: English
+      - text: "|"
+      - link "Help" [ref=e13] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/help?ref_=kdp_kdp_TAC_TN_help
+      - text: "|"
+      - link "Sign in" [ref=e14] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin?ref_=kdp_kdp_TAC_TN_si
+      - text: "|"
+      - button "Give Feedback" [ref=e17] [cursor=pointer]: Give Feedback
+    - separator [ref=e19]
+    - generic [ref=e21]:
+      - link [ref=e23] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin
+      - generic [ref=e25]:
+        - link "Bookshelf" [ref=e26] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/bookshelf?ref_=kdp_kdp_TAC_TN_bs
+        - text: "|"
+        - link "Reports" [ref=e27] [cursor=pointer]:
+          - /url: https://kdpreports.amazon.com/
+        - text: "|"
+        - link "Community" [ref=e28] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+        - text: "|"
+        - link "Marketing" [ref=e29] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/marketing/manager?ref_=kdp_kdp_TAC_TN_mk
+  - generic [ref=e33]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - heading "Help Topics" [level=3] [ref=e39]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - generic [ref=e44]:
+              - text: Help
+              - list [ref=e45]:
+                - listitem [ref=e46]:
+                  - link "KDP Help Center Home" [ref=e48] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634280
+          - listitem [ref=e49]:
+            - generic [ref=e50]:
+              - text: Account & Taxes
+              - list [ref=e51]:
+                - listitem [ref=e52]:
+                  - link "Set up your KDP account" [ref=e54] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHASDBMPJDXLKXBC
+                - listitem [ref=e55]:
+                  - link "CreateSpace Account" [ref=e57] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GSJULX3WGP36HQ3R
+                - listitem [ref=e58]:
+                  - link "Tax Information" [ref=e60] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723290
+          - listitem [ref=e61]:
+            - generic [ref=e62]:
+              - text: Book Formatting
+              - list [ref=e63]:
+                - listitem [ref=e64]:
+                  - link "Format Your Paperback" [ref=e66] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201834190
+                - listitem [ref=e67]:
+                  - link "Format Your Hardcover" [ref=e69] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GKYZRXFBZH2LDXAK
+                - listitem [ref=e70]:
+                  - link "Format Your eBook" [ref=e72] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723130
+                - listitem [ref=e73]:
+                  - link "Tools and Resources" [ref=e75] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723100
+          - listitem [ref=e76]:
+            - generic [ref=e77]:
+              - text: KDP Publishing
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Start publishing with KDP" [ref=e81] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHKDSCW2KQ3K4UU4
+                - listitem [ref=e82]:
+                  - link "Create a Book" [ref=e84] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202172740
+                - listitem [ref=e85]:
+                  - link "Hardcover" [ref=e87] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GAVW3FZZAKA2KY3B
+                - listitem [ref=e88]:
+                  - link "Start a Book Series" [ref=e90] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GMFKBUS43QQ5AJ5A
+          - listitem [ref=e91]:
+            - generic [ref=e92]:
+              - text: Orders & Book Copies
+              - list [ref=e93]:
+                - listitem [ref=e94]:
+                  - link "Proof and Author Copies" [ref=e96] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G7BBN68RYX5UMDZF
+          - listitem [ref=e97]:
+            - generic [ref=e98]:
+              - text: Amazon Store & Detail Page
+              - list [ref=e99]:
+                - listitem [ref=e100]:
+                  - link "KDP Categories" [ref=e102] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652170
+                - listitem [ref=e103]:
+                  - link "Read Sample (Look Inside the Book)" [ref=e105] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644250
+                - listitem [ref=e106]:
+                  - link "Customer Reviews" [ref=e108] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202101910
+                - listitem [ref=e109]:
+                  - link "Search Results" [ref=e111] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GATLM5TG2NFRXQ89
+                - listitem [ref=e112]:
+                  - link "Link Your Books Together" [ref=e114] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652220
+                - listitem [ref=e115]:
+                  - link "Sales Ranking" [ref=e117] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201648140
+                - listitem [ref=e118]:
+                  - link "Book Trends Data" [ref=e120] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G3WC49TM63DUM4VW
+                - listitem [ref=e121]:
+                  - link "Recaps" [ref=e123] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHY9YRK5N6ZQJTNJ
+          - listitem [ref=e124]:
+            - generic [ref=e125]:
+              - text: Marketing & Distribution
+              - list [ref=e126]:
+                - listitem [ref=e127]:
+                  - link "Guidelines for use of the Available at Amazon Badge by KDP Publishers" [ref=e129] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G9WES4WJAC3GUVSV
+                - listitem [ref=e130]:
+                  - link "Ways to Promote Your Book" [ref=e132] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQSKV8L8EM6APYHN
+                - listitem [ref=e133]:
+                  - link "KDP Select" [ref=e135] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200798990
+                - listitem [ref=e136]:
+                  - link "Author Central" [ref=e138] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644310
+                - listitem [ref=e139]:
+                  - link "A+ Content" [ref=e141] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHL7P99B7AA543CN
+                - listitem [ref=e142]:
+                  - link "Advertising for KDP books" [ref=e144] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201499010
+                - listitem [ref=e145]:
+                  - link "Expanded Distribution" [ref=e147] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQTT4W3T5AYK7L45
+                - listitem [ref=e148]:
+                  - link "Merchandising Tips" [ref=e150] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200673650
+                - listitem [ref=e151]:
+                  - link "Nominate Your eBook for a Promotion (Beta)" [ref=e153] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHNKT7V426GVDM3G
+          - listitem [ref=e154]:
+            - generic [ref=e155]:
+              - text: Book Updates
+              - list [ref=e156]:
+                - listitem [ref=e157]:
+                  - link "Update Your Book" [ref=e159] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GBMC3A6JNGW9DU7X
+          - listitem [ref=e160]:
+            - generic [ref=e161]:
+              - text: Payments & Reports
+              - list [ref=e162]:
+                - listitem [ref=e163]:
+                  - link "Royalties" [ref=e165] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202181110
+                - listitem [ref=e166]:
+                  - link "KDP Reports" [ref=e168] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GVTTXHKHVPAPBEDQ
+                - listitem [ref=e169]:
+                  - link "KDP Payments" [ref=e171] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200641050
+          - listitem [ref=e172]:
+            - generic [ref=e173]:
+              - text: Legal & Content Guidelines
+              - list [ref=e174]:
+                - listitem [ref=e175]:
+                  - link "Kindle Direct Publishing Terms and Conditions" [ref=e177] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200627430
+                - listitem [ref=e178]:
+                  - link "Program Policies" [ref=e180] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634540
+          - listitem [ref=e181]:
+            - generic [ref=e182]:
+              - text: User Guides
+              - list [ref=e183]:
+                - listitem [ref=e184]:
+                  - link "Kindle Publishing Guidelines" [ref=e186] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GU72M65VRFPH43L6
+                - listitem [ref=e187]:
+                  - link "KDP Jumpstart" [ref=e189] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202187740
+                - listitem [ref=e190]:
+                  - link "KDP University" [ref=e192] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200783400
+      - generic [ref=e193]:
+        - heading "Contact Us" [level=3] [ref=e196]
+        - generic [ref=e198]:
+          - paragraph [ref=e199]: Have feedback? Can't find your answer in our Help pages?
+          - link "Contact Us" [ref=e202] [cursor=pointer]:
+            - /url: /en_US/contact-us
+    - generic [ref=e204]:
+      - generic [ref=e210]:
+        - searchbox "Topic or Keyword" [ref=e214]
+        - generic [ref=e218] [cursor=pointer]:
+          - button "Search Help" [ref=e219]
+          - generic [ref=e220]: Search Help
+      - generic [ref=e223]:
+        - heading "Build Your Book - Format a Paperback Manuscript (Word for Windows)" [level=2] [ref=e224]
+        - generic [ref=e225]:
+          - text: In this step-by-step video guide, we walk you through formatting a paperback manuscript in Microsoft Word. The information is specific to the 2016 version of Word, but the steps are similar in most versions.
+          - paragraph
+          - text: See our separate guides for formatting a paperback in
+          - link "Microsoft Word for Mac" [ref=e226] [cursor=pointer]:
+            - /url: /help?topicId=GLRF8JDXY5LPE3TX
+          - text: and
+          - link "Pages for Mac" [ref=e227] [cursor=pointer]:
+            - /url: /help?topicId=G3TQWMMGK8528NDZ
+          - text: . Alternatively, you can try our
+          - link "Kindle Create" [ref=e228] [cursor=pointer]:
+            - /url: https://www.amazon.com/Kindle-Create/b?ie=UTF8&node=18292298011
+          - text: tool to format your paperback interiors.
+          - iframe [ref=e230]:
+            - generic "YouTube Video Player" [ref=f9e3]:
+              - generic [ref=f9e5]:
+                - link "Photo image of Amazon KDP" [ref=f9e7] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                - link "Introducing KDP Build Your Book" [ref=f9e10] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=KKqI8pY_L98
+                - button "Share" [ref=f9e12] [cursor=pointer]:
+                  - generic [ref=f9e13]:
+                    - img
+                  - generic [ref=f9e14]: Share
+              - button "Play" [ref=f9e17] [cursor=pointer]:
+                - img
+              - link "Watch on YouTube" [ref=f9e18] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=KKqI8pY_L98&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                - generic [ref=f9e19]: Watch on
+                - generic [ref=f9e20]:
+                  - img
+          - paragraph
+          - text: To help ensure that your book meets KDP's basic specifications, follow all the steps in this guide except those marked "advanced." If you want your book to meet the
+          - link "standards many designers follow" [ref=e231] [cursor=pointer]:
+            - /url: /help?topicId=GDDYZG2C7RVF5N9J
+          - text: ", complete all the steps. If you want details on any step or prefer written guidance, pause the video and check out the step-by-step instructions. If you want to print all the instructions and tips, download this guide in PDF format:"
+          - link "Download instructions" [ref=e232] [cursor=pointer]:
+            - /url: https://images-na.ssl-images-amazon.com/images/G/01/15/29/95/40/91/96/15299540919613.pdf
+            - generic [ref=e234]:
+              - button "Download instructions" [ref=e235]
+              - generic [ref=e236]: Download instructions
+          - generic [ref=e239]:
+            - heading "Contents" [level=3] [ref=e240]
+            - separator [ref=e241]
+            - list [ref=e242]:
+              - listitem [ref=e243]:
+                - link "Setting trim size and margins" [ref=e244] [cursor=pointer]:
+                  - /url: "#step01"
+              - listitem [ref=e245]:
+                - link "Modifying styles" [ref=e246] [cursor=pointer]:
+                  - /url: "#step02"
+              - listitem [ref=e247]:
+                - link "Formatting chapters" [ref=e248] [cursor=pointer]:
+                  - /url: "#step03"
+              - listitem [ref=e249]:
+                - link "Formatting front matter" [ref=e250] [cursor=pointer]:
+                  - /url: "#step04"
+              - listitem [ref=e251]:
+                - link "Adding pagination" [ref=e252] [cursor=pointer]:
+                  - /url: "#step05"
+              - listitem [ref=e253]:
+                - link "Adding headers (advanced)" [ref=e254] [cursor=pointer]:
+                  - /url: "#step06"
+              - listitem [ref=e255]:
+                - link "Formatting chapter title pages (advanced)" [ref=e256] [cursor=pointer]:
+                  - /url: "#step07"
+              - listitem [ref=e257]:
+                - link "Adding images (advanced)" [ref=e258] [cursor=pointer]:
+                  - /url: "#step08"
+              - listitem [ref=e259]:
+                - link "Creating a table of contents" [ref=e260] [cursor=pointer]:
+                  - /url: "#step09"
+              - listitem [ref=e261]:
+                - link "Proofing and exporting to PDF" [ref=e262] [cursor=pointer]:
+                  - /url: "#step10"
+          - separator [ref=e263]
+          - table [ref=e264]:
+            - rowgroup [ref=e265]:
+              - row [ref=e266]:
+                - cell [ref=e267]:
+                  - img [ref=e268]
+                - cell [ref=e269]:
+                  - heading "Setting trim size and margins" [level=3] [ref=e270]
+                  - text: "A few key terms before you start:"
+                  - list [ref=e271]:
+                    - listitem [ref=e272]:
+                      - text: Trim size. Your printed book's width and height. The most common trim size for paperbacks in the U.S. is 6" x 9" (15.24 x 22.86 cm), but you have several other
+                      - link "options" [ref=e273] [cursor=pointer]:
+                        - /url: /help?topicId=G201834180#trim
+                      - text: . In Word, you set your trim size with the Page Size option.
+                    - listitem [ref=e274]:
+                      - text: Bleed. Bleed is a printing term that refers to when printed objects on a page, such as images, background color, or graphics, extend past where the publication will be trimmed. This ensures your printed objects reach all the way to the edge of the page. When a book is printed, all pages are trimmed to the selected trim size by cutting 0.125” (3.2 mm) from the top, bottom, and outside edges. In order for objects on your page to reach all the way to the edge of the page, those objects must extend past where the page will be trimmed by 0.125” (3.2 mm). Accounting for bleed is important because it prevents a white border from appearing at the edge of the page when the book is trimmed. The video and step-by-step instructions explain how to set page size and margins for books with and without bleed. For more information on bleed see our
+                      - link "Print Options" [ref=e275] [cursor=pointer]:
+                        - /url: /help?topicId=G201834180
+                      - text: Help page.
+                    - listitem [ref=e276]:
+                      - text: "Margins. Every page has three outside margins (top, bottom, and side) and one inside margin (also called the gutter). Margins ensure your text isn’t cut off during manufacturing. Set your page size before you set your margins. Why? Margin size depends on page count and on whether you have elements that bleed. See this chart to find your margin size:"
+                      - table [ref=e277]:
+                        - rowgroup [ref=e278]:
+                          - row "Page count Inside (gutter) margins Outside margins (no bleed) Outside margins (with bleed)" [ref=e279]:
+                            - columnheader "Page count" [ref=e280]
+                            - columnheader "Inside (gutter) margins" [ref=e281]
+                            - columnheader "Outside margins (no bleed)" [ref=e282]
+                            - columnheader "Outside margins (with bleed)" [ref=e283]
+                          - row "24 to 150 pages 0.375 in (9.6 mm) at least 0.25 in (6.4 mm) at least 0.375 in (9.6 mm)" [ref=e284]:
+                            - cell "24 to 150 pages" [ref=e285]
+                            - cell "0.375 in (9.6 mm)" [ref=e286]
+                            - cell "at least 0.25 in (6.4 mm)" [ref=e287]
+                            - cell "at least 0.375 in (9.6 mm)" [ref=e288]
+                          - row "151 to 300 pages 0.5 in (12.7 mm) at least 0.25 in (6.4 mm) at least 0.375 in (9.6 mm)" [ref=e289]:
+                            - cell "151 to 300 pages" [ref=e290]
+                            - cell "0.5 in (12.7 mm)" [ref=e291]
+                            - cell "at least 0.25 in (6.4 mm)" [ref=e292]
+                            - cell "at least 0.375 in (9.6 mm)" [ref=e293]
+                          - row "301 to 500 pages 0.625 in (15.9 mm) at least 0.25 in (6.4 mm) at least 0.375 in (9.6 mm)" [ref=e294]:
+                            - cell "301 to 500 pages" [ref=e295]
+                            - cell "0.625 in (15.9 mm)" [ref=e296]
+                            - cell "at least 0.25 in (6.4 mm)" [ref=e297]
+                            - cell "at least 0.375 in (9.6 mm)" [ref=e298]
+                          - row "501 to 700 pages 0.75 in (19.1 mm) at least 0.25 in (6.4 mm) at least 0.375 in (9.6 mm)" [ref=e299]:
+                            - cell "501 to 700 pages" [ref=e300]
+                            - cell "0.75 in (19.1 mm)" [ref=e301]
+                            - cell "at least 0.25 in (6.4 mm)" [ref=e302]
+                            - cell "at least 0.375 in (9.6 mm)" [ref=e303]
+                          - row "701 to 828 pages 0.875 in (22.3 mm) at least 0.25 in (6.4 mm) at least 0.375 in (9.6 mm)" [ref=e304]:
+                            - cell "701 to 828 pages" [ref=e305]
+                            - cell "0.875 in (22.3 mm)" [ref=e306]
+                            - cell "at least 0.25 in (6.4 mm)" [ref=e307]
+                            - cell "at least 0.375 in (9.6 mm)" [ref=e308]
+                      - iframe [ref=e310]:
+                        - generic "YouTube Video Player" [ref=f10e3]:
+                          - generic [ref=f10e5]:
+                            - link "Photo image of Amazon KDP" [ref=f10e8] [cursor=pointer]:
+                              - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                            - 'link "Setting page size and margins: For books without bleed" [ref=f10e11] [cursor=pointer]':
+                              - /url: https://www.youtube.com/watch?v=9QO_yF7UnpU
+                            - button "Share" [ref=f10e13] [cursor=pointer]:
+                              - generic [ref=f10e14]:
+                                - img
+                              - generic [ref=f10e15]: Share
+                          - button "Play" [ref=f10e18] [cursor=pointer]:
+                            - img
+                          - link "Watch on YouTube" [ref=f10e19] [cursor=pointer]:
+                            - /url: https://www.youtube.com/watch?v=9QO_yF7UnpU&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                            - generic [ref=f10e20]: Watch on
+                            - generic [ref=f10e21]:
+                              - img
+                      - 'link "Step-by-step instructions: Setting page size and margins (no bleed)" [ref=e313] [cursor=pointer]':
+                        - /url: javascript:void(0)
+                        - 'heading "Step-by-step instructions: Setting page size and margins (no bleed)" [level=4] [ref=e316]'
+                      - iframe [ref=e318]:
+                        - generic "YouTube Video Player" [ref=f11e3]:
+                          - generic [ref=f11e5]:
+                            - link "Photo image of Amazon KDP" [ref=f11e8] [cursor=pointer]:
+                              - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                            - 'link "Setting page size and margins: For books with bleed" [ref=f11e11] [cursor=pointer]':
+                              - /url: https://www.youtube.com/watch?v=1WzVNHezSWo
+                            - button "Share" [ref=f11e13] [cursor=pointer]:
+                              - generic [ref=f11e14]:
+                                - img
+                              - generic [ref=f11e15]: Share
+                          - button "Play" [ref=f11e18] [cursor=pointer]:
+                            - img
+                          - link "Watch on YouTube" [ref=f11e19] [cursor=pointer]:
+                            - /url: https://www.youtube.com/watch?v=1WzVNHezSWo&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                            - generic [ref=f11e20]: Watch on
+                            - generic [ref=f11e21]:
+                              - img
+                      - 'link "Step-by-step instructions: Setting page size and margins (bleed)" [ref=e321] [cursor=pointer]':
+                        - /url: javascript:void(0)
+                        - 'heading "Step-by-step instructions: Setting page size and margins (bleed)" [level=4] [ref=e324]'
+          - separator [ref=e325]
+          - table [ref=e326]:
+            - rowgroup [ref=e327]:
+              - 'row "Modifying styles for a custom look Using the styles function in Word can help you ensure your book''s font and spacing is consistent. You can use the preset Styles in Microsoft Word or modify them for a custom look. Using styles also saves you time because you don''t have to format the font and spacing for each part of your book. Step-by-step instructions: Setting and applying styles" [ref=e328]':
+                - cell [ref=e329]:
+                  - img [ref=e330]
+                - 'cell "Modifying styles for a custom look Using the styles function in Word can help you ensure your book''s font and spacing is consistent. You can use the preset Styles in Microsoft Word or modify them for a custom look. Using styles also saves you time because you don''t have to format the font and spacing for each part of your book. Step-by-step instructions: Setting and applying styles" [ref=e331]':
+                  - heading "Modifying styles for a custom look" [level=3] [ref=e332]
+                  - text: Using the styles function in Word can help you ensure your book's font and spacing is consistent. You can use the preset Styles in Microsoft Word or modify them for a custom look. Using styles also saves you time because you don't have to format the font and spacing for each part of your book.
+                  - iframe [ref=e334]:
+                    - generic "YouTube Video Player" [ref=f12e3]:
+                      - generic [ref=f12e5]:
+                        - link "Photo image of Amazon KDP" [ref=f12e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Applying Normal Style" [ref=f12e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=qgrjTWpbc1E
+                        - button "Share" [ref=f12e13] [cursor=pointer]:
+                          - generic [ref=f12e14]:
+                            - img
+                          - generic [ref=f12e15]: Share
+                      - button "Play" [ref=f12e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f12e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=qgrjTWpbc1E&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f12e20]: Watch on
+                        - generic [ref=f12e21]:
+                          - img
+                  - iframe [ref=e336]:
+                    - generic "YouTube Video Player" [ref=f13e3]:
+                      - generic [ref=f13e5]:
+                        - link "Photo image of Amazon KDP" [ref=f13e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Setting the Heading 1 Style" [ref=f13e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=4P6YYqmwf-E
+                        - button "Share" [ref=f13e13] [cursor=pointer]:
+                          - generic [ref=f13e14]:
+                            - img
+                          - generic [ref=f13e15]: Share
+                      - button "Play" [ref=f13e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f13e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=4P6YYqmwf-E&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f13e20]: Watch on
+                        - generic [ref=f13e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Setting and applying styles" [ref=e339] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Setting and applying styles" [level=4] [ref=e342]'
+          - separator [ref=e343]
+          - table [ref=e344]:
+            - rowgroup [ref=e345]:
+              - 'row "Formatting chapters (section breaks and chapter titles) Why this step matters: Section breaks. To ensure your content begins on the correct page, use section breaks. Section breaks allow you to change the formatting of a specific section without affecting other sections. Add a section break between the front matter and book body to distinguish these parts of the book. Also, use section breaks so each chapter title page starts on its own page. Chapter titles. When you format each chapter title page, apply the Heading 1 style to each chapter title. In addition to the consistent look Heading 1 provides throughout your book, using Heading 1 tags the chapter title so it will appear in the table of contents, which is explained in Step 9. Step-by-step instructions: Adding section breaks Step-by-step instructions: Formatting chapter title pages" [ref=e346]':
+                - cell [ref=e347]:
+                  - img [ref=e348]
+                - 'cell "Formatting chapters (section breaks and chapter titles) Why this step matters: Section breaks. To ensure your content begins on the correct page, use section breaks. Section breaks allow you to change the formatting of a specific section without affecting other sections. Add a section break between the front matter and book body to distinguish these parts of the book. Also, use section breaks so each chapter title page starts on its own page. Chapter titles. When you format each chapter title page, apply the Heading 1 style to each chapter title. In addition to the consistent look Heading 1 provides throughout your book, using Heading 1 tags the chapter title so it will appear in the table of contents, which is explained in Step 9. Step-by-step instructions: Adding section breaks Step-by-step instructions: Formatting chapter title pages" [ref=e349]':
+                  - heading "Formatting chapters (section breaks and chapter titles)" [level=3] [ref=e350]
+                  - text: "Why this step matters:"
+                  - list [ref=e351]:
+                    - listitem [ref=e352]: Section breaks. To ensure your content begins on the correct page, use section breaks. Section breaks allow you to change the formatting of a specific section without affecting other sections. Add a section break between the front matter and book body to distinguish these parts of the book. Also, use section breaks so each chapter title page starts on its own page.
+                    - listitem [ref=e353]: Chapter titles. When you format each chapter title page, apply the Heading 1 style to each chapter title. In addition to the consistent look Heading 1 provides throughout your book, using Heading 1 tags the chapter title so it will appear in the table of contents, which is explained in Step 9.
+                  - iframe [ref=e355]:
+                    - generic [active] [ref=f14e1]:
+                      - generic "YouTube Video Player" [ref=f14e3]
+                      - generic [ref=f14e5]:
+                        - generic:
+                          - generic:
+                            - button "Play video" [ref=f14e10] [cursor=pointer]
+                            - button "Hide player controls" [ref=f14e12] [cursor=pointer]
+                            - generic [ref=f14e14]:
+                              - generic [ref=f14e19]:
+                                - generic [ref=f14e20]:
+                                  - link "Adding section breaks" [ref=f14e21] [cursor=pointer]:
+                                    - /url: https://www.youtube.com/watch?v=zlshw_i32vE
+                                  - link "Amazon KDP" [ref=f14e22] [cursor=pointer]:
+                                    - /url: /channel/UC1CxCuzTh_u5aUg4jp01RJA
+                                    - generic [ref=f14e23]: Amazon KDP
+                                - generic [ref=f14e24]:
+                                  - button [ref=f14e25] [cursor=pointer]
+                                  - generic [ref=f14e27]:
+                                    - generic: Amazon KDP
+                                    - generic: 57.9K subscribers
+                              - generic [ref=f14e28]:
+                                - button "Share" [ref=f14e31] [cursor=pointer]:
+                                  - generic [ref=f14e35]:
+                                    - img
+                                - link "Watch on YouTube" [ref=f14e42] [cursor=pointer]:
+                                  - /url: https://www.youtube.com/watch?v=zlshw_i32vE
+                                  - generic [ref=f14e45]:
+                                    - text: Watch on
+                                    - img [ref=f14e47]:
+                                      - generic [ref=f14e49]:
+                                        - img
+                  - 'link "Step-by-step instructions: Adding section breaks" [ref=e358] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Adding section breaks" [level=4] [ref=e361]'
+                  - iframe [ref=e363]:
+                    - generic "YouTube Video Player" [ref=f15e3]:
+                      - generic [ref=f15e5]:
+                        - link "Photo image of Amazon KDP" [ref=f15e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - 'link "Formatting chapter title pages: Applying Heading 1" [ref=f15e11] [cursor=pointer]':
+                          - /url: https://www.youtube.com/watch?v=8Q0KHwdt3j4
+                        - button "Share" [ref=f15e13] [cursor=pointer]:
+                          - generic [ref=f15e14]:
+                            - img
+                          - generic [ref=f15e15]: Share
+                      - button "Play" [ref=f15e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f15e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=8Q0KHwdt3j4&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f15e20]: Watch on
+                        - generic [ref=f15e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Formatting chapter title pages" [ref=e366] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Formatting chapter title pages" [level=4] [ref=e369]'
+          - separator [ref=e370]
+          - table [ref=e371]:
+            - rowgroup [ref=e372]:
+              - 'row "Formatting front matter Front matter are the sections that come before the first chapter. Some elements are expected and others are optional, but there is a standard order. Learn more about front matter elements. Tip: Right-facing pages are odd numbered pages in printed books because the first piece of paper is on the right side, facing up from the open, printed book. The back of the cover is the left-facing page. Step-by-step instructions: Formatting front matter" [ref=e373]':
+                - cell [ref=e374]:
+                  - img [ref=e375]
+                - 'cell "Formatting front matter Front matter are the sections that come before the first chapter. Some elements are expected and others are optional, but there is a standard order. Learn more about front matter elements. Tip: Right-facing pages are odd numbered pages in printed books because the first piece of paper is on the right side, facing up from the open, printed book. The back of the cover is the left-facing page. Step-by-step instructions: Formatting front matter" [ref=e376]':
+                  - heading "Formatting front matter" [level=3] [ref=e377]
+                  - text: Front matter are the sections that come before the first chapter. Some elements are expected and others are optional, but there is a standard order. Learn more about
+                  - link "front matter elements" [ref=e378] [cursor=pointer]:
+                    - /url: /help?topicId=GDDYZG2C7RVF5N9J
+                  - text: .
+                  - text: "Tip: Right-facing pages are odd numbered pages in printed books because the first piece of paper is on the right side, facing up from the open, printed book. The back of the cover is the left-facing page."
+                  - iframe [ref=e380]:
+                    - generic [active] [ref=f16e1]:
+                      - generic "YouTube Video Player" [ref=f16e3]
+                      - generic [ref=f16e5]:
+                        - generic:
+                          - generic:
+                            - button "Play video" [ref=f16e10] [cursor=pointer]
+                            - button "Hide player controls" [ref=f16e12] [cursor=pointer]
+                            - generic [ref=f16e14]:
+                              - generic [ref=f16e19]:
+                                - generic [ref=f16e20]:
+                                  - link "Formatting front matter" [ref=f16e21] [cursor=pointer]:
+                                    - /url: https://www.youtube.com/watch?v=EMSQuXFnuDE
+                                  - link "Amazon KDP" [ref=f16e22] [cursor=pointer]:
+                                    - /url: /channel/UC1CxCuzTh_u5aUg4jp01RJA
+                                    - generic [ref=f16e23]: Amazon KDP
+                                - generic [ref=f16e24]:
+                                  - button [ref=f16e25] [cursor=pointer]
+                                  - generic [ref=f16e27]:
+                                    - generic: Amazon KDP
+                                    - generic: 57.9K subscribers
+                              - generic [ref=f16e28]:
+                                - button "Share" [ref=f16e31] [cursor=pointer]:
+                                  - generic [ref=f16e35]:
+                                    - img
+                                - link "Watch on YouTube" [ref=f16e42] [cursor=pointer]:
+                                  - /url: https://www.youtube.com/watch?v=EMSQuXFnuDE
+                                  - generic [ref=f16e45]:
+                                    - text: Watch on
+                                    - img [ref=f16e47]:
+                                      - generic [ref=f16e49]:
+                                        - img
+                  - 'link "Step-by-step instructions: Formatting front matter" [ref=e383] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Formatting front matter" [level=4] [ref=e386]'
+          - separator [ref=e387]
+          - table [ref=e388]:
+            - rowgroup [ref=e389]:
+              - 'row "Adding pagination Some books have different pagination styles between the front matter (Roman numerals) and book body (Arabic numerals). If you''re unsure whether to use different pagination styles (it''s not typical for novels), find books with content similar to yours to get an idea of what readers expect. To achieve different pagination styles, you have to use section breaks (see Step 3). Step-by-step instructions: Adding pagination Step-by-step instructions: Adding Roman numerals to front matter Step-by-step instructions: Removing page numbers" [ref=e390]':
+                - cell [ref=e391]:
+                  - img [ref=e392]
+                - 'cell "Adding pagination Some books have different pagination styles between the front matter (Roman numerals) and book body (Arabic numerals). If you''re unsure whether to use different pagination styles (it''s not typical for novels), find books with content similar to yours to get an idea of what readers expect. To achieve different pagination styles, you have to use section breaks (see Step 3). Step-by-step instructions: Adding pagination Step-by-step instructions: Adding Roman numerals to front matter Step-by-step instructions: Removing page numbers" [ref=e393]':
+                  - heading "Adding pagination" [level=3] [ref=e394]
+                  - text: Some books have different pagination styles between the front matter (Roman numerals) and book body (Arabic numerals). If you're unsure whether to use different pagination styles (it's not typical for novels), find books with content similar to yours to get an idea of what readers expect. To achieve different pagination styles, you have to use section breaks (see Step 3).
+                  - iframe [ref=e396]:
+                    - generic "YouTube Video Player" [ref=f17e3]:
+                      - generic [ref=f17e5]:
+                        - link "Photo image of Amazon KDP" [ref=f17e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Adding pagination" [ref=f17e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=gmeY3KfiOL0
+                        - button "Share" [ref=f17e13] [cursor=pointer]:
+                          - generic [ref=f17e14]:
+                            - img
+                          - generic [ref=f17e15]: Share
+                      - button "Play" [ref=f17e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f17e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=gmeY3KfiOL0&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f17e20]: Watch on
+                        - generic [ref=f17e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Adding pagination" [ref=e399] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Adding pagination" [level=4] [ref=e402]'
+                  - iframe [ref=e404]:
+                    - generic "YouTube Video Player" [ref=f18e3]:
+                      - generic [ref=f18e5]:
+                        - link "Photo image of Amazon KDP" [ref=f18e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - 'link "Adding page numbers: Adding Roman numerals to front matter" [ref=f18e11] [cursor=pointer]':
+                          - /url: https://www.youtube.com/watch?v=z_WeyLiS01o
+                        - button "Share" [ref=f18e13] [cursor=pointer]:
+                          - generic [ref=f18e14]:
+                            - img
+                          - generic [ref=f18e15]: Share
+                      - button "Play" [ref=f18e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f18e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=z_WeyLiS01o&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f18e20]: Watch on
+                        - generic [ref=f18e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Adding Roman numerals to front matter" [ref=e407] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Adding Roman numerals to front matter" [level=4] [ref=e410]'
+                  - iframe [ref=e412]:
+                    - generic "YouTube Video Player" [ref=f19e3]:
+                      - generic [ref=f19e5]:
+                        - link "Photo image of Amazon KDP" [ref=f19e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Removing page numbers" [ref=f19e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=KqNNZUzMrb8
+                        - button "Share" [ref=f19e13] [cursor=pointer]:
+                          - generic [ref=f19e14]:
+                            - img
+                          - generic [ref=f19e15]: Share
+                      - button "Play" [ref=f19e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f19e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=KqNNZUzMrb8&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f19e20]: Watch on
+                        - generic [ref=f19e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Removing page numbers" [ref=e415] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Removing page numbers" [level=4] [ref=e418]'
+          - separator [ref=e419]
+          - table [ref=e420]:
+            - rowgroup [ref=e421]:
+              - 'row "Adding headers (advanced) Alternating headers between the book title and author name is common in book design. To achieve different headers for the book content and front matter, you have to set up your file using section breaks (see Step 3). Step-by-step instructions: Adding headers" [ref=e422]':
+                - cell [ref=e423]:
+                  - img [ref=e424]
+                - 'cell "Adding headers (advanced) Alternating headers between the book title and author name is common in book design. To achieve different headers for the book content and front matter, you have to set up your file using section breaks (see Step 3). Step-by-step instructions: Adding headers" [ref=e425]':
+                  - heading "Adding headers (advanced)" [level=3] [ref=e426]
+                  - text: Alternating headers between the book title and author name is common in book design. To achieve different headers for the book content and front matter, you have to set up your file using section breaks (see Step 3).
+                  - iframe [ref=e428]:
+                    - generic "YouTube Video Player" [ref=f20e3]:
+                      - generic [ref=f20e5]:
+                        - link "Photo image of Amazon KDP" [ref=f20e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Adding headers" [ref=f20e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=PSIQaa5HIiE
+                        - button "Share" [ref=f20e13] [cursor=pointer]:
+                          - generic [ref=f20e14]:
+                            - img
+                          - generic [ref=f20e15]: Share
+                      - button "Play" [ref=f20e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f20e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=PSIQaa5HIiE&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f20e20]: Watch on
+                        - generic [ref=f20e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Adding headers" [ref=e431] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Adding headers" [level=4] [ref=e434]'
+          - separator [ref=e435]
+          - table [ref=e436]:
+            - rowgroup [ref=e437]:
+              - 'row "Formatting chapter title pages (advanced) Using a First Paragraph style and drop caps (a large capital letter typical for the first letter of the first word in a chapter) gives your chapter title page a professional look. If you want to use a drop cap, you might want to create a First Paragraph style with no indentation so the drop cap lines up with the paragraph alignment. Step-by-step instructions: Formatting chapter title pages Step-by-step instructions: Applying drop caps" [ref=e438]':
+                - cell [ref=e439]:
+                  - img [ref=e440]
+                - 'cell "Formatting chapter title pages (advanced) Using a First Paragraph style and drop caps (a large capital letter typical for the first letter of the first word in a chapter) gives your chapter title page a professional look. If you want to use a drop cap, you might want to create a First Paragraph style with no indentation so the drop cap lines up with the paragraph alignment. Step-by-step instructions: Formatting chapter title pages Step-by-step instructions: Applying drop caps" [ref=e441]':
+                  - heading "Formatting chapter title pages (advanced)" [level=3] [ref=e442]
+                  - text: Using a First Paragraph style and drop caps (a large capital letter typical for the first letter of the first word in a chapter) gives your chapter title page a professional look. If you want to use a drop cap, you might want to create a First Paragraph style with no indentation so the drop cap lines up with the paragraph alignment.
+                  - iframe [ref=e444]:
+                    - generic "YouTube Video Player" [ref=f21e3]:
+                      - generic [ref=f21e5]:
+                        - link "Photo image of Amazon KDP" [ref=f21e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - 'link "Formatting chapter title pages: First paragraph style" [ref=f21e11] [cursor=pointer]':
+                          - /url: https://www.youtube.com/watch?v=QpxgMOENwTQ
+                        - button "Share" [ref=f21e13] [cursor=pointer]:
+                          - generic [ref=f21e14]:
+                            - img
+                          - generic [ref=f21e15]: Share
+                      - button "Play" [ref=f21e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f21e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=QpxgMOENwTQ&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f21e20]: Watch on
+                        - generic [ref=f21e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Formatting chapter title pages" [ref=e447] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Formatting chapter title pages" [level=4] [ref=e450]'
+                  - iframe [ref=e452]:
+                    - generic "YouTube Video Player" [ref=f22e3]:
+                      - generic [ref=f22e5]:
+                        - link "Photo image of Amazon KDP" [ref=f22e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Applying drop caps" [ref=f22e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=x7rnrplQBEc
+                        - button "Share" [ref=f22e13] [cursor=pointer]:
+                          - generic [ref=f22e14]:
+                            - img
+                          - generic [ref=f22e15]: Share
+                      - button "Play" [ref=f22e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f22e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=x7rnrplQBEc&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f22e20]: Watch on
+                        - generic [ref=f22e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Applying drop caps" [ref=e455] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Applying drop caps" [level=4] [ref=e458]'
+          - separator [ref=e459]
+          - table [ref=e460]:
+            - rowgroup [ref=e461]:
+              - 'row "Adding images (advanced) This step shows you how to insert images for books with and without bleed. It also shows you how to positon and styles images. Before you insert images, make sure they are high resolution. Step-by-step instructions: Inserting images Step-by-step instructions: Sizing and positioning images (no bleed) Step-by-step instructions: Inserting images Step-by-step instructions: Sizing and positioning images (bleed) Step-by-step instructions: Styling images" [ref=e462]':
+                - cell [ref=e463]:
+                  - img [ref=e464]
+                - 'cell "Adding images (advanced) This step shows you how to insert images for books with and without bleed. It also shows you how to positon and styles images. Before you insert images, make sure they are high resolution. Step-by-step instructions: Inserting images Step-by-step instructions: Sizing and positioning images (no bleed) Step-by-step instructions: Inserting images Step-by-step instructions: Sizing and positioning images (bleed) Step-by-step instructions: Styling images" [ref=e465]':
+                  - heading "Adding images (advanced)" [level=3] [ref=e466]
+                  - text: This step shows you how to insert images for books with and without bleed. It also shows you how to positon and styles images. Before you insert images, make sure they are
+                  - link "high resolution" [ref=e467] [cursor=pointer]:
+                    - /url: /help?topicId=G202169030
+                  - text: .
+                  - iframe [ref=e469]:
+                    - generic "YouTube Video Player" [ref=f23e3]:
+                      - generic [ref=f23e5]:
+                        - link "Photo image of Amazon KDP" [ref=f23e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - 'link "Inserting images: For books without bleed" [ref=f23e11] [cursor=pointer]':
+                          - /url: https://www.youtube.com/watch?v=cuhrAybadX0
+                        - button "Share" [ref=f23e13] [cursor=pointer]:
+                          - generic [ref=f23e14]:
+                            - img
+                          - generic [ref=f23e15]: Share
+                      - button "Play" [ref=f23e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f23e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=cuhrAybadX0&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f23e20]: Watch on
+                        - generic [ref=f23e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Inserting images" [ref=e472] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Inserting images" [level=4] [ref=e475]'
+                  - iframe [ref=e477]:
+                    - generic [active] [ref=f24e1]:
+                      - generic "YouTube Video Player" [ref=f24e3]
+                      - generic [ref=f24e5]:
+                        - generic:
+                          - generic:
+                            - button "Play video" [ref=f24e10] [cursor=pointer]
+                            - button "Hide player controls" [ref=f24e12] [cursor=pointer]
+                            - generic [ref=f24e14]:
+                              - generic [ref=f24e19]:
+                                - generic [ref=f24e20]:
+                                  - 'link "Positioning images: For books without bleed" [ref=f24e21] [cursor=pointer]':
+                                    - /url: https://www.youtube.com/watch?v=ApbZ8egr02c
+                                  - link "Amazon KDP" [ref=f24e22] [cursor=pointer]:
+                                    - /url: /channel/UC1CxCuzTh_u5aUg4jp01RJA
+                                    - generic [ref=f24e23]: Amazon KDP
+                                - generic [ref=f24e24]:
+                                  - button [ref=f24e25] [cursor=pointer]
+                                  - generic [ref=f24e27]:
+                                    - generic: Amazon KDP
+                                    - generic: 57.9K subscribers
+                              - generic [ref=f24e28]:
+                                - button "Share" [ref=f24e31] [cursor=pointer]:
+                                  - generic [ref=f24e35]:
+                                    - img
+                                - link "Watch on YouTube" [ref=f24e42] [cursor=pointer]:
+                                  - /url: https://www.youtube.com/watch?v=ApbZ8egr02c
+                                  - generic [ref=f24e45]:
+                                    - text: Watch on
+                                    - img [ref=f24e47]:
+                                      - generic [ref=f24e49]:
+                                        - img
+                  - 'link "Step-by-step instructions: Sizing and positioning images (no bleed)" [ref=e480] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Sizing and positioning images (no bleed)" [level=4] [ref=e483]'
+                  - iframe [ref=e485]:
+                    - generic "YouTube Video Player" [ref=f25e3]:
+                      - generic [ref=f25e5]:
+                        - link "Photo image of Amazon KDP" [ref=f25e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - 'link "Inserting and positioning images: For books with bleed" [ref=f25e11] [cursor=pointer]':
+                          - /url: https://www.youtube.com/watch?v=vXYLzpUK-N0
+                        - button "Share" [ref=f25e13] [cursor=pointer]:
+                          - generic [ref=f25e14]:
+                            - img
+                          - generic [ref=f25e15]: Share
+                      - button "Play" [ref=f25e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f25e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=vXYLzpUK-N0&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f25e20]: Watch on
+                        - generic [ref=f25e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Inserting images" [ref=e488] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Inserting images" [level=4] [ref=e491]'
+                  - 'link "Step-by-step instructions: Sizing and positioning images (bleed)" [ref=e494] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Sizing and positioning images (bleed)" [level=4] [ref=e497]'
+                  - iframe [ref=e499]:
+                    - generic "YouTube Video Player" [ref=f26e3]:
+                      - generic [ref=f26e5]:
+                        - link "Photo image of Amazon KDP" [ref=f26e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Applying a style to an image" [ref=f26e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=51mATpJBU94
+                        - button "Share" [ref=f26e13] [cursor=pointer]:
+                          - generic [ref=f26e14]:
+                            - img
+                          - generic [ref=f26e15]: Share
+                      - button "Play" [ref=f26e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f26e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=51mATpJBU94&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f26e20]: Watch on
+                        - generic [ref=f26e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Styling images" [ref=e502] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Styling images" [level=4] [ref=e505]'
+          - separator [ref=e506]
+          - table [ref=e507]:
+            - rowgroup [ref=e508]:
+              - 'row "Creating a table of contents (TOC) Not all paperbacks have a TOC. If you''re unsure whether to include one, find books with content similar to yours to get an idea of what readers expect. If you also want to publish your book in digital format, creating a TOC now will save you time. Why? Because Amazon requires all Kindle eBooks to have a TOC, which allows readers to navigate between chapters easily. Step-by-step instructions: Creating a table of contents" [ref=e509]':
+                - cell [ref=e510]:
+                  - img [ref=e511]
+                - 'cell "Creating a table of contents (TOC) Not all paperbacks have a TOC. If you''re unsure whether to include one, find books with content similar to yours to get an idea of what readers expect. If you also want to publish your book in digital format, creating a TOC now will save you time. Why? Because Amazon requires all Kindle eBooks to have a TOC, which allows readers to navigate between chapters easily. Step-by-step instructions: Creating a table of contents" [ref=e512]':
+                  - heading "Creating a table of contents (TOC)" [level=3] [ref=e513]
+                  - text: Not all paperbacks have a TOC. If you're unsure whether to include one, find books with content similar to yours to get an idea of what readers expect. If you also want to publish your book in digital format, creating a TOC now will save you time. Why? Because Amazon requires all Kindle eBooks to have a TOC, which allows readers to navigate between chapters easily.
+                  - iframe [ref=e515]:
+                    - generic "YouTube Video Player" [ref=f27e3]:
+                      - generic [ref=f27e5]:
+                        - link "Photo image of Amazon KDP" [ref=f27e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Creating a table of contents" [ref=f27e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=aqZGo42YGYw
+                        - button "Share" [ref=f27e13] [cursor=pointer]:
+                          - generic [ref=f27e14]:
+                            - img
+                          - generic [ref=f27e15]: Share
+                      - button "Play" [ref=f27e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f27e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=aqZGo42YGYw&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f27e20]: Watch on
+                        - generic [ref=f27e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Creating a table of contents" [ref=e518] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Creating a table of contents" [level=4] [ref=e521]'
+          - separator [ref=e522]
+          - table [ref=e523]:
+            - rowgroup [ref=e524]:
+              - 'row "Proofing and exporting to PDF Now that you’re done formatting, it''s time to do a final check and adjust some settings to ensure your file works with the KDP website. This includes: Proofreading your manuscript using formatting symbols Flattening transparencies Turning off downsampling to ensure highest resolution images Embedding all fonts Exporting as PDF Step-by-step instructions: Proofing and exporting Did this page answer your question? Yes | No The survey is hosted by Qualtrics, so you''ll visit their site to fill it out." [ref=e525]':
+                - cell [ref=e526]:
+                  - img [ref=e527]
+                - 'cell "Proofing and exporting to PDF Now that you’re done formatting, it''s time to do a final check and adjust some settings to ensure your file works with the KDP website. This includes: Proofreading your manuscript using formatting symbols Flattening transparencies Turning off downsampling to ensure highest resolution images Embedding all fonts Exporting as PDF Step-by-step instructions: Proofing and exporting Did this page answer your question? Yes | No The survey is hosted by Qualtrics, so you''ll visit their site to fill it out." [ref=e528]':
+                  - heading "Proofing and exporting to PDF" [level=3] [ref=e529]
+                  - text: "Now that you’re done formatting, it's time to do a final check and adjust some settings to ensure your file works with the KDP website. This includes:"
+                  - list [ref=e530]:
+                    - listitem [ref=e531]: Proofreading your manuscript using formatting symbols
+                    - listitem [ref=e532]: Flattening transparencies
+                    - listitem [ref=e533]: Turning off downsampling to ensure highest resolution images
+                    - listitem [ref=e534]: Embedding all fonts
+                    - listitem [ref=e535]: Exporting as PDF
+                  - iframe [ref=e537]:
+                    - generic "YouTube Video Player" [ref=f28e3]:
+                      - generic [ref=f28e5]:
+                        - link "Photo image of Amazon KDP" [ref=f28e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Turning on paragraph marks" [ref=f28e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=NWnVxfnyW6U
+                        - button "Share" [ref=f28e13] [cursor=pointer]:
+                          - generic [ref=f28e14]:
+                            - img
+                          - generic [ref=f28e15]: Share
+                      - button "Play" [ref=f28e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f28e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=NWnVxfnyW6U&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f28e20]: Watch on
+                        - generic [ref=f28e21]:
+                          - img
+                  - iframe [ref=e539]:
+                    - generic "YouTube Video Player" [ref=f29e3]:
+                      - generic [ref=f29e5]:
+                        - link "Photo image of Amazon KDP" [ref=f29e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Embedding fonts" [ref=f29e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=Kf27pv6ovDc
+                        - button "Share" [ref=f29e13] [cursor=pointer]:
+                          - generic [ref=f29e14]:
+                            - img
+                          - generic [ref=f29e15]: Share
+                      - button "Play" [ref=f29e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f29e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=Kf27pv6ovDc&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f29e20]: Watch on
+                        - generic [ref=f29e21]:
+                          - img
+                  - iframe [ref=e541]:
+                    - generic "YouTube Video Player" [ref=f30e3]:
+                      - generic [ref=f30e5]:
+                        - link "Photo image of Amazon KDP" [ref=f30e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Turning off downsampling" [ref=f30e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=F2qLR-wLlCY
+                        - button "Share" [ref=f30e13] [cursor=pointer]:
+                          - generic [ref=f30e14]:
+                            - img
+                          - generic [ref=f30e15]: Share
+                      - button "Play" [ref=f30e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f30e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=F2qLR-wLlCY&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f30e20]: Watch on
+                        - generic [ref=f30e21]:
+                          - img
+                  - iframe [ref=e543]:
+                    - generic "YouTube Video Player" [ref=f31e3]:
+                      - generic [ref=f31e5]:
+                        - link "Photo image of Amazon KDP" [ref=f31e8] [cursor=pointer]:
+                          - /url: https://www.youtube.com/channel/UC1CxCuzTh_u5aUg4jp01RJA?embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - link "Exporting to PDF" [ref=f31e11] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=kuXspgRigGY
+                        - button "Share" [ref=f31e13] [cursor=pointer]:
+                          - generic [ref=f31e14]:
+                            - img
+                          - generic [ref=f31e15]: Share
+                      - button "Play" [ref=f31e18] [cursor=pointer]:
+                        - img
+                      - link "Watch on YouTube" [ref=f31e19] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=kuXspgRigGY&embeds_referring_euri=https%3A%2F%2Fkdp.amazon.com%2F
+                        - generic [ref=f31e20]: Watch on
+                        - generic [ref=f31e21]:
+                          - img
+                  - 'link "Step-by-step instructions: Proofing and exporting" [ref=e546] [cursor=pointer]':
+                    - /url: javascript:void(0)
+                    - 'heading "Step-by-step instructions: Proofing and exporting" [level=4] [ref=e549]'
+                  - generic [ref=e552]:
+                    - heading "Did this page answer your question? Yes | No" [level=4] [ref=e553]:
+                      - generic [ref=e554]:
+                        - text: Did this page answer your question?
+                        - link "Yes" [ref=e555] [cursor=pointer]:
+                          - /url: https://amazoninteu.qualtrics.com/jfe/form/SV_aaAR9dtOuQ6tnym
+                        - text: "|"
+                        - link "No" [ref=e556] [cursor=pointer]:
+                          - /url: https://amazoninteu.qualtrics.com/jfe/form/SV_dp9bcFGYGBs6nqe
+                    - text: The survey is hosted by Qualtrics, so you'll visit their site to fill it out.
+  - generic [ref=e557]:
+    - generic [ref=e559]:
+      - generic:
+        - generic [ref=e566]:
+          - paragraph [ref=e570]:
+            - generic [ref=e571]:
+              - text: Make more money and reach more readers through Kindle Unlimited.
+              - link "Learn More" [ref=e572] [cursor=pointer]:
+                - /url: https://kdp.amazon.com/en_US/select
+          - img "KDP Select logo" [ref=e573]
+        - generic [ref=e581]:
+          - paragraph [ref=e583]: Total KDP Select Author Earnings
+          - generic [ref=e585]:
+            - paragraph [ref=e587]: February 2026
+            - paragraph [ref=e589]: •
+            - paragraph [ref=e591]: $61.7 Million
+    - generic [ref=e592]:
+      - link "Amazon Kindle logo" [ref=e594] [cursor=pointer]:
+        - /url: http://www.amazon.com
+        - img "Amazon Kindle logo" [ref=e595]
+      - generic [ref=e596]:
+        - text: © 1996-2026, Amazon.com, Inc. or its affiliates. All Rights Reserved.
+        - text: Amazon and Kindle are trademarks of Amazon.com Inc. or its affiliates.
+      - link "Kindle Direct Publishing on Facebook, opens in a new window." [ref=e599] [cursor=pointer]:
+        - /url: https://www.facebook.com/KindleDirectPublishing
+      - link "Kindle Direct Publishing on X, opens in a new window." [ref=e602] [cursor=pointer]:
+        - /url: https://twitter.com/AmazonKDP
+      - link "Kindle Direct Publishing on Instagram, opens in a new window." [ref=e605] [cursor=pointer]:
+        - /url: https://www.instagram.com/amazonkdp?igsh=cmxubTlzbTAwdDl5
+      - generic [ref=e607]:
+        - link "KDP Select Earn more money and reach new readers" [ref=e609] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/select?ref_=kdp_kdp_TAC_FOOT_kdps
+          - generic [ref=e610]: KDP Select
+          - text: Earn more money and
+          - text: reach new readers
+        - link "KDP Community Connect with experts and fellow authors" [ref=e612] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+          - generic [ref=e613]: KDP Community
+          - text: Connect with experts
+          - text: and fellow authors
+        - link "CreateSpace Indie print publishing made easy" [ref=e615] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/createspace-transfer
+          - generic [ref=e616]: CreateSpace
+          - text: Indie print publishing
+          - text: made easy
+        - link "ACX Indie audiobook publishing made easy" [ref=e618] [cursor=pointer]:
+          - /url: https://www.acx.com/?utm_source=KDP&utm_medium=w&utm_campaign=home
+          - generic [ref=e619]: ACX
+          - text: Indie audiobook publishing
+          - text: made easy
+    - generic [ref=e621]:
+      - link "KDP Terms and Conditions" [ref=e622] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/terms-and-conditions?ref_=kdp_kdp_TAC_FOOT_tac
+      - text: "|"
+      - link "Privacy Notice" [ref=e623] [cursor=pointer]:
+        - /url: https://www.amazon.com/gp/help/customer/display.html?ie=UTF8&nodeId=468496
+      - text: "|"
+      - link "Conditions of Use" [ref=e624] [cursor=pointer]:
+        - /url: http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088
+      - text: "|"
+      - link "Contact Us" [ref=e625] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/contact-us?ref_=kdp_kdp_TAC_FOOT_cu
+      - text: "|"
+      - link "Join Our Team" [ref=e626] [cursor=pointer]:
+        - /url: https://www.amazon.jobs/en/teams/author-publisher-experience
+      - text: "|"
+      - link "kdp.amazon.co.jp" [ref=e627] [cursor=pointer]:
+        - /url: https://kdp.amazon.co.jp/

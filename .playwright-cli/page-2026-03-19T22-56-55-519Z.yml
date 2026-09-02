@@ -1,0 +1,22 @@
+- banner [ref=e2]:
+  - button "Skip to content" [ref=e3] [cursor=pointer]:
+    - generic [ref=e5]: Skip to content
+  - generic [ref=e6]:
+    - link "Back to Bing search" [ref=e7] [cursor=pointer]:
+      - /url: /?FORM=Z9FD1
+      - heading "Back to Bing search" [level=1] [ref=e8]
+    - search [ref=e9]:
+      - button "Search" [ref=e12] [cursor=pointer]
+      - searchbox "Enter your search here - Search suggestions will show as you type" [ref=e13]: KDP API programmatic book creation amazon
+      - button "Search using an image" [ref=e16] [cursor=pointer]
+  - complementary "Account Rewards and Preferences" [ref=e18]:
+    - button "Microsoft Rewards" [ref=e19] [cursor=pointer]:
+      - generic [ref=e21]:
+        - generic [ref=e22]: Rewards
+        - img [ref=e24]
+    - link "Sign in" [ref=e36] [cursor=pointer]:
+      - /url: javascript:void(0)
+      - generic "Sign in" [ref=e37]
+  - generic [ref=e38]:
+    - generic [ref=e39]: One last step
+    - generic [ref=e40]: Please solve the challenge below to continue

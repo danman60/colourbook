@@ -1,0 +1,52 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - button "Skip to content" [ref=e3] [cursor=pointer]:
+      - generic [ref=e5]: Skip to content
+    - generic [ref=e6]:
+      - link "Back to Bing search" [ref=e7] [cursor=pointer]:
+        - /url: /?FORM=Z9FD1
+        - heading "Back to Bing search" [level=1] [ref=e8]
+      - search [ref=e9]:
+        - button "Search" [ref=e12] [cursor=pointer]
+        - searchbox "Enter your search here - Search suggestions will show as you type" [ref=e13]: short run book printing GTA Toronto
+        - button "Search using an image" [ref=e16] [cursor=pointer]
+    - complementary "Account Rewards and Preferences" [ref=e18]:
+      - button "Microsoft Rewards"
+      - link "Sign in" [ref=e19] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - generic "Sign in" [ref=e20]
+    - navigation "Search Filter" [ref=e21]:
+      - list [ref=e22]:
+        - listitem [ref=e23]:
+          - link "All" [ref=e24] [cursor=pointer]:
+            - /url: /?scope=web&FORM=HDRSC1
+        - listitem [ref=e25]:
+          - link "Search" [ref=e26] [cursor=pointer]:
+            - /url: /copilotsearch?q=short+run+book+printing+GTA+Toronto&FORM=CSSCOP
+            - img [ref=e27]
+            - text: Search
+        - listitem [ref=e29]:
+          - link "Images" [ref=e30] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=3348c04d0c0e7ac995575a106a03b121df473c5fbfed2d85c58bb01a2376098aJmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3d48fdbd-e3d0-6fc6-3788-ea9ce2b66e57&u=a1L2ltYWdlcy9zZWFyY2g_cT1zaG9ydCtydW4rYm9vaytwcmludGluZytHVEErVG9yb250byZGT1JNPUhEUlNDMg&ntb=1
+        - listitem [ref=e31]:
+          - link "Videos" [ref=e32] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=93461cf9d6b2a151fb118f9af2b6d1bc48be52cfcc3064c87a43c8ad0f5e1a5fJmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3d48fdbd-e3d0-6fc6-3788-ea9ce2b66e57&u=a1L3ZpZGVvcy9zZWFyY2g_cT1zaG9ydCtydW4rYm9vaytwcmludGluZytHVEErVG9yb250byZGT1JNPUhEUlNDMw&ntb=1
+        - listitem [ref=e33]:
+          - link "Maps" [ref=e34] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=a6433d91cf6d331278b5ad322470928d95961c9d88477c95609573af4d6af8c9JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3d48fdbd-e3d0-6fc6-3788-ea9ce2b66e57&u=a1L21hcHM_cT1zaG9ydCtydW4rYm9vaytwcmludGluZytHVEErVG9yb250byZGT1JNPUhEUlNDNA&ntb=1
+        - listitem [ref=e35]:
+          - link "News" [ref=e36] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=c01838197126dfee772cd7932fc6624e41ee03e166eeaa7857eb1f93028288b3JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3d48fdbd-e3d0-6fc6-3788-ea9ce2b66e57&u=a1L25ld3Mvc2VhcmNoP3E9c2hvcnQrcnVuK2Jvb2srcHJpbnRpbmcrR1RBK1Rvcm9udG8mRk9STT1IRFJTQzY&ntb=1
+        - listitem [ref=e37]:
+          - button "More" [ref=e38] [cursor=pointer]:
+            - img [ref=e40]
+            - text: More
+  - contentinfo "Footer" [ref=e42]:
+    - generic [ref=e43]:
+      - list:
+        - listitem [ref=e44]:
+          - link "Privacy" [ref=e45] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=f7e1f443e23e7feed8c2011846d2846c43db8ac3dc6c793d5ebbc5a303ed8d00JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3d48fdbd-e3d0-6fc6-3788-ea9ce2b66e57&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1
+        - listitem [ref=e46]:
+          - link "Terms" [ref=e47] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=c2ffd39e04b41ea4cb80d65646d865052d72a70a11b63ec847f2d049ccf8159cJmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=3d48fdbd-e3d0-6fc6-3788-ea9ce2b66e57&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1

@@ -1,0 +1,331 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#page-body"
+  - generic [ref=e3]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img [ref=e9]
+        - paragraph [ref=e10]:
+          - generic [ref=e11]: Print locally & ship globally from our labs in
+          - text: Canada.
+      - button "Dismiss" [ref=e13] [cursor=pointer]:
+        - generic [ref=e14]: Dismiss
+        - img [ref=e15]
+    - banner [ref=e17]:
+      - link "Prodigi logo" [ref=e18] [cursor=pointer]:
+        - /url: /
+        - img "Prodigi logo" [ref=e19]
+      - generic [ref=e24]:
+        - img "Search icon" [ref=e25]
+        - searchbox "I want to print on..." [ref=e27]
+      - navigation [ref=e28]:
+        - list [ref=e29]:
+          - listitem [ref=e30]:
+            - link "Products" [ref=e31] [cursor=pointer]:
+              - /url: /products/
+          - listitem [ref=e32]:
+            - link "Solutions" [ref=e33] [cursor=pointer]:
+              - /url: /solutions/
+          - listitem [ref=e34]:
+            - link "About" [ref=e35] [cursor=pointer]:
+              - /url: /about/
+          - listitem [ref=e36]:
+            - link "Log in" [ref=e37] [cursor=pointer]:
+              - /url: https://dashboard.prodigi.com/login
+          - listitem [ref=e38]:
+            - link "Sign up" [ref=e39] [cursor=pointer]:
+              - /url: https://dashboard.prodigi.com/register
+  - main [ref=e40]:
+    - generic [ref=e42]:
+      - img "Integrate your applications with our print API" [ref=e44]
+      - generic [ref=e45]:
+        - img "Prodigi API" [ref=e47]
+        - heading "Print API" [level=1] [ref=e50]
+        - paragraph [ref=e51]: A powerful API for integrating print on demand dropshipping into your website or mobile app.
+        - link "View API docs" [ref=e53] [cursor=pointer]:
+          - /url: /print-api/docs/
+          - generic [ref=e54]: View API docs
+          - img [ref=e56]
+    - generic [ref=e61]:
+      - generic [ref=e62]:
+        - heading "Simple integration" [level=2] [ref=e63]
+        - paragraph [ref=e64]:
+          - text: A simple integration provides clients with access to the world's best print on demand partners; with wholesale prices direct from the manufacturer. We've
+          - link "guides" [ref=e65] [cursor=pointer]:
+            - /url: /print-api/docs/
+          - text: to help you get started or you can jump straight in by downloading the
+          - link "Prodigi Postman Collection" [ref=e66] [cursor=pointer]:
+            - /url: https://postman.prodigi.com/
+          - text: (v4) which includes all of the API endpoints.
+        - generic [ref=e67]:
+          - list [ref=e69]:
+            - listitem [ref=e70]: •
+            - listitem [ref=e71]: •
+            - listitem [ref=e72]: •
+          - list [ref=e73]:
+            - listitem [ref=e74]: Create order
+            - listitem [ref=e75]: Update shipping
+            - listitem [ref=e76]: Get product
+          - generic [ref=e77]:
+            - generic [ref=e78]: curl https://api.sandbox.prodigi.com/v4.0/Orders/ \
+            - generic [ref=e79]: "-X POST \\"
+            - generic [ref=e80]: "-H \"X-API-Key: your-api-key\" \\"
+            - generic [ref=e81]: "-H \"Content-Type: application/json\" \\"
+            - generic [ref=e82]: "-d ' { \\"
+            - generic [ref=e83]: "\"shippingMethod\": \"overnight\" \\"
+            - generic [ref=e84]: "\"merchantReference\": \"myOrderRef\" \\"
+            - generic [ref=e85]: "\"recipient\": {...} \\"
+            - generic [ref=e86]: "\"items\": [...] \\"
+            - generic [ref=e87]: "\"metadata\": [...] \\"
+            - generic [ref=e88]: "} '"
+      - generic [ref=e89]:
+        - img "Your store or app" [ref=e90]
+        - img "Artwork" [ref=e91]
+        - img "Artwork" [ref=e92]
+        - img "Artwork" [ref=e93]
+    - generic [ref=e96]:
+      - heading "Secure and easy to use" [level=2] [ref=e97]
+      - paragraph [ref=e98]: The print API is securely accessed over HTTPS and can only be used by any authenticated clients. It's based on pragmatic RESTful principles making it easy to use with a wide variety of programming environments. If you're a developer looking to integrate print on demand products into your website or app then we are able to provide direct connectivity to the manufacturing infrastructure used by many of the world's most popular retail print services.
+    - generic [ref=e101]:
+      - heading "Rich functionality" [level=2] [ref=e102]
+      - paragraph [ref=e103]:
+        - text: The
+        - link "print API" [ref=e104] [cursor=pointer]:
+          - /url: /print-api/docs/
+        - text: lets you place orders, get the live status of orders - including delivery & tracking info - as well as send your customers branded email notifications.
+      - link "Get started" [ref=e106] [cursor=pointer]:
+        - /url: /print-api/docs/
+        - generic [ref=e107]: Get started
+        - img [ref=e109]
+    - generic [ref=e118]:
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - list [ref=e121]:
+            - listitem [ref=e122]: Create order
+            - listitem [ref=e123]: Update shipping
+            - listitem [ref=e124]: Get product
+          - generic [ref=e125]:
+            - generic [ref=e126]: curl https://api.sandbox.prodigi.com/v4.0/Orders/ord_123456/actions \
+            - generic [ref=e127]: "-X\" POST\" \\"
+            - generic [ref=e128]: "-H\" X-API-Key: your-api-key\" \\"
+            - generic [ref=e129]: "-H\" Content-Type: application/json\" \\"
+            - generic [ref=e130]: "-d ' { \\"
+            - generic [ref=e131]: "\"shippingMethod\": \"express\" \\"
+            - generic [ref=e132]: "} '"
+        - list:
+          - listitem
+          - listitem
+      - generic [ref=e133]:
+        - heading "On demand fulfilment" [level=2] [ref=e134]
+        - paragraph [ref=e135]:
+          - text: You can benefit from rapid, on demand fulfillment of high-quality
+          - link "products" [ref=e136] [cursor=pointer]:
+            - /url: /products/
+          - text: without the expense or complexity of building your own print service.
+        - paragraph [ref=e137]: The print API is already used by many International clients to outsource their printing and we specialise in providing fast, low cost delivery around the world.
+  - contentinfo [ref=e138]:
+    - generic [ref=e140]:
+      - heading "Getting started" [level=2] [ref=e141]
+      - paragraph [ref=e142]:
+        - text: See the full
+        - link "print API docs" [ref=e143] [cursor=pointer]:
+          - /url: /print-api/docs/reference/
+        - text: ", or download the"
+        - link "Prodigi Postman collection" [ref=e144] [cursor=pointer]:
+          - /url: https://documenter.getpostman.com/view/302789/RVnSFguF
+        - text: to see all of API endpoints.
+      - link "View API docs" [ref=e145] [cursor=pointer]:
+        - /url: /print-api/docs/
+    - generic [ref=e146]:
+      - generic [ref=e148]:
+        - list [ref=e150]:
+          - listitem [ref=e151]:
+            - link "English" [ref=e152] [cursor=pointer]:
+              - /url: /print-api/
+              - img "English" [ref=e153]
+          - listitem [ref=e154]:
+            - link "Deutsche" [ref=e155] [cursor=pointer]:
+              - /url: /de/print-api/
+              - img "Deutsche" [ref=e156]
+        - generic [ref=e157]:
+          - generic [ref=e158]:
+            - heading "Prodigi Group" [level=3] [ref=e159]
+            - link "hi@prodigi.com" [ref=e160] [cursor=pointer]:
+              - /url: mailto:hi@prodigi.com
+          - list [ref=e161]:
+            - listitem [ref=e162]:
+              - link "Facebook" [ref=e163] [cursor=pointer]:
+                - /url: https://www.facebook.com/prodigiprintondemand/
+                - img "Facebook" [ref=e165]
+            - listitem [ref=e167]:
+              - link "LinkedIn logo" [ref=e168] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/prodigi-group
+                - img "LinkedIn logo" [ref=e170]
+            - listitem [ref=e176]:
+              - link "Instagram" [ref=e177] [cursor=pointer]:
+                - /url: https://www.instagram.com/prodigi_group/
+                - img "Instagram" [ref=e179]
+            - listitem [ref=e185]:
+              - link "YouTube" [ref=e186] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC21WpMRuC66lp9tfHoEjx4Q
+                - img "YouTube" [ref=e188]
+      - navigation [ref=e190]:
+        - generic [ref=e191]:
+          - heading "Try Prodigi" [level=3] [ref=e192]:
+            - link "Try Prodigi" [ref=e193] [cursor=pointer]:
+              - /url: /solutions/
+              - generic [ref=e194]: Try Prodigi
+          - list [ref=e195]:
+            - listitem [ref=e196]:
+              - link "Packaging inserts" [ref=e197] [cursor=pointer]:
+                - /url: /branded-packaging-inserts/
+            - listitem [ref=e198]:
+              - link "Prodigi Pro" [ref=e199] [cursor=pointer]:
+                - /url: /prodigi-pro/
+            - listitem [ref=e200]:
+              - link "Print API" [ref=e201] [cursor=pointer]:
+                - /url: /print-api/
+            - listitem [ref=e202]:
+              - link "Ecommerce integrations" [ref=e203] [cursor=pointer]:
+                - /url: /ecommerce-integrations/
+            - listitem [ref=e204]:
+              - link "Manual order form" [ref=e205] [cursor=pointer]:
+                - /url: /manual-order-form/
+            - listitem [ref=e206]:
+              - link "CSV importer" [ref=e207] [cursor=pointer]:
+                - /url: /csv-importer/
+        - generic [ref=e208]:
+          - heading "Products" [level=3] [ref=e209]:
+            - link "Products" [ref=e210] [cursor=pointer]:
+              - /url: /products/
+              - generic [ref=e211]: Products
+          - list [ref=e212]:
+            - listitem [ref=e213]:
+              - link "Get a sample pack" [ref=e214] [cursor=pointer]:
+                - /url: /sample-pack/
+            - listitem [ref=e215]:
+              - link "Prints & posters" [ref=e216] [cursor=pointer]:
+                - /url: /products/prints-and-posters/
+            - listitem [ref=e217]:
+              - link "Wall art" [ref=e218] [cursor=pointer]:
+                - /url: /products/wall-art/
+            - listitem [ref=e219]:
+              - link "Stickers" [ref=e220] [cursor=pointer]:
+                - /url: /products/stickers/
+            - listitem [ref=e221]:
+              - link "Technology" [ref=e222] [cursor=pointer]:
+                - /url: /products/technology/
+            - listitem [ref=e223]:
+              - link "Books & magazines" [ref=e224] [cursor=pointer]:
+                - /url: /products/books-and-magazines/
+            - listitem [ref=e225]:
+              - link "Home & living" [ref=e226] [cursor=pointer]:
+                - /url: /products/home-and-living/
+            - listitem [ref=e227]:
+              - link "Cards & stationery" [ref=e228] [cursor=pointer]:
+                - /url: /products/cards-and-stationery/
+            - listitem [ref=e229]:
+              - link "Sport & games" [ref=e230] [cursor=pointer]:
+                - /url: /products/sport-and-games/
+            - listitem [ref=e231]:
+              - link "Men's clothing" [ref=e232] [cursor=pointer]:
+                - /url: /products/mens-clothing/
+            - listitem [ref=e233]:
+              - link "Women's clothing" [ref=e234] [cursor=pointer]:
+                - /url: /products/womens-clothing/
+            - listitem [ref=e235]:
+              - link "Kids' clothing" [ref=e236] [cursor=pointer]:
+                - /url: /products/kids-clothing/
+            - listitem [ref=e237]:
+              - link "Accessories" [ref=e238] [cursor=pointer]:
+                - /url: /products/accessories/
+            - listitem [ref=e239]:
+              - link "Business & commercial" [ref=e240] [cursor=pointer]:
+                - /url: /products/business-and-commercial/
+        - generic [ref=e241]:
+          - heading "Company" [level=3] [ref=e242]:
+            - link "Company" [ref=e243] [cursor=pointer]:
+              - /url: /about/
+              - generic [ref=e244]: Company
+          - list [ref=e245]:
+            - listitem [ref=e246]:
+              - link "About" [ref=e247] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e248]:
+              - link "Contact" [ref=e249] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e250]:
+              - link "Blog" [ref=e251] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e252]:
+              - link "Clients" [ref=e253] [cursor=pointer]:
+                - /url: /clients/
+            - listitem [ref=e254]:
+              - link "Sustainability" [ref=e255] [cursor=pointer]:
+                - /url: /sustainability/
+            - listitem [ref=e256]:
+              - link "Global print network" [ref=e257] [cursor=pointer]:
+                - /url: /global-print-network/
+            - listitem [ref=e258]:
+              - link "Press" [ref=e259] [cursor=pointer]:
+                - /url: /blog/tags/news/
+            - listitem [ref=e260]:
+              - link "Jobs" [ref=e261] [cursor=pointer]:
+                - /url: https://prodigigroup.recruitee.com/
+        - generic [ref=e262]:
+          - heading "Help" [level=3] [ref=e263]:
+            - link "Help" [ref=e264] [cursor=pointer]:
+              - /url: /about/#contact
+              - generic [ref=e265]: Help
+          - list [ref=e266]:
+            - listitem [ref=e267]:
+              - link "Contact" [ref=e268] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e269]:
+              - link "Getting started" [ref=e270] [cursor=pointer]:
+                - /url: /getting-started/
+            - listitem [ref=e271]:
+              - link "Network status" [ref=e272] [cursor=pointer]:
+                - /url: /network-status/
+            - listitem [ref=e273]:
+              - link "FAQ" [ref=e274] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=e275]:
+              - link "API docs" [ref=e276] [cursor=pointer]:
+                - /url: /print-api/docs/
+            - listitem [ref=e277]:
+              - link "Downloads" [ref=e278] [cursor=pointer]:
+                - /url: /downloads/
+            - listitem [ref=e279]:
+              - link "Join our print network" [ref=e280] [cursor=pointer]:
+                - /url: /join-our-print-network/
+            - listitem [ref=e281]:
+              - link "Modern slavery policy" [ref=e282] [cursor=pointer]:
+                - /url: /download/private/prodigi-modern-slavery-policy.pdf
+            - listitem [ref=e283]:
+              - link "Legal" [ref=e284] [cursor=pointer]:
+                - /url: /terms-of-use/
+            - listitem [ref=e285]:
+              - link "Sitemap" [ref=e286] [cursor=pointer]:
+                - /url: /sitemap/
+  - alert:
+    - alert [ref=e288]:
+      - generic [ref=e289]:
+        - generic [ref=e291] [cursor=pointer]:
+          - img [ref=e294]
+          - generic:
+            - generic [ref=e298]:
+              - img "English" [ref=e300]
+              - generic [ref=e301]: English
+            - generic [ref=e302]:
+              - img "German" [ref=e304]
+              - generic [ref=e305]: German
+        - button "Close" [ref=e306] [cursor=pointer]: ×
+      - generic [ref=e307]: This website uses cookies
+      - generic [ref=e308]:
+        - text: This website uses cookies to improve user experience. By using our website you consent to all cookies in accordance with our Cookie Policy.
+        - link "Read more" [ref=e309] [cursor=pointer]:
+          - /url: /privacy-and-cookie-policy/
+      - generic [ref=e310]:
+        - button "Accept all" [ref=e311] [cursor=pointer]
+        - button "Decline all" [ref=e312] [cursor=pointer]

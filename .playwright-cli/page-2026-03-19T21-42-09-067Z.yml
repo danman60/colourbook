@@ -1,0 +1,655 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - navigation [ref=e6]:
+        - generic [ref=e7]:
+          - link "Lulu Logo" [ref=e9] [cursor=pointer]:
+            - /url: /
+            - img "Lulu Logo" [ref=e10]
+          - list [ref=e11]:
+            - listitem [ref=e12]:
+              - generic [ref=e13] [cursor=pointer]:
+                - link "Products" [ref=e14]:
+                  - /url: /products
+                - button "Products menu" [ref=e15]:
+                  - img "AngleDown" [ref=e16]
+              - text: 
+            - listitem [ref=e18]:
+              - link "Pricing" [ref=e20] [cursor=pointer]:
+                - /url: /pricing
+            - listitem [ref=e21]:
+              - link "Create" [ref=e23] [cursor=pointer]:
+                - /url: /create
+            - listitem [ref=e24]:
+              - generic [ref=e25] [cursor=pointer]:
+                - link "Sell" [ref=e26]:
+                  - /url: /sell
+                - button "Sell menu" [ref=e27]:
+                  - img "AngleDown" [ref=e28]
+            - listitem [ref=e30]:
+              - link "Enterprise" [ref=e32] [cursor=pointer]:
+                - /url: /enterprise
+            - listitem [ref=e33]:
+              - generic [ref=e34] [cursor=pointer]:
+                - link "Resources" [ref=e35]:
+                  - /url: /resources
+                - button "Resources menu" [ref=e36]:
+                  - img "AngleDown" [ref=e37]
+            - listitem [ref=e39]:
+              - link "Bookstore" [ref=e41] [cursor=pointer]:
+                - /url: /shop
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - link "ShoppingBag" [ref=e44] [cursor=pointer]:
+              - /url: /cart
+              - button "ShoppingBag" [ref=e45]:
+                - img "ShoppingBag" [ref=e46]
+          - listitem [ref=e48]:
+            - button "User1" [ref=e50]:
+              - img "User1" [ref=e51]
+    - main [ref=e56]:
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e61]:
+            - heading "Pricing Calculator" [level=1] [ref=e62]
+            - paragraph [ref=e63]: Calculate your book's printing costs, see distribution options, estimate potential earnings, and download free templates with our book cost calculator.
+          - generic [ref=e64]:
+            - img "Small book illustration" [ref=e66]
+            - generic [ref=e67]:
+              - paragraph [ref=e68]:
+                - text: Need details about product options?
+                - link "More about our products" [ref=e69] [cursor=pointer]:
+                  - /url: https://www.lulu.com/products
+              - paragraph [ref=e70]:
+                - text: Get volume discounts on bulk orders
+                - link "Contact us" [ref=e71] [cursor=pointer]:
+                  - /url: https://www.lulu.com/pricing/volume-discounts
+        - generic [ref=e72]:
+          - text: 
+          - generic [ref=e73]:
+            - generic [ref=e74]: Choose a product type
+            - generic [ref=e75]:
+              - generic [ref=e76]:
+                - button "Print Book Print Book":
+                  - generic:
+                    - img "Print Book"
+                  - heading "Print Book" [level=4]
+              - button "Photo Book Photo Book" [ref=e78] [cursor=pointer]:
+                - img "Photo Book" [ref=e80]
+                - heading "Photo Book" [level=4] [ref=e81]
+              - button "Comic Book Comic Book" [ref=e83] [cursor=pointer]:
+                - img "Comic Book" [ref=e85]
+                - heading "Comic Book" [level=4] [ref=e86]
+              - button "Magazine Magazine" [ref=e88] [cursor=pointer]:
+                - img "Magazine" [ref=e90]
+                - heading "Magazine" [level=4] [ref=e91]
+              - button "Yearbook Yearbook" [ref=e93] [cursor=pointer]:
+                - img "Yearbook" [ref=e95]
+                - heading "Yearbook" [level=4] [ref=e96]
+              - button "Calendar Calendar" [ref=e98] [cursor=pointer]:
+                - img "Calendar" [ref=e100]
+                - heading "Calendar" [level=4] [ref=e101]
+              - button "Ebook Ebook" [ref=e103] [cursor=pointer]:
+                - img "Ebook" [ref=e105]
+                - heading "Ebook" [level=4] [ref=e106]
+          - text: 
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e192]:
+              - heading "Print Book" [level=5] [ref=e193]
+              - generic [ref=e194]:
+                - generic [ref=e195]:
+                  - generic [ref=e196]: Sell on Retail Sites
+                  - generic [ref=e197]: Select product options marked with this icon to enable distribution to Lulu’s retail partners.
+                - img "ChannelGlobalActive" [ref=e199]
+            - generic [ref=e202]:
+              - generic [ref=e203]:
+                - heading "Book Size & Page Count" [level=3] [ref=e205]
+                - generic [ref=e206]:
+                  - generic [ref=e209]:
+                    - log [ref=e211]
+                    - generic [ref=e212]:
+                      - generic [ref=e213]:
+                        - generic [ref=e322]: US Letter (8.5 x 11 in / 216 x 279 mm)
+                        - combobox [ref=e216]
+                      - img [ref=e219]
+                  - generic [ref=e221]:
+                    - textbox "Page Count" [ref=e224]: "48"
+                    - generic [ref=e225]: "MIN-MAX: 2-800"
+              - generic [ref=e226]:
+                - generic [ref=e227]:
+                  - heading "Binding Type" [level=3] [ref=e228]
+                  - link "More about binding types" [ref=e229] [cursor=pointer]:
+                    - /url: https://www.lulu.com/products#binding-type
+                - generic [ref=e230]:
+                  - heading "Paperback Options" [level=4] [ref=e231]
+                  - generic [ref=e232]:
+                    - button "Perfect Bound Perfect Bound ChannelGlobalActive" [ref=e328] [cursor=pointer]:
+                      - generic [ref=e329]:
+                        - img "Perfect Bound" [ref=e332]
+                        - generic [ref=e333]:
+                          - generic [ref=e334]: Perfect Bound
+                          - img "ChannelGlobalActive" [ref=e335]
+                    - button "Coil Bound Coil Bound" [ref=e338] [cursor=pointer]:
+                      - generic [ref=e339]:
+                        - img "Coil Bound" [ref=e342]
+                        - generic [ref=e344]: Coil Bound
+                    - button "Saddle Stitch Saddle Stitch" [ref=e345] [cursor=pointer]:
+                      - generic [ref=e346]:
+                        - img "Saddle Stitch" [ref=e349]
+                        - generic [ref=e351]: Saddle Stitch
+                - generic [ref=e233]:
+                  - heading "Hardcover Options" [level=4] [ref=e234]
+                  - generic [ref=e235]:
+                    - button "Case Wrap Case Wrap ChannelGlobalActive" [ref=e352] [cursor=pointer]:
+                      - generic [ref=e353]:
+                        - img "Case Wrap" [ref=e356]
+                        - generic [ref=e357]:
+                          - generic [ref=e358]: Case Wrap
+                          - img "ChannelGlobalActive" [ref=e359]
+                    - button "Linen Wrap with Dust Jacket Linen Wrap" [ref=e362] [cursor=pointer]:
+                      - generic [ref=e363]:
+                        - generic [ref=e364]:
+                          - img "Linen Wrap" [ref=e366]
+                          - generic [ref=e367]: with Dust Jacket
+                        - generic [ref=e369]: Linen Wrap
+              - generic [ref=e236]:
+                - generic [ref=e237]:
+                  - heading "Interior Color" [level=3] [ref=e238]
+                  - link "More about interior colors" [ref=e239] [cursor=pointer]:
+                    - /url: https://www.lulu.com/products#interior-color
+                - generic [ref=e240]:
+                  - button "Premium B&W Premium B&W" [ref=e371] [cursor=pointer]:
+                    - generic [ref=e372]:
+                      - img "Premium B&W" [ref=e375]
+                      - generic [ref=e377]: Premium B&W
+                  - button "Standard B&W Standard B&W" [ref=e378] [cursor=pointer]:
+                    - generic [ref=e379]:
+                      - img "Standard B&W" [ref=e382]
+                      - generic [ref=e384]: Standard B&W
+                  - button "Premium Color Premium Color" [ref=e385] [cursor=pointer]:
+                    - generic [ref=e386]:
+                      - img "Premium Color" [ref=e389]
+                      - generic [ref=e391]: Premium Color
+                  - button "Standard Color Option not available Standard Color" [disabled]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Standard Color"
+                        - generic:
+                          - generic: Option not available
+                      - generic:
+                        - generic: Standard Color
+              - generic [ref=e241]:
+                - generic [ref=e242]:
+                  - heading "Paper Type" [level=3] [ref=e243]
+                  - link "More about paper types" [ref=e244] [cursor=pointer]:
+                    - /url: https://www.lulu.com/products#paper
+                - generic [ref=e245]:
+                  - button "60# Uncoated Cream 60# Uncoated" [ref=e393] [cursor=pointer]:
+                    - generic [ref=e394]:
+                      - generic [ref=e395]:
+                        - img "60# Uncoated" [ref=e397]
+                        - generic [ref=e398]: Cream
+                      - generic [ref=e400]: 60# Uncoated
+                  - button "60# Uncoated White 60# Uncoated" [ref=e401] [cursor=pointer]:
+                    - generic [ref=e402]:
+                      - generic [ref=e403]:
+                        - img "60# Uncoated" [ref=e405]
+                        - generic [ref=e406]: White
+                      - generic [ref=e408]: 60# Uncoated
+                  - button "80# Coated White 80# Coated" [ref=e409] [cursor=pointer]:
+                    - generic [ref=e410]:
+                      - generic [ref=e411]:
+                        - img "80# Coated" [ref=e413]
+                        - generic [ref=e414]: White
+                      - generic [ref=e416]: 80# Coated
+              - generic [ref=e246]:
+                - generic [ref=e247]:
+                  - heading "Cover Finish" [level=3] [ref=e248]
+                  - link "More about cover finishes" [ref=e249] [cursor=pointer]:
+                    - /url: https://www.lulu.com/products#cover-finish
+                - generic [ref=e250]:
+                  - button "Glossy Glossy" [ref=e418] [cursor=pointer]:
+                    - generic [ref=e419]:
+                      - img "Glossy" [ref=e422]
+                      - generic [ref=e424]: Glossy
+                  - button "Matte Matte" [ref=e425] [cursor=pointer]:
+                    - generic [ref=e426]:
+                      - img "Matte" [ref=e429]
+                      - generic [ref=e431]: Matte
+              - generic [ref=e251]:
+                - button "Revenue Estimates AngleDown" [ref=e434] [cursor=pointer]:
+                  - text: Revenue Estimates
+                  - img "AngleDown" [ref=e435]
+                - generic [ref=e437]:
+                  - button "Quantity & Shipping Estimates AngleUp" [ref=e454] [cursor=pointer]:
+                    - text: Quantity & Shipping Estimates
+                    - img "AngleUp" [ref=e455]
+                  - generic [ref=e461]:
+                    - generic [ref=e462]:
+                      - generic [ref=e463]: Plan your order, estimate shipping costs, and see available bulk discounts.
+                      - generic [ref=e465]:
+                        - generic [ref=e466]:
+                          - generic [ref=e467]: Number of Copies
+                          - textbox "Number of Copies" [ref=e469]: "1"
+                        - generic [ref=e470]:
+                          - generic [ref=e471]: Destination Country
+                          - generic [ref=e472]:
+                            - log [ref=e474]: 222 results available.Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.
+                            - generic [ref=e475]:
+                              - generic [ref=e476]:
+                                - generic [ref=e477]: Select destination
+                                - combobox [expanded] [active] [ref=e479]
+                              - img [ref=e482]
+                            - listbox [ref=e521]:
+                              - option "United States of America" [ref=e522]
+                              - option "United Kingdom" [ref=e523]
+                              - option "Canada" [ref=e524]
+                              - option "France" [ref=e525]
+                              - option "Australia" [ref=e526]
+                              - option "Italy" [ref=e527]
+                              - option "Germany" [ref=e528]
+                              - option "Spain" [ref=e529]
+                              - option "Andorra" [ref=e530]
+                              - option "United Arab Emirates" [ref=e531]
+                              - option "Afghanistan" [ref=e532]
+                              - option "Antigua and Barbuda" [ref=e533]
+                              - option "Anguilla" [ref=e534]
+                              - option "Albania" [ref=e535]
+                              - option "Armenia" [ref=e536]
+                              - option "Angola" [ref=e537]
+                              - option "Antarctica" [ref=e538]
+                              - option "Argentina" [ref=e539]
+                              - option "American Samoa" [ref=e540]
+                              - option "Austria" [ref=e541]
+                              - option "Aruba" [ref=e542]
+                              - option "Åland Islands" [ref=e543]
+                              - option "Azerbaijan" [ref=e544]
+                              - option "Bosnia and Herzegovina" [ref=e545]
+                              - option "Barbados" [ref=e546]
+                              - option "Bangladesh" [ref=e547]
+                              - option "Belgium" [ref=e548]
+                              - option "Burkina Faso" [ref=e549]
+                              - option "Bulgaria" [ref=e550]
+                              - option "Bahrain" [ref=e551]
+                              - option "Burundi" [ref=e552]
+                              - option "Benin" [ref=e553]
+                              - option "Saint Barthélemy" [ref=e554]
+                              - option "Bermuda" [ref=e555]
+                              - option "Brunei Darussalam" [ref=e556]
+                              - option "Bolivia" [ref=e557]
+                              - option "Bonaire, Sint Eustatius and Saba" [ref=e558]
+                              - option "Brazil" [ref=e559]
+                              - option "Bahamas" [ref=e560]
+                              - option "Bhutan" [ref=e561]
+                              - option "Bouvet Island" [ref=e562]
+                              - option "Botswana" [ref=e563]
+                              - option "Belize" [ref=e564]
+                              - option "Cocos (Keeling) Islands" [ref=e565]
+                              - option "Congo, the Democratic Republic of the" [ref=e566]
+                              - option "Congo" [ref=e567]
+                              - option "Switzerland" [ref=e568]
+                              - option "Cote D'Ivoire" [ref=e569]
+                              - option "Cook Islands" [ref=e570]
+                              - option "Chile" [ref=e571]
+                              - option "Cameroon" [ref=e572]
+                              - option "China" [ref=e573]
+                              - option "Colombia" [ref=e574]
+                              - option "Costa Rica" [ref=e575]
+                              - option "Cape Verde" [ref=e576]
+                              - option "Curaçao" [ref=e577]
+                              - option "Christmas Island" [ref=e578]
+                              - option "Cyprus" [ref=e579]
+                              - option "Czech Republic" [ref=e580]
+                              - option "Djibouti" [ref=e581]
+                              - option "Denmark" [ref=e582]
+                              - option "Dominica" [ref=e583]
+                              - option "Dominican Republic" [ref=e584]
+                              - option "Algeria" [ref=e585]
+                              - option "Ecuador" [ref=e586]
+                              - option "Estonia" [ref=e587]
+                              - option "Egypt" [ref=e588]
+                              - option "Western Sahara" [ref=e589]
+                              - option "Eritrea" [ref=e590]
+                              - option "Ethiopia" [ref=e591]
+                              - option "Finland" [ref=e592]
+                              - option "Fiji" [ref=e593]
+                              - option "Micronesia, Federated States of" [ref=e594]
+                              - option "Faroe Islands" [ref=e595]
+                              - option "Gabon" [ref=e596]
+                              - option "Grenada" [ref=e597]
+                              - option "Georgia" [ref=e598]
+                              - option "French Guiana" [ref=e599]
+                              - option "Guernsey" [ref=e600]
+                              - option "Ghana" [ref=e601]
+                              - option "Gibraltar" [ref=e602]
+                              - option "Greenland" [ref=e603]
+                              - option "Gambia" [ref=e604]
+                              - option "Guinea" [ref=e605]
+                              - option "Guadeloupe" [ref=e606]
+                              - option "Greece" [ref=e607]
+                              - option "South Georgia and the South Sandwich Islands" [ref=e608]
+                              - option "Guatemala" [ref=e609]
+                              - option "Guam" [ref=e610]
+                              - option "Guyana" [ref=e611]
+                              - option "Hong Kong" [ref=e612]
+                              - option "Heard Island and Mcdonald Islands" [ref=e613]
+                              - option "Honduras" [ref=e614]
+                              - option "Croatia" [ref=e615]
+                              - option "Haiti" [ref=e616]
+                              - option "Hungary" [ref=e617]
+                              - option "Indonesia" [ref=e618]
+                              - option "Ireland" [ref=e619]
+                              - option "Israel" [ref=e620]
+                              - option "Isle of Man" [ref=e621]
+                              - option "India" [ref=e622]
+                              - option "British Indian Ocean Territory" [ref=e623]
+                              - option "Iraq" [ref=e624]
+                              - option "Iceland" [ref=e625]
+                              - option "Jersey" [ref=e626]
+                              - option "Jamaica" [ref=e627]
+                              - option "Jordan" [ref=e628]
+                              - option "Japan" [ref=e629]
+                              - option "Kenya" [ref=e630]
+                              - option "Kyrgyzstan" [ref=e631]
+                              - option "Cambodia" [ref=e632]
+                              - option "Saint Kitts and Nevis" [ref=e633]
+                              - option "South Korea" [ref=e634]
+                              - option "Kuwait" [ref=e635]
+                              - option "Cayman Islands" [ref=e636]
+                              - option "Kazakhstan" [ref=e637]
+                              - option "Lao People's Democratic Republic" [ref=e638]
+                              - option "Lebanon" [ref=e639]
+                              - option "Saint Lucia" [ref=e640]
+                              - option "Liechtenstein" [ref=e641]
+                              - option "Sri Lanka" [ref=e642]
+                              - option "Liberia" [ref=e643]
+                              - option "Lesotho" [ref=e644]
+                              - option "Lithuania" [ref=e645]
+                              - option "Luxembourg" [ref=e646]
+                              - option "Latvia" [ref=e647]
+                              - option "Libya" [ref=e648]
+                              - option "Morocco" [ref=e649]
+                              - option "Monaco" [ref=e650]
+                              - option "Moldova, Republic of" [ref=e651]
+                              - option "Montenegro" [ref=e652]
+                              - option "Saint Martin (French part)" [ref=e653]
+                              - option "Madagascar" [ref=e654]
+                              - option "Marshall Islands" [ref=e655]
+                              - option "North Macedonia, Republic of" [ref=e656]
+                              - option "Mali" [ref=e657]
+                              - option "Mongolia" [ref=e658]
+                              - option "Macao" [ref=e659]
+                              - option "Northern Mariana Islands" [ref=e660]
+                              - option "Martinique" [ref=e661]
+                              - option "Mauritania" [ref=e662]
+                              - option "Montserrat" [ref=e663]
+                              - option "Malta" [ref=e664]
+                              - option "Mauritius" [ref=e665]
+                              - option "Maldives" [ref=e666]
+                              - option "Malawi" [ref=e667]
+                              - option "Mexico" [ref=e668]
+                              - option "Malaysia" [ref=e669]
+                              - option "Mozambique" [ref=e670]
+                              - option "Namibia" [ref=e671]
+                              - option "New Caledonia" [ref=e672]
+                              - option "Niger" [ref=e673]
+                              - option "Norfolk Island" [ref=e674]
+                              - option "Nigeria" [ref=e675]
+                              - option "Nicaragua" [ref=e676]
+                              - option "Netherlands" [ref=e677]
+                              - option "Norway" [ref=e678]
+                              - option "Nepal" [ref=e679]
+                              - option "New Zealand" [ref=e680]
+                              - option "Oman" [ref=e681]
+                              - option "Panama" [ref=e682]
+                              - option "Peru" [ref=e683]
+                              - option "French Polynesia" [ref=e684]
+                              - option "Papua New Guinea" [ref=e685]
+                              - option "Philippines" [ref=e686]
+                              - option "Pakistan" [ref=e687]
+                              - option "Poland" [ref=e688]
+                              - option "Pitcairn" [ref=e689]
+                              - option "Puerto Rico" [ref=e690]
+                              - option "Palestinian Territory, Occupied" [ref=e691]
+                              - option "Portugal" [ref=e692]
+                              - option "Palau" [ref=e693]
+                              - option "Paraguay" [ref=e694]
+                              - option "Qatar" [ref=e695]
+                              - option "Reunion" [ref=e696]
+                              - option "Romania" [ref=e697]
+                              - option "Serbia" [ref=e698]
+                              - option "Rwanda" [ref=e699]
+                              - option "Saudi Arabia" [ref=e700]
+                              - option "Seychelles" [ref=e701]
+                              - option "Sweden" [ref=e702]
+                              - option "Singapore" [ref=e703]
+                              - option "Slovenia" [ref=e704]
+                              - option "Svalbard and Jan Mayen" [ref=e705]
+                              - option "Slovakia" [ref=e706]
+                              - option "San Marino" [ref=e707]
+                              - option "Senegal" [ref=e708]
+                              - option "Suriname" [ref=e709]
+                              - option "South Sudan" [ref=e710]
+                              - option "El Salvador" [ref=e711]
+                              - option "Sint Maarten (Dutch part)" [ref=e712]
+                              - option "Syrian Arab Republic" [ref=e713]
+                              - option "Eswatini" [ref=e714]
+                              - option "Turks and Caicos Islands" [ref=e715]
+                              - option "Chad" [ref=e716]
+                              - option "French Southern Territories" [ref=e717]
+                              - option "Togo" [ref=e718]
+                              - option "Thailand" [ref=e719]
+                              - option "Timor-Leste" [ref=e720]
+                              - option "Tunisia" [ref=e721]
+                              - option "Tonga" [ref=e722]
+                              - option "Turkey" [ref=e723]
+                              - option "Trinidad and Tobago" [ref=e724]
+                              - option "Taiwan" [ref=e725]
+                              - option "Tanzania, United Republic of" [ref=e726]
+                              - option "Uganda" [ref=e727]
+                              - option "United States Minor Outlying Islands" [ref=e728]
+                              - option "Uruguay" [ref=e729]
+                              - option "Uzbekistan" [ref=e730]
+                              - option "Holy See (Vatican City State)" [ref=e731]
+                              - option "Saint Vincent and the Grenadines" [ref=e732]
+                              - option "Venezuela" [ref=e733]
+                              - option "Virgin Islands, British" [ref=e734]
+                              - option "Virgin Islands, U.S." [ref=e735]
+                              - option "Vietnam" [ref=e736]
+                              - option "Vanuatu" [ref=e737]
+                              - option "Wallis and Futuna" [ref=e738]
+                              - option "Samoa" [ref=e739]
+                              - option "Mayotte" [ref=e740]
+                              - option "South Africa" [ref=e741]
+                              - option "Zambia" [ref=e742]
+                              - option "Zimbabwe" [ref=e743]
+                            - textbox
+                      - generic [ref=e484]:
+                        - generic [ref=e485]:
+                          - paragraph [ref=e486]:
+                            - generic [ref=e487]: Book Total
+                            - text: 7.52 CAD
+                          - paragraph [ref=e488]:
+                            - generic [ref=e489]: Shipping & Handling
+                            - generic [ref=e490]: "0.00"
+                        - generic [ref=e491]:
+                          - generic [ref=e492]:
+                            - generic [ref=e493]: Subtotal
+                            - generic [ref=e494]: (Excluding tax and applicable fees)
+                          - generic [ref=e495]: "0.00"
+                    - generic [ref=e497]:
+                      - heading "BULK DISCOUNT LEVELS" [level=6] [ref=e498]
+                      - generic [ref=e499]:
+                        - generic [ref=e500]:
+                          - generic [ref=e501]:
+                            - text: Book Quantity
+                            - img "Info" [ref=e503]
+                          - generic [ref=e506]: Discounted Price Per Book
+                        - generic [ref=e507]:
+                          - generic [ref=e508]: 100-499
+                          - generic [ref=e509]:
+                            - generic:
+                              - img "Cube"
+                              - text: 5% OFF
+                            - generic [ref=e510]: 7.14 CAD
+                        - generic [ref=e511]:
+                          - generic [ref=e512]: 500-999
+                          - generic [ref=e513]:
+                            - generic:
+                              - img "Cube"
+                              - text: 10% OFF
+                            - generic [ref=e514]: 6.77 CAD
+                        - generic [ref=e515]:
+                          - generic [ref=e516]: 1000+
+                          - generic [ref=e517]:
+                            - generic:
+                              - img "Cube"
+                              - text: 15% OFF
+                            - generic [ref=e518]: 6.39 CAD
+                      - generic [ref=e519]: "*Discounts are applied automatically at checkout."
+          - generic [ref=e254]:
+            - img "Preview" [ref=e257]
+            - generic [ref=e260]:
+              - generic [ref=e261]:
+                - generic [ref=e262]:
+                  - img "ChannelGlobalRetired" [ref=e441]
+                  - generic [ref=e266]:
+                    - generic [ref=e267]: Retail Distribution
+                    - generic [ref=e268]: This configuration doesn’t currently support retail distribution.
+                - generic [ref=e269]:
+                  - generic [ref=e270]:
+                    - term [ref=e271]: Book Size
+                    - definition [ref=e323]: US Letter
+                  - generic [ref=e272]:
+                    - term [ref=e273]: Page Count
+                    - definition [ref=e370]: "48"
+                  - generic [ref=e274]:
+                    - term [ref=e275]: Binding Type
+                    - definition [ref=e392]: Paperback Saddle Stitch
+                  - generic [ref=e276]:
+                    - term [ref=e277]: Interior Color
+                    - definition [ref=e417]: Standard Black & White
+                  - generic [ref=e278]:
+                    - term [ref=e279]: Paper Type
+                    - definition [ref=e432]: 60# White — Uncoated
+                  - generic [ref=e280]:
+                    - term [ref=e281]: Cover Finish
+                    - definition [ref=e446]: Matte
+              - generic [ref=e282]:
+                - generic [ref=e283]:
+                  - link "DownloadBook Templates" [ref=e324] [cursor=pointer]:
+                    - /url: https://assets.lulu.com/media/templates/book/lulu-book-template-us-letter.zip
+                    - img "Download" [ref=e325]
+                    - text: Book Templates
+                  - button "DownloadCustom Cover Template" [ref=e447]:
+                    - img "Download" [ref=e448]
+                    - text: Custom Cover Template
+                - button "7.52 CAD per Print Book" [ref=e451]:
+                  - generic [ref=e287]:
+                    - generic [ref=e288]:
+                      - generic [ref=e289]: "7.52"
+                      - generic [ref=e290]: CAD
+                    - generic [ref=e291]: per Print Book
+                - link "Create Your Print Book" [ref=e452] [cursor=pointer]:
+                  - /url: https://www.lulu.com/account/wizard/draft/start/print-book?pcPodPackageId=0850X1100BWSTDSS060UW444MXX
+                  - generic [ref=e453]: Create Your Print Book
+    - contentinfo [ref=e114]:
+      - generic [ref=e115]:
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - generic [ref=e118]:
+              - generic [ref=e119]: Our Team
+              - img "NavArrowDown" [ref=e120]
+            - generic [ref=e122]:
+              - generic [ref=e123]: News
+              - img "NavArrowDown" [ref=e124]
+            - generic [ref=e126]:
+              - generic [ref=e127]: Community
+              - img "NavArrowDown" [ref=e128]
+            - generic [ref=e130]:
+              - generic [ref=e131]: Help
+              - img "NavArrowDown" [ref=e132]
+            - link "Developers" [ref=e134] [cursor=pointer]:
+              - /url: https://developers.lulu.com/home
+            - generic "footerSelect" [ref=e135]:
+              - generic [ref=e136]:
+                - generic [ref=e137]: English
+                - img "NavArrowDown" [ref=e138]
+          - generic [ref=e141]:
+            - link "Lulu Instagram Icon" [ref=e142] [cursor=pointer]:
+              - /url: https://www.instagram.com/luludotcom/
+              - img "Lulu Instagram Icon" [ref=e143]: 
+            - link "Lulu Facebook Icon" [ref=e144] [cursor=pointer]:
+              - /url: https://www.facebook.com/Luludotcom/
+              - img "Lulu Facebook Icon" [ref=e145]: 
+            - link "Lulu LinkedIn Icon" [ref=e146] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/luludotcom
+              - img "Lulu LinkedIn Icon" [ref=e147]: 
+            - link "Lulu YouTube Icon" [ref=e148] [cursor=pointer]:
+              - /url: https://www.youtube.com/@luludotcom
+              - img "Lulu YouTube Icon" [ref=e149]: 
+            - link "Lulu Blog Icon" [ref=e150] [cursor=pointer]:
+              - /url: https://blog.lulu.com/
+              - img "Lulu Blog Icon" [ref=e151]: 
+            - link "Lulu Podcast Icon" [ref=e152] [cursor=pointer]:
+              - /url: https://www.publishprosperpodcast.com/
+              - img "Lulu Podcast Icon" [ref=e153]: 
+            - link "Lulu TikTok Icon" [ref=e154] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@lulupublishing
+              - img "Lulu TikTok Icon" [ref=e155]: 
+            - link "Lulu X/Twitter Icon" [ref=e156] [cursor=pointer]:
+              - /url: https://www.twitter.com/Luludotcom
+              - img "Lulu X/Twitter Icon" [ref=e157]: 
+        - generic [ref=e159]:
+          - generic [ref=e160]: Get exclusive Publishing & Marketing tips to help you create and sell your books more effectively! You can unsubscribe at any time.
+          - generic [ref=e162]:
+            - textbox "Your Email" [ref=e163]:
+              - /placeholder: Email
+            - button "Submit" [ref=e164]:
+              - generic [ref=e165]: Submit
+        - text:        
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - link "Lulu Logo" [ref=e169] [cursor=pointer]:
+            - /url: https://www.lulu.com/
+            - img [ref=e170]
+          - link "Lulu API Logo" [ref=e172] [cursor=pointer]:
+            - /url: https://www.lulu.com/sell/sell-on-your-site/print-api
+            - img [ref=e173]
+          - link "Lulu Jr. Logo" [ref=e175] [cursor=pointer]:
+            - /url: https://www.lulujr.com/
+            - img [ref=e176]
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - generic [ref=e182]:
+              - link "Privacy Policy" [ref=e183] [cursor=pointer]:
+                - /url: /privacy-policy
+              - link "Terms & Conditions" [ref=e184] [cursor=pointer]:
+                - /url: /terms-and-conditions
+              - link "Security" [ref=e185] [cursor=pointer]:
+                - /url: https://trustcenter.lulu.com/
+            - generic [ref=e186]: Copyright © 2026 Lulu Press, Inc. All rights reserved.
+          - link "B-Corp Logo" [ref=e187] [cursor=pointer]:
+            - /url: https://bcorporation.net/en-us/find-a-b-corp/company/lulu-press-inc
+            - img [ref=e188]
+  - alert [ref=e191]
+  - generic [ref=e292]:
+    - generic [ref=e293]:
+      - heading "Lulu.com Cookie Preferences Notice" [level=1] [ref=e294]
+      - paragraph [ref=e295]:
+        - text: Lulu uses cookies to provide you the best possible experience on our site. Our cookies allow us to communicate with you, personalize content, analyze site traffic, and remember your preferences. All of these features help us provide you with the best possible experience while using Lulu.
+        - text: We never sell your personal data. You control how we use cookies and can make changes at any time. For more information, please see our
+        - link "Privacy Policy" [ref=e296] [cursor=pointer]:
+          - /url: https://www.lulu.com/privacy-policy
+        - text: .
+      - generic [ref=e297]:
+        - generic [ref=e298]:
+          - radio "Yes, please optimize my experience!" [ref=e299]
+          - text: Yes, please optimize my experience!
+        - generic [ref=e300]:
+          - radio "No, please opt me out" [ref=e301]
+          - text: No, please opt me out
+    - generic [ref=e303] [cursor=pointer]: Confirm
+    - generic [ref=e304] [cursor=pointer]: ✖

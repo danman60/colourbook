@@ -1,0 +1,627 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#page-body"
+  - banner [ref=e4]:
+    - link "Prodigi logo" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img "Prodigi logo" [ref=e6]
+    - generic [ref=e11]:
+      - img "Search icon" [ref=e12]
+      - searchbox "I want to print on..." [ref=e14]
+    - navigation [ref=e15]:
+      - list [ref=e16]:
+        - listitem [ref=e17]:
+          - link "Products" [ref=e18] [cursor=pointer]:
+            - /url: /products/
+        - listitem [ref=e19]:
+          - link "Solutions" [ref=e20] [cursor=pointer]:
+            - /url: /solutions/
+        - listitem [ref=e21]:
+          - link "About" [ref=e22] [cursor=pointer]:
+            - /url: /about/
+        - listitem [ref=e23]:
+          - link "Log in" [ref=e24] [cursor=pointer]:
+            - /url: https://dashboard.prodigi.com/login
+        - listitem [ref=e25]:
+          - link "Sign up" [ref=e26] [cursor=pointer]:
+            - /url: https://dashboard.prodigi.com/register
+  - navigation [ref=e27]:
+    - list [ref=e28]:
+      - listitem [ref=e29]:
+        - link "Home" [ref=e30] [cursor=pointer]:
+          - /url: /
+        - text: ">"
+      - listitem [ref=e31]:
+        - link "Products" [ref=e32] [cursor=pointer]:
+          - /url: /products/
+        - text: ">"
+      - listitem [ref=e33]:
+        - link "Cards & stationery" [ref=e34] [cursor=pointer]:
+          - /url: /products/cards-and-stationery/
+        - text: ">"
+      - listitem [ref=e35]: Colouring books
+  - main [ref=e36]:
+    - generic [ref=e38]:
+      - heading "Colouring books" [level=1] [ref=e40]
+      - generic [ref=e41]:
+        - paragraph [ref=e42]: Fully custom colouring books
+        - link "Create account" [ref=e43] [cursor=pointer]:
+          - /url: https://dashboard.prodigi.com/register
+          - generic [ref=e44]: Create account
+          - img [ref=e46]
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - paragraph [ref=e52]:
+          - text: Our fully
+          - link "custom notebooks" [ref=e53] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/custom-notebooks/
+          - text: can be used to create all kinds of unique products, including colouring books. From intricate mandalas and mindfulness patterns to illustrated scenes, they give you total creative freedom, inside and out.
+        - paragraph [ref=e54]:
+          - text: Each book is made to order and available in a format that suits your audience – with a choice of
+          - link "spiral binding" [ref=e55] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/custom-notebooks/spiral-notebooks/
+          - text: (hard or soft cover) or
+          - link "PUR binding" [ref=e56] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/custom-notebooks/paperback-notebooks/
+          - text: (paperback with a printable spine). You can also choose between A4 and A5 sizes, depending on whether your customers prefer something portable or a bit more spacious.
+      - list [ref=e57]:
+        - listitem [ref=e58]: Fully customisable – inside and out
+        - listitem [ref=e59]: 60 sheets (120 pages) of 100gsm paper
+        - listitem [ref=e60]: Spiral (hardback or softcover) or PUR binding (paperback, printable spine)
+        - listitem [ref=e61]: Available in sizes A4 and A5
+        - listitem [ref=e62]: Portrait and landscape orientations
+    - generic [ref=e64]:
+      - heading "How to create your custom colouring book" [level=2] [ref=e65]
+      - paragraph [ref=e66]: From design to delivery in four easy steps
+      - separator [ref=e67]
+      - list [ref=e68]:
+        - listitem [ref=e69]:
+          - img [ref=e71]
+          - paragraph [ref=e73]:
+            - text: "Download the zipped template folder for your preferred binding style:"
+            - link "spiral" [ref=e74] [cursor=pointer]:
+              - /url: /products/cards-and-stationery/custom-notebooks/spiral-notebooks/#print-guidelines
+            - text: or
+            - link "paperback" [ref=e75] [cursor=pointer]:
+              - /url: /products/cards-and-stationery/custom-notebooks/paperback-notebooks/#print-guidelines
+            - text: . Inside, you’ll find print templates for all available sizes and orientations.
+        - listitem [ref=e76]:
+          - img [ref=e78]
+          - paragraph [ref=e80]: Open the templates in your design software and customise the entire book, including the front and back covers, spine (if applicable) and all interior pages. For best results, follow our step-by-step notebook guides below – they also apply to colouring books, as the setup process is the same.
+        - listitem [ref=e81]:
+          - img [ref=e83]
+          - paragraph [ref=e85]:
+            - text: Order a
+            - link "spiral or paperback custom notebook" [ref=e86] [cursor=pointer]:
+              - /url: /products/cards-and-stationery/custom-notebooks/
+            - text: and when prompted during the order process, upload your complete print-ready pdf.
+        - listitem [ref=e87]:
+          - img "Delivery icon" [ref=e88]
+          - paragraph [ref=e89]: We'll print, pack and dropship your custom colouring book directly to your customer. No inventory, no hassle.
+      - link "Get started" [ref=e90] [cursor=pointer]:
+        - /url: https://dashboard.prodigi.com/register
+    - heading "Choose your own binding" [level=2] [ref=e92]
+    - generic [ref=e94]:
+      - heading "Product range" [level=2] [ref=e95]
+      - heading "PUR binding" [level=3] [ref=e96]
+      - generic [ref=e97]:
+        - radio "Colour pages" [checked] [ref=e98]
+        - generic [ref=e99] [cursor=pointer]: Colour pages
+        - radio "B&W pages" [ref=e100]
+        - generic [ref=e101] [cursor=pointer]: B&W pages
+        - table [ref=e103]:
+          - rowgroup [ref=e104]:
+            - row "Size Orientation SKU" [ref=e105]:
+              - columnheader "Size" [ref=e106]
+              - columnheader "Orientation" [ref=e107]
+              - columnheader "SKU" [ref=e108]
+              - columnheader [ref=e109]
+          - rowgroup [ref=e110]:
+            - row "A4 Portrait NB-A4-PB-C-P Get pricing" [ref=e111]:
+              - cell "A4" [ref=e112]
+              - cell "Portrait" [ref=e113]
+              - cell "NB-A4-PB-C-P" [ref=e114]
+              - cell "Get pricing" [ref=e115]:
+                - link "Get pricing" [ref=e116] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A4-PB-C-P
+            - row "A4 Landscape NB-A4-PB-C-L Get pricing" [ref=e117]:
+              - cell "A4" [ref=e118]
+              - cell "Landscape" [ref=e119]
+              - cell "NB-A4-PB-C-L" [ref=e120]
+              - cell "Get pricing" [ref=e121]:
+                - link "Get pricing" [ref=e122] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A4-PB-C-L
+            - row "A5 Portrait NB-A5-PB-C-P Get pricing" [ref=e123]:
+              - cell "A5" [ref=e124]
+              - cell "Portrait" [ref=e125]
+              - cell "NB-A5-PB-C-P" [ref=e126]
+              - cell "Get pricing" [ref=e127]:
+                - link "Get pricing" [ref=e128] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A5-PB-C-P
+            - row "A5 Landscape NB-A5-PB-C-L Get pricing" [ref=e129]:
+              - cell "A5" [ref=e130]
+              - cell "Landscape" [ref=e131]
+              - cell "NB-A5-PB-C-L" [ref=e132]
+              - cell "Get pricing" [ref=e133]:
+                - link "Get pricing" [ref=e134] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A5-PB-C-L
+      - heading "Spiral binding" [level=3] [ref=e135]
+      - generic [ref=e136]:
+        - radio "Colour pages" [checked] [ref=e137]
+        - generic [ref=e138] [cursor=pointer]: Colour pages
+        - radio "B&W pages" [ref=e139]
+        - generic [ref=e140] [cursor=pointer]: B&W pages
+        - table [ref=e142]:
+          - rowgroup [ref=e143]:
+            - row "Size Orientation Cover option SKU" [ref=e144]:
+              - columnheader "Size" [ref=e145]
+              - columnheader "Orientation" [ref=e146]
+              - columnheader "Cover option" [ref=e147]
+              - columnheader "SKU" [ref=e148]
+              - columnheader [ref=e149]
+          - rowgroup [ref=e150]:
+            - row "A4 Landscape Softcover NB-A4-SB-S-C-P Get pricing" [ref=e151]:
+              - cell "A4" [ref=e152]
+              - cell "Landscape" [ref=e153]
+              - cell "Softcover" [ref=e154]
+              - cell "NB-A4-SB-S-C-P" [ref=e155]
+              - cell "Get pricing" [ref=e156]:
+                - link "Get pricing" [ref=e157] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A4-SB-S-C-P
+            - row "A4 Portrait Softcover NB-A4-SB-S-C-L Get pricing" [ref=e158]:
+              - cell "A4" [ref=e159]
+              - cell "Portrait" [ref=e160]
+              - cell "Softcover" [ref=e161]
+              - cell "NB-A4-SB-S-C-L" [ref=e162]
+              - cell "Get pricing" [ref=e163]:
+                - link "Get pricing" [ref=e164] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A4-SB-S-C-L
+            - row "A4 Portrait Hardcover NB-A4-SB-H-C-P Get pricing" [ref=e165]:
+              - cell "A4" [ref=e166]
+              - cell "Portrait" [ref=e167]
+              - cell "Hardcover" [ref=e168]
+              - cell "NB-A4-SB-H-C-P" [ref=e169]
+              - cell "Get pricing" [ref=e170]:
+                - link "Get pricing" [ref=e171] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A4-SB-H-C-P
+            - row "A4 Landscape Hardcover NB-A4-SB-H-C-L Get pricing" [ref=e172]:
+              - cell "A4" [ref=e173]
+              - cell "Landscape" [ref=e174]
+              - cell "Hardcover" [ref=e175]
+              - cell "NB-A4-SB-H-C-L" [ref=e176]
+              - cell "Get pricing" [ref=e177]:
+                - link "Get pricing" [ref=e178] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A4-SB-H-C-L
+            - row "A5 Portrait Softcover NB-A5-SB-S-C-P Get pricing" [ref=e179]:
+              - cell "A5" [ref=e180]
+              - cell "Portrait" [ref=e181]
+              - cell "Softcover" [ref=e182]
+              - cell "NB-A5-SB-S-C-P" [ref=e183]
+              - cell "Get pricing" [ref=e184]:
+                - link "Get pricing" [ref=e185] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A5-SB-S-C-P
+            - row "A5 Landscape Softcover NB-A5-SB-S-C-L Get pricing" [ref=e186]:
+              - cell "A5" [ref=e187]
+              - cell "Landscape" [ref=e188]
+              - cell "Softcover" [ref=e189]
+              - cell "NB-A5-SB-S-C-L" [ref=e190]
+              - cell "Get pricing" [ref=e191]:
+                - link "Get pricing" [ref=e192] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A5-SB-S-C-L
+            - row "A5 Portrait Hardcover NB-A5-PB-H-C-P Get pricing" [ref=e193]:
+              - cell "A5" [ref=e194]
+              - cell "Portrait" [ref=e195]
+              - cell "Hardcover" [ref=e196]
+              - cell "NB-A5-PB-H-C-P" [ref=e197]
+              - cell "Get pricing" [ref=e198]:
+                - link "Get pricing" [ref=e199] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A5-PB-H-C-P
+            - row "A5 Landscape Hardcover NB-A5-PB-H-C-L Get pricing" [ref=e200]:
+              - cell "A5" [ref=e201]
+              - cell "Landscape" [ref=e202]
+              - cell "Hardcover" [ref=e203]
+              - cell "NB-A5-PB-H-C-L" [ref=e204]
+              - cell "Get pricing" [ref=e205]:
+                - link "Get pricing" [ref=e206] [cursor=pointer]:
+                  - /url: https://dashboard.prodigi.com/products/NB-A5-PB-H-C-L
+    - generic [ref=e207]:
+      - generic [ref=e208]:
+        - list [ref=e210]:
+          - listitem [ref=e211]:
+            - img "Examples of colouring book inside pages" [ref=e212]
+          - listitem [ref=e213]:
+            - img "Cover of a Prodigi colouring book" [ref=e214]
+          - listitem [ref=e215]:
+            - img "Cover of a Prodigi colouring book" [ref=e216]
+          - listitem [ref=e217]:
+            - img "Cover of a Prodigi colouring book" [ref=e218]
+          - listitem [ref=e219]:
+            - img "Examples of colouring book covers" [ref=e220]
+          - listitem [ref=e221]:
+            - img "Prodigi colouring book bindings" [ref=e222]
+          - listitem [ref=e223]:
+            - img "Examples of colouring book inside pages" [ref=e224]
+          - listitem [ref=e225]:
+            - img "Cover of a Prodigi colouring book" [ref=e226]
+          - listitem [ref=e227]:
+            - img "Cover of a Prodigi colouring book" [ref=e228]
+          - listitem [ref=e229]:
+            - img "Cover of a Prodigi colouring book" [ref=e230]
+          - listitem [ref=e231]:
+            - img "Examples of colouring book covers" [ref=e232]
+          - listitem [ref=e233]:
+            - img "Prodigi colouring book bindings" [ref=e234]
+          - listitem [ref=e235]:
+            - img "Examples of colouring book inside pages" [ref=e236]
+          - listitem [ref=e237]:
+            - img "Cover of a Prodigi colouring book" [ref=e238]
+          - listitem [ref=e239]:
+            - img "Cover of a Prodigi colouring book" [ref=e240]
+          - listitem [ref=e241]:
+            - img "Cover of a Prodigi colouring book" [ref=e242]
+          - listitem [ref=e243]:
+            - img "Examples of colouring book covers" [ref=e244]
+          - listitem [ref=e245]:
+            - img "Prodigi colouring book bindings" [ref=e246]
+        - generic:
+          - button "Left chevron icon" [ref=e247] [cursor=pointer]:
+            - img "Left chevron icon" [ref=e249]
+          - button "Right chevron icon" [ref=e252] [cursor=pointer]:
+            - img "Right chevron icon" [ref=e254]
+      - link "Create your custom colouring book" [ref=e258] [cursor=pointer]:
+        - /url: "#how"
+    - generic [ref=e260]:
+      - heading "Design inspiration" [level=2] [ref=e261]
+      - paragraph [ref=e262]: "In need of some design inspiration? Here are some popular themes and styles that work beautifully in custom colouring books:"
+      - list [ref=e263]
+      - paragraph [ref=e264]: Whether you're designing colouring books for adults, children or niche communities, there's plenty of room to make your colouring book unique.
+      - paragraph [ref=e265]:
+        - link "Create your custom colouring book" [ref=e266] [cursor=pointer]:
+          - /url: "#how"
+          - generic [ref=e267]: Create your custom colouring book
+          - img [ref=e269]
+    - generic [ref=e278]:
+      - heading "Availability" [level=2] [ref=e279]
+      - paragraph [ref=e280]: Our colouring books are available to order via the following methods and platforms.
+      - list [ref=e281]:
+        - listitem [ref=e282]:
+          - link "Print API For full dropshipping integration. Read more" [ref=e283] [cursor=pointer]:
+            - /url: /print-api/
+            - img [ref=e285]
+            - heading "Print API" [level=3] [ref=e287]
+            - paragraph [ref=e288]:
+              - text: For full dropshipping integration.
+              - generic [ref=e289]: Read more
+        - listitem [ref=e290]:
+          - link "Manual order form Online ordering of individual or bulk orders. Read more" [ref=e291] [cursor=pointer]:
+            - /url: /manual-order-form/
+            - img [ref=e293]
+            - heading "Manual order form" [level=3] [ref=e296]
+            - paragraph [ref=e297]:
+              - text: Online ordering of individual or bulk orders.
+              - generic [ref=e298]: Read more
+        - listitem [ref=e299]:
+          - link "Shopify Product creation & fulfilment in your Shopify store admin. Read more" [ref=e300] [cursor=pointer]:
+            - /url: /shopify-print-on-demand-app/
+            - img [ref=e302]
+            - heading "Shopify" [level=3] [ref=e304]
+            - paragraph [ref=e305]:
+              - text: Product creation & fulfilment in your Shopify store admin.
+              - generic [ref=e306]: Read more
+        - listitem [ref=e307]:
+          - link "Etsy Automatic fulfilment when you connect your Etsy store. Read more" [ref=e308] [cursor=pointer]:
+            - /url: /etsy-print-on-demand/
+            - img [ref=e310]
+            - heading "Etsy" [level=3] [ref=e312]
+            - paragraph [ref=e313]:
+              - text: Automatic fulfilment when you connect your Etsy store.
+              - generic [ref=e314]: Read more
+        - listitem [ref=e315]:
+          - link "Adobe Commerce Automatic Adobe Commerce order fulfilment. Read more" [ref=e316] [cursor=pointer]:
+            - /url: /adobe-commerce-print-on-demand/
+            - img [ref=e318]
+            - heading "Adobe Commerce" [level=3] [ref=e322]
+            - paragraph [ref=e323]:
+              - text: Automatic Adobe Commerce order fulfilment.
+              - generic [ref=e324]: Read more
+        - listitem [ref=e325]:
+          - link "Amazon Connect to the world’s largest online marketplace. Read more" [ref=e326] [cursor=pointer]:
+            - /url: /amazon-print-on-demand/
+            - img [ref=e328]
+            - heading "Amazon" [level=3] [ref=e334]
+            - paragraph [ref=e335]:
+              - text: Connect to the world’s largest online marketplace.
+              - generic [ref=e336]: Read more
+        - listitem [ref=e337]:
+          - link "BigCommerce Integrated order fulfilment for your BigCommerce store. Read more" [ref=e338] [cursor=pointer]:
+            - /url: /bigcommerce-print-on-demand/
+            - img [ref=e340]
+            - heading "BigCommerce" [level=3] [ref=e344]
+            - paragraph [ref=e345]:
+              - text: Integrated order fulfilment for your BigCommerce store.
+              - generic [ref=e346]: Read more
+        - listitem [ref=e347]:
+          - link "Squarespace Automatic print on demand fulfilment for Squarespace. Read more" [ref=e348] [cursor=pointer]:
+            - /url: /squarespace-print-on-demand/
+            - img [ref=e350]
+            - heading "Squarespace" [level=3] [ref=e352]
+            - paragraph [ref=e353]:
+              - text: Automatic print on demand fulfilment for Squarespace.
+              - generic [ref=e354]: Read more
+        - listitem [ref=e355]:
+          - link "TikTok Integrated TikTok order fulfilment. Read more" [ref=e356] [cursor=pointer]:
+            - /url: /tiktok-print-on-demand/
+            - img [ref=e358]
+            - heading "TikTok" [level=3] [ref=e364]
+            - paragraph [ref=e365]:
+              - text: Integrated TikTok order fulfilment.
+              - generic [ref=e366]: Read more
+        - listitem [ref=e367]:
+          - link "Wix Automatic dropshipping of your Wix orders. Read more" [ref=e368] [cursor=pointer]:
+            - /url: /wix-print-on-demand/
+            - img [ref=e370]
+            - heading "Wix" [level=3] [ref=e375]
+            - paragraph [ref=e376]:
+              - text: Automatic dropshipping of your Wix orders.
+              - generic [ref=e377]: Read more
+        - listitem [ref=e378]:
+          - link "WooCommerce Link your Woocommerce store for automatic fulfilment. Read more" [ref=e379] [cursor=pointer]:
+            - /url: /woocommerce-print-on-demand/
+            - img [ref=e381]
+            - heading "WooCommerce" [level=3] [ref=e384]
+            - paragraph [ref=e385]:
+              - text: Link your Woocommerce store for automatic fulfilment.
+              - generic [ref=e386]: Read more
+    - generic [ref=e387]:
+      - heading "Plus, discover our range of pre-designed lifestyle journals, diaries and planners – just add your cover design!" [level=2] [ref=e388]
+      - list [ref=e389]:
+        - listitem [ref=e390]:
+          - link "Paperback notebooks Paperback notebooks" [ref=e391] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/custom-notebooks/paperback-notebooks/
+            - img "Paperback notebooks" [ref=e392]
+            - generic [ref=e393]: Paperback notebooks
+        - listitem [ref=e394]:
+          - link "Spiral notebooks Spiral notebooks" [ref=e395] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/custom-notebooks/spiral-notebooks/
+            - img "Spiral notebooks" [ref=e396]
+            - generic [ref=e397]: Spiral notebooks
+      - heading "Like our colouring books? Check out our fully custom notebooks." [level=2] [ref=e398]
+      - list [ref=e399]:
+        - listitem [ref=e400]:
+          - link "Academic diaries Academic diaries" [ref=e401] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/themed-notebooks-and-journals/academic-diaries/
+            - img "Academic diaries" [ref=e402]
+            - generic [ref=e403]: Academic diaries
+        - listitem [ref=e404]:
+          - link "Daily diaries Daily diaries" [ref=e405] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/themed-notebooks-and-journals/daily-diaries/
+            - img "Daily diaries" [ref=e406]
+            - generic [ref=e407]: Daily diaries
+        - listitem [ref=e408]:
+          - link "Finance planners Finance planners" [ref=e409] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/themed-notebooks-and-journals/finance-planners/
+            - img "Finance planners" [ref=e410]
+            - generic [ref=e411]: Finance planners
+        - listitem [ref=e412]:
+          - link "Gratitude journals Gratitude journals" [ref=e413] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/themed-notebooks-and-journals/gratitude-journals/
+            - img "Gratitude journals" [ref=e414]
+            - generic [ref=e415]: Gratitude journals
+        - listitem [ref=e416]:
+          - link "Reading journals Reading journals" [ref=e417] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/themed-notebooks-and-journals/reading-journals/
+            - img "Reading journals" [ref=e418]
+            - generic [ref=e419]: Reading journals
+        - listitem [ref=e420]:
+          - link "Sleep journals Sleep journals" [ref=e421] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/themed-notebooks-and-journals/sleep-journals/
+            - img "Sleep journals" [ref=e422]
+            - generic [ref=e423]: Sleep journals
+        - listitem [ref=e424]:
+          - link "Travel journals Travel journals" [ref=e425] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/themed-notebooks-and-journals/travel-journals/
+            - img "Travel journals" [ref=e426]
+            - generic [ref=e427]: Travel journals
+        - listitem [ref=e428]:
+          - link "Wellness journals Wellness journals" [ref=e429] [cursor=pointer]:
+            - /url: /products/cards-and-stationery/themed-notebooks-and-journals/wellness-journals/
+            - img "Wellness journals" [ref=e430]
+            - generic [ref=e431]: Wellness journals
+  - contentinfo [ref=e432]:
+    - generic [ref=e434]:
+      - heading "Join the world's leading print on demand platform" [level=2] [ref=e435]
+      - link "Sign up for free" [ref=e436] [cursor=pointer]:
+        - /url: https://dashboard.prodigi.com/register
+    - generic [ref=e437]:
+      - generic [ref=e439]:
+        - list [ref=e441]:
+          - listitem [ref=e442]:
+            - link "English" [ref=e443] [cursor=pointer]:
+              - /url: /products/cards-and-stationery/colouring-books/
+              - img "English" [ref=e444]
+          - listitem [ref=e445]:
+            - link "Deutsche" [ref=e446] [cursor=pointer]:
+              - /url: /de/products/cards-and-stationery/colouring-books/
+              - img "Deutsche" [ref=e447]
+        - generic [ref=e448]:
+          - generic [ref=e449]:
+            - heading "Prodigi Group" [level=3] [ref=e450]
+            - link "hi@prodigi.com" [ref=e451] [cursor=pointer]:
+              - /url: mailto:hi@prodigi.com
+          - list [ref=e452]:
+            - listitem [ref=e453]:
+              - link "Facebook" [ref=e454] [cursor=pointer]:
+                - /url: https://www.facebook.com/prodigiprintondemand/
+                - img "Facebook" [ref=e456]
+            - listitem [ref=e458]:
+              - link "LinkedIn logo" [ref=e459] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/prodigi-group
+                - img "LinkedIn logo" [ref=e461]
+            - listitem [ref=e467]:
+              - link "Instagram" [ref=e468] [cursor=pointer]:
+                - /url: https://www.instagram.com/prodigi_group/
+                - img "Instagram" [ref=e470]
+            - listitem [ref=e476]:
+              - link "YouTube" [ref=e477] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC21WpMRuC66lp9tfHoEjx4Q
+                - img "YouTube" [ref=e479]
+      - navigation [ref=e481]:
+        - generic [ref=e482]:
+          - heading "Try Prodigi" [level=3] [ref=e483]:
+            - link "Try Prodigi" [ref=e484] [cursor=pointer]:
+              - /url: /solutions/
+              - generic [ref=e485]: Try Prodigi
+          - list [ref=e486]:
+            - listitem [ref=e487]:
+              - link "Packaging inserts" [ref=e488] [cursor=pointer]:
+                - /url: /branded-packaging-inserts/
+            - listitem [ref=e489]:
+              - link "Prodigi Pro" [ref=e490] [cursor=pointer]:
+                - /url: /prodigi-pro/
+            - listitem [ref=e491]:
+              - link "Print API" [ref=e492] [cursor=pointer]:
+                - /url: /print-api/
+            - listitem [ref=e493]:
+              - link "Ecommerce integrations" [ref=e494] [cursor=pointer]:
+                - /url: /ecommerce-integrations/
+            - listitem [ref=e495]:
+              - link "Manual order form" [ref=e496] [cursor=pointer]:
+                - /url: /manual-order-form/
+            - listitem [ref=e497]:
+              - link "CSV importer" [ref=e498] [cursor=pointer]:
+                - /url: /csv-importer/
+        - generic [ref=e499]:
+          - heading "Products" [level=3] [ref=e500]:
+            - link "Products" [ref=e501] [cursor=pointer]:
+              - /url: /products/
+              - generic [ref=e502]: Products
+          - list [ref=e503]:
+            - listitem [ref=e504]:
+              - link "Get a sample pack" [ref=e505] [cursor=pointer]:
+                - /url: /sample-pack/
+            - listitem [ref=e506]:
+              - link "Prints & posters" [ref=e507] [cursor=pointer]:
+                - /url: /products/prints-and-posters/
+            - listitem [ref=e508]:
+              - link "Wall art" [ref=e509] [cursor=pointer]:
+                - /url: /products/wall-art/
+            - listitem [ref=e510]:
+              - link "Stickers" [ref=e511] [cursor=pointer]:
+                - /url: /products/stickers/
+            - listitem [ref=e512]:
+              - link "Technology" [ref=e513] [cursor=pointer]:
+                - /url: /products/technology/
+            - listitem [ref=e514]:
+              - link "Books & magazines" [ref=e515] [cursor=pointer]:
+                - /url: /products/books-and-magazines/
+            - listitem [ref=e516]:
+              - link "Home & living" [ref=e517] [cursor=pointer]:
+                - /url: /products/home-and-living/
+            - listitem [ref=e518]:
+              - link "Cards & stationery" [ref=e519] [cursor=pointer]:
+                - /url: /products/cards-and-stationery/
+            - listitem [ref=e520]:
+              - link "Sport & games" [ref=e521] [cursor=pointer]:
+                - /url: /products/sport-and-games/
+            - listitem [ref=e522]:
+              - link "Men's clothing" [ref=e523] [cursor=pointer]:
+                - /url: /products/mens-clothing/
+            - listitem [ref=e524]:
+              - link "Women's clothing" [ref=e525] [cursor=pointer]:
+                - /url: /products/womens-clothing/
+            - listitem [ref=e526]:
+              - link "Kids' clothing" [ref=e527] [cursor=pointer]:
+                - /url: /products/kids-clothing/
+            - listitem [ref=e528]:
+              - link "Accessories" [ref=e529] [cursor=pointer]:
+                - /url: /products/accessories/
+            - listitem [ref=e530]:
+              - link "Business & commercial" [ref=e531] [cursor=pointer]:
+                - /url: /products/business-and-commercial/
+        - generic [ref=e532]:
+          - heading "Company" [level=3] [ref=e533]:
+            - link "Company" [ref=e534] [cursor=pointer]:
+              - /url: /about/
+              - generic [ref=e535]: Company
+          - list [ref=e536]:
+            - listitem [ref=e537]:
+              - link "About" [ref=e538] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e539]:
+              - link "Contact" [ref=e540] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e541]:
+              - link "Blog" [ref=e542] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e543]:
+              - link "Clients" [ref=e544] [cursor=pointer]:
+                - /url: /clients/
+            - listitem [ref=e545]:
+              - link "Sustainability" [ref=e546] [cursor=pointer]:
+                - /url: /sustainability/
+            - listitem [ref=e547]:
+              - link "Global print network" [ref=e548] [cursor=pointer]:
+                - /url: /global-print-network/
+            - listitem [ref=e549]:
+              - link "Press" [ref=e550] [cursor=pointer]:
+                - /url: /blog/tags/news/
+            - listitem [ref=e551]:
+              - link "Jobs" [ref=e552] [cursor=pointer]:
+                - /url: https://prodigigroup.recruitee.com/
+        - generic [ref=e553]:
+          - heading "Help" [level=3] [ref=e554]:
+            - link "Help" [ref=e555] [cursor=pointer]:
+              - /url: /about/#contact
+              - generic [ref=e556]: Help
+          - list [ref=e557]:
+            - listitem [ref=e558]:
+              - link "Contact" [ref=e559] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e560]:
+              - link "Getting started" [ref=e561] [cursor=pointer]:
+                - /url: /getting-started/
+            - listitem [ref=e562]:
+              - link "Network status" [ref=e563] [cursor=pointer]:
+                - /url: /network-status/
+            - listitem [ref=e564]:
+              - link "FAQ" [ref=e565] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=e566]:
+              - link "API docs" [ref=e567] [cursor=pointer]:
+                - /url: /print-api/docs/
+            - listitem [ref=e568]:
+              - link "Downloads" [ref=e569] [cursor=pointer]:
+                - /url: /downloads/
+            - listitem [ref=e570]:
+              - link "Join our print network" [ref=e571] [cursor=pointer]:
+                - /url: /join-our-print-network/
+            - listitem [ref=e572]:
+              - link "Modern slavery policy" [ref=e573] [cursor=pointer]:
+                - /url: /download/private/prodigi-modern-slavery-policy.pdf
+            - listitem [ref=e574]:
+              - link "Legal" [ref=e575] [cursor=pointer]:
+                - /url: /terms-of-use/
+            - listitem [ref=e576]:
+              - link "Sitemap" [ref=e577] [cursor=pointer]:
+                - /url: /sitemap/
+  - alert:
+    - alert [ref=e579]:
+      - generic [ref=e580]:
+        - generic [ref=e582] [cursor=pointer]:
+          - img [ref=e585]
+          - generic:
+            - generic [ref=e589]:
+              - img "English" [ref=e591]
+              - generic [ref=e592]: English
+            - generic [ref=e593]:
+              - img "German" [ref=e595]
+              - generic [ref=e596]: German
+        - button "Close" [ref=e597] [cursor=pointer]: ×
+      - generic [ref=e598]: This website uses cookies
+      - generic [ref=e599]:
+        - text: This website uses cookies to improve user experience. By using our website you consent to all cookies in accordance with our Cookie Policy.
+        - link "Read more" [ref=e600] [cursor=pointer]:
+          - /url: /privacy-and-cookie-policy/
+      - generic [ref=e601]:
+        - button "Accept all" [ref=e602] [cursor=pointer]
+        - button "Decline all" [ref=e603] [cursor=pointer]

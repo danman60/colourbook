@@ -1,0 +1,52 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - button "Skip to content" [ref=e3] [cursor=pointer]:
+      - generic [ref=e5]: Skip to content
+    - generic [ref=e6]:
+      - link "Back to Bing search" [ref=e7] [cursor=pointer]:
+        - /url: /?FORM=Z9FD1
+        - heading "Back to Bing search" [level=1] [ref=e8]
+      - search [ref=e9]:
+        - button "Search" [ref=e12] [cursor=pointer]
+        - searchbox "Enter your search here - Search suggestions will show as you type" [ref=e13]: KDP API programmatic book creation amazon
+        - button "Search using an image" [ref=e16] [cursor=pointer]
+    - complementary "Account Rewards and Preferences" [ref=e18]:
+      - button "Microsoft Rewards"
+      - link "Sign in" [ref=e19] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - generic "Sign in" [ref=e20]
+    - navigation "Search Filter" [ref=e21]:
+      - list [ref=e22]:
+        - listitem [ref=e23]:
+          - link "All" [ref=e24] [cursor=pointer]:
+            - /url: /?scope=web&FORM=HDRSC1
+        - listitem [ref=e25]:
+          - link "Search" [ref=e26] [cursor=pointer]:
+            - /url: /copilotsearch?q=KDP+API+programmatic+book+creation+amazon&FORM=CSSCOP
+            - img [ref=e27]
+            - text: Search
+        - listitem [ref=e29]:
+          - link "Images" [ref=e30] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=98e3870f4d32ee2035e76f96150fa66583f65f2ef73d5eb651ec357d1ba9a704JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=12e25326-5925-6856-1e73-4407581469e7&u=a1L2ltYWdlcy9zZWFyY2g_cT1LRFArQVBJK3Byb2dyYW1tYXRpYytib29rK2NyZWF0aW9uK2FtYXpvbiZGT1JNPUhEUlNDMg&ntb=1
+        - listitem [ref=e31]:
+          - link "Videos" [ref=e32] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=5f30dc3ad8c7d18378f784deac8711ae8bf044c6345d35878825ad5e26ebdbfbJmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=12e25326-5925-6856-1e73-4407581469e7&u=a1L3ZpZGVvcy9zZWFyY2g_cT1LRFArQVBJK3Byb2dyYW1tYXRpYytib29rK2NyZWF0aW9uK2FtYXpvbiZGT1JNPUhEUlNDMw&ntb=1
+        - listitem [ref=e33]:
+          - link "Maps" [ref=e34] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=6d2fb12cc2bc662c85d4c4b12a25decc0b278e70581a5f6ff3db04e06e92684cJmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=12e25326-5925-6856-1e73-4407581469e7&u=a1L21hcHM_cT1LRFArQVBJK3Byb2dyYW1tYXRpYytib29rK2NyZWF0aW9uK2FtYXpvbiZGT1JNPUhEUlNDNA&ntb=1
+        - listitem [ref=e35]:
+          - link "News" [ref=e36] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=a0e5c74f835ed6c428267ff20802f7e5bdcba56a1edcf93cf1fa94888c19e3baJmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=12e25326-5925-6856-1e73-4407581469e7&u=a1L25ld3Mvc2VhcmNoP3E9S0RQK0FQSStwcm9ncmFtbWF0aWMrYm9vaytjcmVhdGlvbithbWF6b24mRk9STT1IRFJTQzY&ntb=1
+        - listitem [ref=e37]:
+          - button "More" [ref=e38] [cursor=pointer]:
+            - img [ref=e40]
+            - text: More
+  - contentinfo "Footer" [ref=e42]:
+    - generic [ref=e43]:
+      - list:
+        - listitem [ref=e44]:
+          - link "Privacy" [ref=e45] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=9d93fa95a28855b4c9e0b1871820ad063587f37d6343cd72ef3ee954b1317239JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=12e25326-5925-6856-1e73-4407581469e7&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1
+        - listitem [ref=e46]:
+          - link "Terms" [ref=e47] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=4b50d9202647c816d3a081b6c0cf893d17479c831e7a4e501e5dcfc093749a19JmltdHM9MTc3Mzg3ODQwMA&ptn=3&ver=2&hsh=4&fclid=12e25326-5925-6856-1e73-4407581469e7&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1

@@ -1,0 +1,541 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e9]:
+      - button "English" [ref=e11] [cursor=pointer]: English
+      - text: "|"
+      - link "Help" [ref=e13] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/help?ref_=kdp_kdp_TAC_TN_help
+      - text: "|"
+      - link "Sign in" [ref=e14] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin?ref_=kdp_kdp_TAC_TN_si
+      - text: "|"
+      - button "Give Feedback" [ref=e17] [cursor=pointer]: Give Feedback
+    - separator [ref=e19]
+    - generic [ref=e21]:
+      - link [ref=e23] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/signin
+      - generic [ref=e25]:
+        - link "Bookshelf" [ref=e26] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/bookshelf?ref_=kdp_kdp_TAC_TN_bs
+        - text: "|"
+        - link "Reports" [ref=e27] [cursor=pointer]:
+          - /url: https://kdpreports.amazon.com/
+        - text: "|"
+        - link "Community" [ref=e28] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+        - text: "|"
+        - link "Marketing" [ref=e29] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/marketing/manager?ref_=kdp_kdp_TAC_TN_mk
+  - generic [ref=e33]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - heading "Help Topics" [level=3] [ref=e39]
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - generic [ref=e44]:
+              - text: Help
+              - list [ref=e45]:
+                - listitem [ref=e46]:
+                  - link "KDP Help Center Home" [ref=e48] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634280
+          - listitem [ref=e49]:
+            - generic [ref=e50]:
+              - text: Account & Taxes
+              - list [ref=e51]:
+                - listitem [ref=e52]:
+                  - link "Set up your KDP account" [ref=e54] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHASDBMPJDXLKXBC
+                - listitem [ref=e55]:
+                  - link "CreateSpace Account" [ref=e57] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GSJULX3WGP36HQ3R
+                - listitem [ref=e58]:
+                  - link "Tax Information" [ref=e60] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723290
+          - listitem [ref=e61]:
+            - generic [ref=e62]:
+              - text: Book Formatting
+              - list [ref=e63]:
+                - listitem [ref=e64]:
+                  - link "Format Your Paperback" [ref=e66] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201834190
+                - listitem [ref=e67]:
+                  - link "Format Your Hardcover" [ref=e69] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GKYZRXFBZH2LDXAK
+                - listitem [ref=e70]:
+                  - link "Format Your eBook" [ref=e72] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723130
+                - listitem [ref=e73]:
+                  - link "Tools and Resources" [ref=e75] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201723100
+          - listitem [ref=e76]:
+            - generic [ref=e77]:
+              - text: KDP Publishing
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Start publishing with KDP" [ref=e81] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHKDSCW2KQ3K4UU4
+                - listitem [ref=e82]:
+                  - generic [ref=e83]:
+                    - link "Create a Book" [ref=e84] [cursor=pointer]:
+                      - /url: /en_US/help/topic/G202172740
+                    - list [ref=e85]:
+                      - listitem [ref=e86]:
+                        - link "Book Detail Resources" [ref=e88] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202105800
+                      - listitem [ref=e89]:
+                        - link "Release Date Options" [ref=e91] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GZUV7SNV728WT4QE
+                      - listitem [ref=e92]:
+                        - link "Upload Book Resources" [ref=e94] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202175860
+                      - listitem [ref=e95]:
+                        - generic [ref=e96]:
+                          - link "Pricing Resources" [ref=e97] [cursor=pointer]:
+                            - /url: /en_US/help/topic/G201723080
+                          - list [ref=e98]:
+                            - listitem [ref=e99]:
+                              - generic [ref=e100]:
+                                - link "Price Your Book" [ref=e101] [cursor=pointer]:
+                                  - /url: /en_US/help/topic/G200641280
+                                - list [ref=e102]:
+                                  - listitem [ref=e103]:
+                                    - link "Price Troubleshooting" [ref=e105] [cursor=pointer]:
+                                      - /url: /en_US/help/topic/GQ8UH9SN83UFNVKR
+                            - listitem [ref=e106]:
+                              - link "Paperback Printing Cost" [ref=e108] [cursor=pointer]:
+                                - /url: /en_US/help/topic/G201834340
+                            - listitem [ref=e109]:
+                              - link "Hardcover Printing Cost" [ref=e111] [cursor=pointer]:
+                                - /url: /en_US/help/topic/GHT976ZKSKUXBB6H
+                            - listitem [ref=e112]:
+                              - link "RedirectA" [ref=e114] [cursor=pointer]:
+                                - /url: /en_US/help/topic/GPGVYM9KWTYLD2GD
+                            - listitem [ref=e115]:
+                              - link "Printing Cost & Royalty Calculator" [ref=e117] [cursor=pointer]:
+                                - /url: /en_US/help/topic/GSQF43YAMUPFTMSP
+                      - listitem [ref=e118]:
+                        - link "Timelines" [ref=e120] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G202173620
+                      - listitem [ref=e121]:
+                        - link "Book Status" [ref=e123] [cursor=pointer]:
+                          - /url: /en_US/help/topic/G200627450
+                      - listitem [ref=e124]:
+                        - link "Low-Content Books" [ref=e126] [cursor=pointer]:
+                          - /url: /en_US/help/topic/GGE5T76TWKA85DJM
+                - listitem [ref=e127]:
+                  - link "Hardcover" [ref=e129] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GAVW3FZZAKA2KY3B
+                - listitem [ref=e130]:
+                  - link "Start a Book Series" [ref=e132] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GMFKBUS43QQ5AJ5A
+          - listitem [ref=e133]:
+            - generic [ref=e134]:
+              - text: Orders & Book Copies
+              - list [ref=e135]:
+                - listitem [ref=e136]:
+                  - link "Proof and Author Copies" [ref=e138] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G7BBN68RYX5UMDZF
+          - listitem [ref=e139]:
+            - generic [ref=e140]:
+              - text: Amazon Store & Detail Page
+              - list [ref=e141]:
+                - listitem [ref=e142]:
+                  - link "KDP Categories" [ref=e144] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652170
+                - listitem [ref=e145]:
+                  - link "Read Sample (Look Inside the Book)" [ref=e147] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644250
+                - listitem [ref=e148]:
+                  - link "Customer Reviews" [ref=e150] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202101910
+                - listitem [ref=e151]:
+                  - link "Search Results" [ref=e153] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GATLM5TG2NFRXQ89
+                - listitem [ref=e154]:
+                  - link "Link Your Books Together" [ref=e156] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200652220
+                - listitem [ref=e157]:
+                  - link "Sales Ranking" [ref=e159] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201648140
+                - listitem [ref=e160]:
+                  - link "Book Trends Data" [ref=e162] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G3WC49TM63DUM4VW
+                - listitem [ref=e163]:
+                  - link "Recaps" [ref=e165] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHY9YRK5N6ZQJTNJ
+          - listitem [ref=e166]:
+            - generic [ref=e167]:
+              - text: Marketing & Distribution
+              - list [ref=e168]:
+                - listitem [ref=e169]:
+                  - link "Guidelines for use of the Available at Amazon Badge by KDP Publishers" [ref=e171] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G9WES4WJAC3GUVSV
+                - listitem [ref=e172]:
+                  - link "Ways to Promote Your Book" [ref=e174] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQSKV8L8EM6APYHN
+                - listitem [ref=e175]:
+                  - link "KDP Select" [ref=e177] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200798990
+                - listitem [ref=e178]:
+                  - link "Author Central" [ref=e180] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200644310
+                - listitem [ref=e181]:
+                  - link "A+ Content" [ref=e183] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHL7P99B7AA543CN
+                - listitem [ref=e184]:
+                  - link "Advertising for KDP books" [ref=e186] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G201499010
+                - listitem [ref=e187]:
+                  - link "Expanded Distribution" [ref=e189] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GQTT4W3T5AYK7L45
+                - listitem [ref=e190]:
+                  - link "Merchandising Tips" [ref=e192] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200673650
+                - listitem [ref=e193]:
+                  - link "Nominate Your eBook for a Promotion (Beta)" [ref=e195] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GHNKT7V426GVDM3G
+          - listitem [ref=e196]:
+            - generic [ref=e197]:
+              - text: Book Updates
+              - list [ref=e198]:
+                - listitem [ref=e199]:
+                  - link "Update Your Book" [ref=e201] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GBMC3A6JNGW9DU7X
+          - listitem [ref=e202]:
+            - generic [ref=e203]:
+              - text: Payments & Reports
+              - list [ref=e204]:
+                - listitem [ref=e205]:
+                  - link "Royalties" [ref=e207] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202181110
+                - listitem [ref=e208]:
+                  - link "KDP Reports" [ref=e210] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GVTTXHKHVPAPBEDQ
+                - listitem [ref=e211]:
+                  - link "KDP Payments" [ref=e213] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200641050
+          - listitem [ref=e214]:
+            - generic [ref=e215]:
+              - text: Legal & Content Guidelines
+              - list [ref=e216]:
+                - listitem [ref=e217]:
+                  - link "Kindle Direct Publishing Terms and Conditions" [ref=e219] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200627430
+                - listitem [ref=e220]:
+                  - link "Program Policies" [ref=e222] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200634540
+          - listitem [ref=e223]:
+            - generic [ref=e224]:
+              - text: User Guides
+              - list [ref=e225]:
+                - listitem [ref=e226]:
+                  - link "Kindle Publishing Guidelines" [ref=e228] [cursor=pointer]:
+                    - /url: /en_US/help/topic/GU72M65VRFPH43L6
+                - listitem [ref=e229]:
+                  - link "KDP Jumpstart" [ref=e231] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G202187740
+                - listitem [ref=e232]:
+                  - link "KDP University" [ref=e234] [cursor=pointer]:
+                    - /url: /en_US/help/topic/G200783400
+      - generic [ref=e235]:
+        - heading "Contact Us" [level=3] [ref=e238]
+        - generic [ref=e240]:
+          - paragraph [ref=e241]: Have feedback? Can't find your answer in our Help pages?
+          - link "Contact Us" [ref=e244] [cursor=pointer]:
+            - /url: /en_US/contact-us
+    - generic [ref=e246]:
+      - generic [ref=e252]:
+        - searchbox "Topic or Keyword" [ref=e256]
+        - generic [ref=e260] [cursor=pointer]:
+          - button "Search Help" [ref=e261]
+          - generic [ref=e262]: Search Help
+      - generic [ref=e263]:
+        - text: KDP Publishing
+        - link "Create a Book" [ref=e265] [cursor=pointer]:
+          - /url: /en_US/help/topic/G202172740
+        - link "Pricing Resources" [ref=e267] [cursor=pointer]:
+          - /url: /en_US/help/topic/G201723080
+        - link "Price Your Book" [ref=e269] [cursor=pointer]:
+          - /url: /en_US/help/topic/G200641280
+      - generic [ref=e271]:
+        - heading "Price Your Book" [level=2] [ref=e272]
+        - generic [ref=e273]:
+          - text: After you enter your book details and upload your manuscript and cover, you'll set your list price. You can choose your list price at your discretion, but it must be within KDP’s range of minimum and maximum list prices.
+          - generic [ref=e276]:
+            - heading "Contents" [level=3] [ref=e277]
+            - separator [ref=e278]
+            - list [ref=e279]:
+              - listitem [ref=e280]:
+                - link "eBooks" [ref=e281] [cursor=pointer]:
+                  - /url: "#ebook"
+              - list [ref=e282]:
+                - listitem [ref=e283]:
+                  - link "Choose a royalty plan" [ref=e284] [cursor=pointer]:
+                    - /url: "#choose_plan"
+                - listitem [ref=e285]:
+                  - link "Set list prices" [ref=e286] [cursor=pointer]:
+                    - /url: "#ebook_price"
+              - listitem [ref=e287]:
+                - link "Paperbacks and Hardcover" [ref=e288] [cursor=pointer]:
+                  - /url: /help?topicId=G200641280#paperback
+              - list [ref=e289]:
+                - listitem [ref=e290]:
+                  - link "Set list prices" [ref=e291] [cursor=pointer]:
+                    - /url: "#paperback_price"
+                - listitem [ref=e292]:
+                  - link "Fixed Price Law" [ref=e293] [cursor=pointer]:
+                    - /url: "#fixed_price"
+              - listitem [ref=e294]:
+                - link "How to update your book’s price" [ref=e295] [cursor=pointer]:
+                  - /url: "#update"
+          - separator [ref=e296]
+          - heading "eBooks" [level=3] [ref=e297]
+          - generic [ref=e298]: "Choose a royalty plan:"
+          - text: "We offer two royalty plans for eBooks:"
+          - list [ref=e299]:
+            - listitem [ref=e300]: 35% royalty
+            - listitem [ref=e301]: 70% royalty*
+          - text: To see the minimum and maximum list price for each royalty plan, check our
+          - link "list price requirements" [ref=e302] [cursor=pointer]:
+            - /url: /help?topicId=G200634560
+          - text: .
+          - text: "*Sales to customers outside of the"
+          - link "70% eligible territories" [ref=e303] [cursor=pointer]:
+            - /url: /help?topicId=G200634500#70%
+          - text: will receive 35% of the list price. Learn more about
+          - link "eBook royalty options" [ref=e304] [cursor=pointer]:
+            - /url: /help?topicId=G200644210
+          - text: .
+          - generic [ref=e307]: "Note: If you indicated in the \"Publishing Rights\" step that your book is a public domain work, it's ineligible for the 70% royalty option."
+          - generic [ref=e308]: Set list prices
+          - text: "We offer two options for setting your eBook’s list price:"
+          - table [ref=e309]:
+            - rowgroup [ref=e310]:
+              - row "Option 1 Option 2" [ref=e311]:
+                - cell "Option 1" [ref=e312]
+                - cell "Option 2" [ref=e313]
+              - row [ref=e314]:
+                - 'cell "Based on primary marketplace: Choose your primary marketplace and set your list price in the currency of that marketplace. For the other marketplaces, we''ll convert the price to our available currencies. Note: eBooks with prices that match in one marketplace may not always match in other marketplaces. This is due to variations in taxes, delivery costs, and other operating costs." [ref=e315]':
+                  - strong [ref=e316]: "Based on primary marketplace:"
+                  - paragraph [ref=e317]: Choose your primary marketplace and set your list price in the currency of that marketplace. For the other marketplaces, we'll convert the price to our available currencies.
+                  - strong [ref=e318]: Note
+                  - text: ": eBooks with prices that match in one marketplace may not always match in other marketplaces. This is due to variations in taxes, delivery costs, and other operating costs."
+                - 'cell "Enter the list price for each marketplace: Enter a specific amount by marketplace and available currency. The price you enter must meet our requirements, which depend on marketplace, royalty option, and file size. In certain marketplaces, the list price displayed to the customer will include local Value Added Tax (VAT). Note: If you manually set your list prices in your non-primary marketplaces, changing your primary marketplace list price will not update the list prices you manually set in non-primary marketplaces. Use the Printing Cost & Royalty Calculator to see your minimum list price in all currencies. Learn more about Digital Book Pricing." [ref=e319]':
+                  - strong [ref=e320]: "Enter the list price for each marketplace:"
+                  - paragraph [ref=e321]:
+                    - text: Enter a specific amount by marketplace and available currency. The price you enter must meet our
+                    - link "requirements" [ref=e322] [cursor=pointer]:
+                      - /url: /help?topicId=G200634560
+                    - text: ", which depend on marketplace, royalty option, and file size. In certain marketplaces, the list price displayed to the customer will include local Value Added Tax (VAT)."
+                  - paragraph [ref=e323]:
+                    - text: "Note: If you manually set your list prices in your non-primary marketplaces, changing your primary marketplace list price will not update the list prices you manually set in non-primary marketplaces. Use the"
+                    - link "Printing Cost & Royalty Calculator" [ref=e324] [cursor=pointer]:
+                      - /url: /royalty-calculator
+                    - text: to see your minimum list price in all currencies.
+                  - paragraph [ref=e325]:
+                    - text: Learn more about
+                    - link "Digital Book Pricing" [ref=e326] [cursor=pointer]:
+                      - /url: /help?topicId=G200634500
+                    - text: .
+          - paragraph [ref=e327]: "Note:"
+          - paragraph
+          - list [ref=e328]:
+            - listitem [ref=e329]: You can't set your book's list price as free.
+            - listitem [ref=e330]:
+              - text: Delivery cost may apply depending on the royalty option that you choose for your book. Check out our Help page on
+              - link "Digital Book Pricing" [ref=e331] [cursor=pointer]:
+                - /url: /help?topicId=G200634500
+              - text: for more information.
+          - paragraph
+          - separator [ref=e332]
+          - heading "Paperback and Hardcover" [level=3] [ref=e333]
+          - paragraph [ref=e334]:
+            - generic [ref=e335]: Set list prices
+            - text: "You have two options for setting your list price:"
+          - table [ref=e336]:
+            - rowgroup [ref=e337]:
+              - row "Option 1 Option 2" [ref=e338]:
+                - cell "Option 1" [ref=e339]
+                - cell "Option 2" [ref=e340]
+              - row [ref=e341]:
+                - 'cell "Based on primary marketplace: Choose your primary marketplace and set your list price in the currency of that marketplace. For the other marketplaces, we''ll convert the price to our available currencies. When you enter a list price, you will be able to see your estimated royalty for each marketplace. Note: Books with prices that match in one marketplace may not always match in other marketplaces. This is due to variations in taxes, delivery costs, and other operating costs." [ref=e342]':
+                  - strong [ref=e343]: "Based on primary marketplace:"
+                  - paragraph [ref=e344]:
+                    - text: Choose your primary marketplace and set your list price in the currency of that marketplace. For the other marketplaces, we'll convert the price to our available currencies.
+                    - text: When you enter a list price, you will be able to see your estimated royalty for each marketplace.
+                  - strong [ref=e345]: Note
+                  - text: ": Books with prices that match in one marketplace may not always match in other marketplaces. This is due to variations in taxes, delivery costs, and other operating costs."
+                - 'cell "Enter the list price for each marketplace: Enter a specific amount by marketplace and currency. You can set list prices by marketplace as long as they''re higher than the minimum list price and lower than the maximum list price. Note: If you manually set your list prices in your non-primary marketplaces, changing your primary marketplace list price will not update the list prices you manually set in non-primary marketplaces. Use the Printing Cost & Royalty Calculator to see your minimum list price in all currencies. Learn more about minimum and maximum list prices for paperback and hardcover." [ref=e346]':
+                  - strong [ref=e347]: "Enter the list price for each marketplace:"
+                  - paragraph [ref=e348]: Enter a specific amount by marketplace and currency. You can set list prices by marketplace as long as they're higher than the minimum list price and lower than the maximum list price.
+                  - paragraph [ref=e349]:
+                    - text: "Note: If you manually set your list prices in your non-primary marketplaces, changing your primary marketplace list price will not update the list prices you manually set in non-primary marketplaces. Use the"
+                    - link "Printing Cost & Royalty Calculator" [ref=e350] [cursor=pointer]:
+                      - /url: /royalty-calculator
+                    - text: to see your minimum list price in all currencies.
+                  - text: Learn more about minimum and maximum list prices for
+                  - link "paperback" [ref=e351] [cursor=pointer]:
+                    - /url: /help?topicId=G201834340#min
+                  - text: and
+                  - link "hardcover" [ref=e352] [cursor=pointer]:
+                    - /url: /help?topicId=GHT976ZKSKUXBB6H#minlistprice
+                  - text: .
+          - text: "Notes:"
+          - list [ref=e353]:
+            - listitem [ref=e354]: In Europe, VAT will be charged for books sold on Amazon.co.uk, Amazon.de, Amazon.es, Amazon.fr, Amazon.it, Amazon.nl, Amazon.pl, Amazon.se, Amazon.ie, and Amazon.com.be. The VAT rate applied depends on the customer's country of residence. If VAT applies, Amazon will automatically add the applicable VAT rate to your selected list price, and will then display the retail price (including VAT) on your book's detail page.
+            - listitem [ref=e355]: In Australia, the applicable GST applies to books sold on Amazon.com.au.
+            - listitem [ref=e356]: In Japan, the applicable consumption tax applies to books sold on Amazon.co.jp.
+            - listitem [ref=e357]: The price displayed on the detail page may be different than the list price you set in your KDP account. You will still be paid royalties based on the list price you set.
+          - separator [ref=e358]
+          - paragraph
+          - heading "Fixed Price Law" [level=3] [ref=e359]
+          - text: Some countries are subject to books fixed price laws. This means you must set the same list price for any retailer you're selling on or have registered with. If you've set a different list price, the price shown in the book's detail page may differ to match what you have registered with previous retailers.
+          - text: You need to ensure your titles meet the requirements of any fixed price laws that apply where you sell your books. Where applicable, this includes notifying the designated authorities of the prices you have set.
+          - text: "See the table below to check a list of the countries subject to books fixed price laws by book format:"
+          - table [ref=e360]:
+            - rowgroup [ref=e361]:
+              - row "eBook Paperback and Hardcover" [ref=e362]:
+                - cell "eBook" [ref=e363]
+                - cell "Paperback and Hardcover" [ref=e364]
+              - row "Austria Belgium France Germany Greece Austria Belgium France Germany Greece Italy Mexico Netherlands Norway Slovenia Spain" [ref=e365]:
+                - cell "Austria Belgium France Germany Greece" [ref=e366]:
+                  - list [ref=e367]:
+                    - listitem [ref=e368]: Austria
+                    - listitem [ref=e369]: Belgium
+                    - listitem [ref=e370]: France
+                    - listitem [ref=e371]: Germany
+                    - listitem [ref=e372]: Greece
+                - cell "Austria Belgium France Germany Greece Italy Mexico Netherlands Norway Slovenia Spain" [ref=e373]:
+                  - list [ref=e374]:
+                    - listitem [ref=e375]: Austria
+                    - listitem [ref=e376]: Belgium
+                    - listitem [ref=e377]: France
+                    - listitem [ref=e378]: Germany
+                    - listitem [ref=e379]: Greece
+                    - listitem [ref=e380]: Italy
+                    - listitem [ref=e381]: Mexico
+                    - listitem [ref=e382]: Netherlands
+                    - listitem [ref=e383]: Norway
+                    - listitem [ref=e384]: Slovenia
+                    - listitem [ref=e385]: Spain
+          - separator [ref=e386]
+          - heading "How to update your book’s price" [level=3] [ref=e387]
+          - generic [ref=e388]: "eBook:"
+          - text: "To submit your book for publication, click the Publish Your Kindle eBook button at the bottom of the page. To change your list price:"
+          - list [ref=e389]:
+            - listitem [ref=e390]:
+              - text: Go to your
+              - link "KDP Bookshelf" [ref=e391] [cursor=pointer]:
+                - /url: /bookshelf
+              - text: .
+            - listitem [ref=e392]: Click the ellipsis button ("…") next to the book you want to update.
+            - listitem [ref=e393]: Choose Edit eBook Pricing.
+            - listitem [ref=e394]: In the "Royalty and Pricing" section, make the changes.
+            - listitem [ref=e395]: Click the Publish Your Kindle eBook button at the bottom of the page.
+          - paragraph
+          - text: See details on
+          - link "timelines for new publications and updates to published books" [ref=e396] [cursor=pointer]:
+            - /url: /help/topic/G202173620#ebooks
+          - text: .
+          - generic [ref=e397]: "Paperback and hardcover:"
+          - text: "To submit your book for publication, click the Publish Your Paperback Book or Publish Your Hardcover Book button at the bottom of the page. To change your list price:"
+          - list [ref=e398]:
+            - listitem [ref=e399]:
+              - text: Go to your
+              - link "KDP Bookshelf" [ref=e400] [cursor=pointer]:
+                - /url: /bookshelf
+              - text: .
+            - listitem [ref=e401]: Click the ellipsis button ("…") next to the book you want to update.
+            - listitem [ref=e402]: Choose Edit rights & pricing. For published books, choose Edit print book pricing.
+            - listitem [ref=e403]: In the "Pricing & Royalty" section, make the changes.
+            - listitem [ref=e404]: Click the Publish Your Paperback Book or Publish Your Hardcover Book button at the bottom of the page.
+          - paragraph
+          - text: See details on
+          - link "timelines for new publications and updates to published books" [ref=e405] [cursor=pointer]:
+            - /url: /help/topic/G202173620#paperbacks
+          - text: .
+          - text: "Note: If you only update your list price and publish, your book's content won't go into review. Learn more about your"
+          - link "book status" [ref=e406] [cursor=pointer]:
+            - /url: /help/topic/G200627450
+          - text: .
+          - paragraph
+          - paragraph
+      - generic [ref=e407]:
+        - separator [ref=e408]
+        - heading "Was this article helpful? Yes | No" [level=4] [ref=e409]:
+          - generic [ref=e410]:
+            - text: Was this article helpful?
+            - link "Yes" [ref=e411] [cursor=pointer]:
+              - /url: https://amazoninteu.qualtrics.com/jfe/form/SV_00uJNRx8P7wqMyq
+            - text: "|"
+            - link "No" [ref=e412] [cursor=pointer]:
+              - /url: https://amazoninteu.qualtrics.com/jfe/form/SV_0DSYcCWz0QgqHlQ
+        - text: The survey is hosted by Qualtrics, so you'll visit their site to fill it out.
+  - generic [ref=e413]:
+    - generic [ref=e415]:
+      - generic:
+        - generic [ref=e422]:
+          - paragraph [ref=e426]:
+            - generic [ref=e427]:
+              - text: Make more money and reach more readers through Kindle Unlimited.
+              - link "Learn More" [ref=e428] [cursor=pointer]:
+                - /url: https://kdp.amazon.com/en_US/select
+          - img "KDP Select logo" [ref=e429]
+        - generic [ref=e437]:
+          - paragraph [ref=e439]: Total KDP Select Author Earnings
+          - generic [ref=e441]:
+            - paragraph [ref=e443]: February 2026
+            - paragraph [ref=e445]: •
+            - paragraph [ref=e447]: $61.7 Million
+    - generic [ref=e448]:
+      - link "Amazon Kindle logo" [ref=e450] [cursor=pointer]:
+        - /url: http://www.amazon.com
+        - img "Amazon Kindle logo" [ref=e451]
+      - generic [ref=e452]:
+        - text: © 1996-2026, Amazon.com, Inc. or its affiliates. All Rights Reserved.
+        - text: Amazon and Kindle are trademarks of Amazon.com Inc. or its affiliates.
+      - link "Kindle Direct Publishing on Facebook, opens in a new window." [ref=e455] [cursor=pointer]:
+        - /url: https://www.facebook.com/KindleDirectPublishing
+      - link "Kindle Direct Publishing on X, opens in a new window." [ref=e458] [cursor=pointer]:
+        - /url: https://twitter.com/AmazonKDP
+      - link "Kindle Direct Publishing on Instagram, opens in a new window." [ref=e461] [cursor=pointer]:
+        - /url: https://www.instagram.com/amazonkdp?igsh=cmxubTlzbTAwdDl5
+      - generic [ref=e463]:
+        - link "KDP Select Earn more money and reach new readers" [ref=e465] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/select?ref_=kdp_kdp_TAC_FOOT_kdps
+          - generic [ref=e466]: KDP Select
+          - text: Earn more money and
+          - text: reach new readers
+        - link "KDP Community Connect with experts and fellow authors" [ref=e468] [cursor=pointer]:
+          - /url: https://www.kdpcommunity.com/s/?language=en
+          - generic [ref=e469]: KDP Community
+          - text: Connect with experts
+          - text: and fellow authors
+        - link "CreateSpace Indie print publishing made easy" [ref=e471] [cursor=pointer]:
+          - /url: https://kdp.amazon.com/en_US/createspace-transfer
+          - generic [ref=e472]: CreateSpace
+          - text: Indie print publishing
+          - text: made easy
+        - link "ACX Indie audiobook publishing made easy" [ref=e474] [cursor=pointer]:
+          - /url: https://www.acx.com/?utm_source=KDP&utm_medium=w&utm_campaign=home
+          - generic [ref=e475]: ACX
+          - text: Indie audiobook publishing
+          - text: made easy
+    - generic [ref=e477]:
+      - link "KDP Terms and Conditions" [ref=e478] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/terms-and-conditions?ref_=kdp_kdp_TAC_FOOT_tac
+      - text: "|"
+      - link "Privacy Notice" [ref=e479] [cursor=pointer]:
+        - /url: https://www.amazon.com/gp/help/customer/display.html?ie=UTF8&nodeId=468496
+      - text: "|"
+      - link "Conditions of Use" [ref=e480] [cursor=pointer]:
+        - /url: http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088
+      - text: "|"
+      - link "Contact Us" [ref=e481] [cursor=pointer]:
+        - /url: https://kdp.amazon.com/en_US/contact-us?ref_=kdp_kdp_TAC_FOOT_cu
+      - text: "|"
+      - link "Join Our Team" [ref=e482] [cursor=pointer]:
+        - /url: https://www.amazon.jobs/en/teams/author-publisher-experience
+      - text: "|"
+      - link "kdp.amazon.co.jp" [ref=e483] [cursor=pointer]:
+        - /url: https://kdp.amazon.co.jp/

@@ -1,0 +1,376 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#page-body"
+  - generic [ref=e3]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img [ref=e9]
+        - paragraph [ref=e10]:
+          - generic [ref=e11]: Print locally & ship globally from our labs in
+          - text: Canada.
+      - button "Dismiss" [ref=e13] [cursor=pointer]:
+        - generic [ref=e14]: Dismiss
+        - img [ref=e15]
+    - banner [ref=e17]:
+      - link "Prodigi logo" [ref=e18] [cursor=pointer]:
+        - /url: /
+        - img "Prodigi logo" [ref=e19]
+      - generic [ref=e24]:
+        - img "Search icon" [ref=e25]
+        - searchbox "I want to print on..." [ref=e27]
+      - navigation [ref=e28]:
+        - list [ref=e29]:
+          - listitem [ref=e30]:
+            - link "Products" [ref=e31] [cursor=pointer]:
+              - /url: /products/
+          - listitem [ref=e32]:
+            - link "Solutions" [ref=e33] [cursor=pointer]:
+              - /url: /solutions/
+          - listitem [ref=e34]:
+            - link "About" [ref=e35] [cursor=pointer]:
+              - /url: /about/
+          - listitem [ref=e36]:
+            - link "Log in" [ref=e37] [cursor=pointer]:
+              - /url: https://dashboard.prodigi.com/login
+          - listitem [ref=e38]:
+            - link "Sign up" [ref=e39] [cursor=pointer]:
+              - /url: https://dashboard.prodigi.com/register
+  - navigation [ref=e40]:
+    - list [ref=e41]:
+      - listitem [ref=e42]:
+        - link "Home" [ref=e43] [cursor=pointer]:
+          - /url: /
+        - text: ">"
+      - listitem [ref=e44]:
+        - link "Products" [ref=e45] [cursor=pointer]:
+          - /url: /products/
+        - text: ">"
+      - listitem [ref=e46]:
+        - link "Cards & stationery" [ref=e47] [cursor=pointer]:
+          - /url: /products/cards-and-stationery/
+        - text: ">"
+      - listitem [ref=e48]: Custom notebooks
+  - main [ref=e49]:
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - heading "Custom notebooks" [level=1] [ref=e52]
+        - generic [ref=e53]:
+          - heading "Create fully personalised notebooks to sell in your store." [level=2] [ref=e54]
+          - generic [ref=e55]:
+            - paragraph [ref=e56]:
+              - text: Take full creative control with
+              - link "spiral" [ref=e57] [cursor=pointer]:
+                - /url: https://www.prodigi.com/products/cards-and-stationery/custom-notebooks/spiral-notebooks/
+              - text: and
+              - link "paperback notebooks" [ref=e58] [cursor=pointer]:
+                - /url: https://www.prodigi.com/products/cards-and-stationery/custom-notebooks/paperback-notebooks/
+              - text: you can personalise inside and out.
+            - paragraph [ref=e59]: Customise both covers and interior pages to design truly one-of-a-kind notebooks for your store.
+        - list [ref=e60]:
+          - listitem [ref=e61]:
+            - generic [ref=e62]:
+              - link "New Eco Fully custom Spiral notebooks Prodigi Shopify app Fully custom spiral notebooks" [ref=e63] [cursor=pointer]:
+                - /url: /products/cards-and-stationery/custom-notebooks/spiral-notebooks/
+                - generic [ref=e64]:
+                  - generic [ref=e65]:
+                    - generic [ref=e66]: New
+                    - generic [ref=e67]: Eco
+                  - generic [ref=e69]: Fully custom
+                - generic [ref=e70]:
+                  - heading "Spiral notebooks" [level=2] [ref=e71]
+                  - list [ref=e72]:
+                    - listitem "Available on our Shopify app" [ref=e73]:
+                      - img "Prodigi Shopify app" [ref=e74]
+                - paragraph [ref=e82]: Fully custom spiral notebooks
+              - paragraph [ref=e84]: Ships from EU, US
+          - listitem [ref=e85]:
+            - generic [ref=e86]:
+              - link "New Eco Fully custom Paperback notebooks Prodigi Shopify app Fully custom paperback notebooks" [ref=e87] [cursor=pointer]:
+                - /url: /products/cards-and-stationery/custom-notebooks/paperback-notebooks/
+                - generic [ref=e88]:
+                  - generic [ref=e89]:
+                    - generic [ref=e90]: New
+                    - generic [ref=e91]: Eco
+                  - generic [ref=e93]: Fully custom
+                - generic [ref=e94]:
+                  - heading "Paperback notebooks" [level=2] [ref=e95]
+                  - list [ref=e96]:
+                    - listitem "Available on our Shopify app" [ref=e97]:
+                      - img "Prodigi Shopify app" [ref=e98]
+                - paragraph [ref=e106]: Fully custom paperback notebooks
+              - paragraph [ref=e108]: Ships from EU, US
+      - navigation [ref=e109]:
+        - list [ref=e110]:
+          - listitem [ref=e111]:
+            - link "Prints & posters" [ref=e112] [cursor=pointer]:
+              - /url: /products/prints-and-posters/
+          - listitem [ref=e113]:
+            - link "Wall art" [ref=e114] [cursor=pointer]:
+              - /url: /products/wall-art/
+          - listitem [ref=e115]:
+            - link "Stickers" [ref=e116] [cursor=pointer]:
+              - /url: /products/stickers/
+          - listitem [ref=e117]:
+            - link "Technology" [ref=e118] [cursor=pointer]:
+              - /url: /products/technology/
+          - listitem [ref=e119]:
+            - link "Books & magazines" [ref=e120] [cursor=pointer]:
+              - /url: /products/books-and-magazines/
+          - listitem [ref=e121]:
+            - link "Home & living" [ref=e122] [cursor=pointer]:
+              - /url: /products/home-and-living/
+          - listitem [ref=e123]:
+            - link "Cards & stationery" [ref=e124] [cursor=pointer]:
+              - /url: /products/cards-and-stationery/
+            - list [ref=e125]:
+              - listitem [ref=e126]:
+                - link "Greetings cards" [ref=e127] [cursor=pointer]:
+                  - /url: /products/cards-and-stationery/greetings-cards/
+              - listitem [ref=e128]:
+                - link "Postcards" [ref=e129] [cursor=pointer]:
+                  - /url: /products/cards-and-stationery/postcards/
+              - listitem [ref=e130]:
+                - link "Custom notebooks" [ref=e131] [cursor=pointer]:
+                  - /url: /products/cards-and-stationery/custom-notebooks/
+              - listitem [ref=e132]:
+                - link "Classic notebooks" [ref=e133] [cursor=pointer]:
+                  - /url: /products/cards-and-stationery/classic-notebooks/
+              - listitem [ref=e134]:
+                - link "Themed notebooks & journals" [ref=e135] [cursor=pointer]:
+                  - /url: /products/cards-and-stationery/themed-notebooks-and-journals/
+              - listitem [ref=e136]:
+                - link "Calendars" [ref=e137] [cursor=pointer]:
+                  - /url: /products/cards-and-stationery/calendars/calendars/
+              - listitem [ref=e138]:
+                - link "Invitations" [ref=e139] [cursor=pointer]:
+                  - /url: /products/cards-and-stationery/invitations/invitations/
+              - listitem [ref=e140]:
+                - link "Wrapping paper" [ref=e141] [cursor=pointer]:
+                  - /url: /products/cards-and-stationery/wrapping-paper/wrapping-paper/
+          - listitem [ref=e142]:
+            - link "Sport & games" [ref=e143] [cursor=pointer]:
+              - /url: /products/sport-and-games/
+          - listitem [ref=e144]:
+            - link "Men's clothing" [ref=e145] [cursor=pointer]:
+              - /url: /products/mens-clothing/
+          - listitem [ref=e146]:
+            - link "Women's clothing" [ref=e147] [cursor=pointer]:
+              - /url: /products/womens-clothing/
+          - listitem [ref=e148]:
+            - link "Kids' clothing" [ref=e149] [cursor=pointer]:
+              - /url: /products/kids-clothing/
+          - listitem [ref=e150]:
+            - link "Accessories" [ref=e151] [cursor=pointer]:
+              - /url: /products/accessories/
+          - listitem [ref=e152]:
+            - link "Business & commercial" [ref=e153] [cursor=pointer]:
+              - /url: /products/business-and-commercial/
+        - separator [ref=e154]
+        - list [ref=e155]:
+          - listitem [ref=e156]:
+            - link "Global products" [ref=e157] [cursor=pointer]:
+              - /url: /products/global/
+          - listitem [ref=e158]:
+            - link "Fulfilment regions" [ref=e159] [cursor=pointer]:
+              - /url: /products/regions/
+          - listitem [ref=e160]:
+            - link "Recently added" [ref=e161] [cursor=pointer]:
+              - /url: /products/new/
+  - contentinfo [ref=e162]:
+    - generic [ref=e164]:
+      - heading "Join the world's leading print on demand platform" [level=2] [ref=e165]
+      - link "Sign up for free" [ref=e166] [cursor=pointer]:
+        - /url: https://dashboard.prodigi.com/register
+    - generic [ref=e167]:
+      - generic [ref=e169]:
+        - list [ref=e171]:
+          - listitem [ref=e172]:
+            - link "English" [ref=e173] [cursor=pointer]:
+              - /url: /products/cards-and-stationery/custom-notebooks/
+              - img "English" [ref=e174]
+          - listitem [ref=e175]:
+            - link "Deutsche" [ref=e176] [cursor=pointer]:
+              - /url: /de/products/cards-and-stationery/custom-notebooks/
+              - img "Deutsche" [ref=e177]
+        - generic [ref=e178]:
+          - generic [ref=e179]:
+            - heading "Prodigi Group" [level=3] [ref=e180]
+            - link "hi@prodigi.com" [ref=e181] [cursor=pointer]:
+              - /url: mailto:hi@prodigi.com
+          - list [ref=e182]:
+            - listitem [ref=e183]:
+              - link "Facebook" [ref=e184] [cursor=pointer]:
+                - /url: https://www.facebook.com/prodigiprintondemand/
+                - img "Facebook" [ref=e186]
+            - listitem [ref=e188]:
+              - link "LinkedIn logo" [ref=e189] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/prodigi-group
+                - img "LinkedIn logo" [ref=e191]
+            - listitem [ref=e197]:
+              - link "Instagram" [ref=e198] [cursor=pointer]:
+                - /url: https://www.instagram.com/prodigi_group/
+                - img "Instagram" [ref=e200]
+            - listitem [ref=e206]:
+              - link "YouTube" [ref=e207] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC21WpMRuC66lp9tfHoEjx4Q
+                - img "YouTube" [ref=e209]
+      - navigation [ref=e211]:
+        - generic [ref=e212]:
+          - heading "Try Prodigi" [level=3] [ref=e213]:
+            - link "Try Prodigi" [ref=e214] [cursor=pointer]:
+              - /url: /solutions/
+              - generic [ref=e215]: Try Prodigi
+          - list [ref=e216]:
+            - listitem [ref=e217]:
+              - link "Packaging inserts" [ref=e218] [cursor=pointer]:
+                - /url: /branded-packaging-inserts/
+            - listitem [ref=e219]:
+              - link "Prodigi Pro" [ref=e220] [cursor=pointer]:
+                - /url: /prodigi-pro/
+            - listitem [ref=e221]:
+              - link "Print API" [ref=e222] [cursor=pointer]:
+                - /url: /print-api/
+            - listitem [ref=e223]:
+              - link "Ecommerce integrations" [ref=e224] [cursor=pointer]:
+                - /url: /ecommerce-integrations/
+            - listitem [ref=e225]:
+              - link "Manual order form" [ref=e226] [cursor=pointer]:
+                - /url: /manual-order-form/
+            - listitem [ref=e227]:
+              - link "CSV importer" [ref=e228] [cursor=pointer]:
+                - /url: /csv-importer/
+        - generic [ref=e229]:
+          - heading "Products" [level=3] [ref=e230]:
+            - link "Products" [ref=e231] [cursor=pointer]:
+              - /url: /products/
+              - generic [ref=e232]: Products
+          - list [ref=e233]:
+            - listitem [ref=e234]:
+              - link "Get a sample pack" [ref=e235] [cursor=pointer]:
+                - /url: /sample-pack/
+            - listitem [ref=e236]:
+              - link "Prints & posters" [ref=e237] [cursor=pointer]:
+                - /url: /products/prints-and-posters/
+            - listitem [ref=e238]:
+              - link "Wall art" [ref=e239] [cursor=pointer]:
+                - /url: /products/wall-art/
+            - listitem [ref=e240]:
+              - link "Stickers" [ref=e241] [cursor=pointer]:
+                - /url: /products/stickers/
+            - listitem [ref=e242]:
+              - link "Technology" [ref=e243] [cursor=pointer]:
+                - /url: /products/technology/
+            - listitem [ref=e244]:
+              - link "Books & magazines" [ref=e245] [cursor=pointer]:
+                - /url: /products/books-and-magazines/
+            - listitem [ref=e246]:
+              - link "Home & living" [ref=e247] [cursor=pointer]:
+                - /url: /products/home-and-living/
+            - listitem [ref=e248]:
+              - link "Cards & stationery" [ref=e249] [cursor=pointer]:
+                - /url: /products/cards-and-stationery/
+            - listitem [ref=e250]:
+              - link "Sport & games" [ref=e251] [cursor=pointer]:
+                - /url: /products/sport-and-games/
+            - listitem [ref=e252]:
+              - link "Men's clothing" [ref=e253] [cursor=pointer]:
+                - /url: /products/mens-clothing/
+            - listitem [ref=e254]:
+              - link "Women's clothing" [ref=e255] [cursor=pointer]:
+                - /url: /products/womens-clothing/
+            - listitem [ref=e256]:
+              - link "Kids' clothing" [ref=e257] [cursor=pointer]:
+                - /url: /products/kids-clothing/
+            - listitem [ref=e258]:
+              - link "Accessories" [ref=e259] [cursor=pointer]:
+                - /url: /products/accessories/
+            - listitem [ref=e260]:
+              - link "Business & commercial" [ref=e261] [cursor=pointer]:
+                - /url: /products/business-and-commercial/
+        - generic [ref=e262]:
+          - heading "Company" [level=3] [ref=e263]:
+            - link "Company" [ref=e264] [cursor=pointer]:
+              - /url: /about/
+              - generic [ref=e265]: Company
+          - list [ref=e266]:
+            - listitem [ref=e267]:
+              - link "About" [ref=e268] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e269]:
+              - link "Contact" [ref=e270] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e271]:
+              - link "Blog" [ref=e272] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e273]:
+              - link "Clients" [ref=e274] [cursor=pointer]:
+                - /url: /clients/
+            - listitem [ref=e275]:
+              - link "Sustainability" [ref=e276] [cursor=pointer]:
+                - /url: /sustainability/
+            - listitem [ref=e277]:
+              - link "Global print network" [ref=e278] [cursor=pointer]:
+                - /url: /global-print-network/
+            - listitem [ref=e279]:
+              - link "Press" [ref=e280] [cursor=pointer]:
+                - /url: /blog/tags/news/
+            - listitem [ref=e281]:
+              - link "Jobs" [ref=e282] [cursor=pointer]:
+                - /url: https://prodigigroup.recruitee.com/
+        - generic [ref=e283]:
+          - heading "Help" [level=3] [ref=e284]:
+            - link "Help" [ref=e285] [cursor=pointer]:
+              - /url: /about/#contact
+              - generic [ref=e286]: Help
+          - list [ref=e287]:
+            - listitem [ref=e288]:
+              - link "Contact" [ref=e289] [cursor=pointer]:
+                - /url: /about/#contact
+            - listitem [ref=e290]:
+              - link "Getting started" [ref=e291] [cursor=pointer]:
+                - /url: /getting-started/
+            - listitem [ref=e292]:
+              - link "Network status" [ref=e293] [cursor=pointer]:
+                - /url: /network-status/
+            - listitem [ref=e294]:
+              - link "FAQ" [ref=e295] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=e296]:
+              - link "API docs" [ref=e297] [cursor=pointer]:
+                - /url: /print-api/docs/
+            - listitem [ref=e298]:
+              - link "Downloads" [ref=e299] [cursor=pointer]:
+                - /url: /downloads/
+            - listitem [ref=e300]:
+              - link "Join our print network" [ref=e301] [cursor=pointer]:
+                - /url: /join-our-print-network/
+            - listitem [ref=e302]:
+              - link "Modern slavery policy" [ref=e303] [cursor=pointer]:
+                - /url: /download/private/prodigi-modern-slavery-policy.pdf
+            - listitem [ref=e304]:
+              - link "Legal" [ref=e305] [cursor=pointer]:
+                - /url: /terms-of-use/
+            - listitem [ref=e306]:
+              - link "Sitemap" [ref=e307] [cursor=pointer]:
+                - /url: /sitemap/
+  - alert:
+    - alert [ref=e309]:
+      - generic [ref=e310]:
+        - generic [ref=e312] [cursor=pointer]:
+          - img [ref=e315]
+          - generic:
+            - generic [ref=e319]:
+              - img "English" [ref=e321]
+              - generic [ref=e322]: English
+            - generic [ref=e323]:
+              - img "German" [ref=e325]
+              - generic [ref=e326]: German
+        - button "Close" [ref=e327] [cursor=pointer]: ×
+      - generic [ref=e328]: This website uses cookies
+      - generic [ref=e329]:
+        - text: This website uses cookies to improve user experience. By using our website you consent to all cookies in accordance with our Cookie Policy.
+        - link "Read more" [ref=e330] [cursor=pointer]:
+          - /url: /privacy-and-cookie-policy/
+      - generic [ref=e331]:
+        - button "Accept all" [ref=e332] [cursor=pointer]
+        - button "Decline all" [ref=e333] [cursor=pointer]
