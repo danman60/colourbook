@@ -1,4 +1,0 @@
-Total messages: 2 (Errors: 0, Warnings: 0)
-
-[VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://colourbook-wine.vercel.app/login:0
-[LOG] [login] success, redirecting to: /dashboard @ https://colourbook-wine.vercel.app/_next/static/chunks/b24a52c05c0647b1.js?dpl=dpl_GGHssRqzSyQmEwkzE8PFneone17G:0

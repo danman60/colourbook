@@ -1,6 +1,0 @@
-- generic [ref=e4]:
-  - heading "The page you were looking for doesn't exist." [level=2] [ref=e5]
-  - paragraph [ref=e6]: You may have mistyped the address or the page may have moved.
-  - paragraph [ref=e7]:
-    - link "back to home" [ref=e8] [cursor=pointer]:
-      - /url: /

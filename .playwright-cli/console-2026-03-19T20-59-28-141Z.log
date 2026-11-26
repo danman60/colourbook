@@ -1,3 +1,0 @@
-[    2551ms] Error: Bootstrap's JavaScript requires jQuery version 1.9.1 or higher, but lower than version 3
-    at https://www.copywell.com/wp-content/themes/hood-theme/includes/bootstrap/js/bootstrap.min.js?ver=20130117:6:216
-    at https://www.copywell.com/wp-content/themes/hood-theme/includes/bootstrap/js/bootstrap.min.js?ver=20130117:6:318

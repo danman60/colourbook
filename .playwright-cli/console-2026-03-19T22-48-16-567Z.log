@@ -1,6 +1,0 @@
-[    1283ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://kit.fontawesome.com/34483e1553.js?ver=6.8.5:0
-[    1368ms] [WARNING] Hotjar not launching due to suspicious userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.0.0 Safari/537.36 @ https://static.hotjar.com/c/hotjar-431772.js?sv=6:2
-[    1548ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://printninja.com/printing-products/booklet-printing/:0
-[    1775ms] TypeError: Cannot read properties of null (reading 'getContext')
-    at InitCanvas (https://printninja.com/wp-content/plugins/kites-cover-template//js/kites-cover-template.js?ver=2.8.7:17:16)
-    at https://printninja.com/wp-content/plugins/kites-cover-template//js/kites-cover-template.js?ver=2.8.7:684:3

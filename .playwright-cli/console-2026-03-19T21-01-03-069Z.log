@@ -1,2 +1,0 @@
-[    6150ms] Uncaught (in promise) NotAllowedError: play() failed because the user didn't interact with the document first. https://goo.gl/xX8pDD
-    at e (https://static.olark.com/jsclient-bucket6/application2.js?v=1773763533276:32:11271)

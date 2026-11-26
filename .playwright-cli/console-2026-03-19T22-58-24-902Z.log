@@ -1,6 +1,0 @@
-[    1320ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://kdp.amazon.com/en_US/static/js/0-260bfdb4ca408b45d547.chunk.js:0
-[    1320ms] [ERROR] Refused to execute script from 'https://kdp.amazon.com/en_US/static/js/0-260bfdb4ca408b45d547.chunk.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ https://kdp.amazon.com/en_US/royalty-calculator:0
-[    1490ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://kdp.amazon.com/en_US/static/js/12-99dfcf3af199cad8b227.chunk.js:0
-[    1491ms] [ERROR] Refused to execute script from 'https://kdp.amazon.com/en_US/static/js/12-99dfcf3af199cad8b227.chunk.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ https://kdp.amazon.com/en_US/royalty-calculator:0
-[    1573ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://kdp.amazon.com/en_US/static/js/3-bdfeac327a515e65ff9f.chunk.js:0
-[    1573ms] [ERROR] Refused to execute script from 'https://kdp.amazon.com/en_US/static/js/3-bdfeac327a515e65ff9f.chunk.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ https://kdp.amazon.com/en_US/royalty-calculator:0

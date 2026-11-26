@@ -1,3 +1,0 @@
-[     383ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.chilliprinting.com/empty-link/:0
-[     524ms] [WARNING] [amp-script] Skipped initializing amp-script due to zero width or height. JSHandle@node @ https://cdn.ampproject.org/v0.js:1
-[     619ms] [WARNING] [Meta Pixel] - Duplicate Pixel ID: 990319659900604. @ https://connect.facebook.net/en_US/fbevents.js:175

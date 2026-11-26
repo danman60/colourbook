@@ -1,7 +1,0 @@
-[     705ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.ingramspark.com/print-and-distribute:0
-[     801ms] TypeError: Cannot set properties of null (setting 'onclick')
-    at https://www.ingramspark.com/print-and-distribute:1306:50
-[     801ms] TypeError: Cannot set properties of null (setting 'onclick')
-    at https://www.ingramspark.com/print-and-distribute:1317:47
-[     817ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://s.swiftypecdn.com/install/v2/config/zQUCMtvtUjXYsx7Uvq1B.json:0
-[     894ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cdn.sajari.com/js/sj.js:0
